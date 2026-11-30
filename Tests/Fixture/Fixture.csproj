@@ -3,6 +3,11 @@
     <TargetFramework>net6.0</TargetFramework>
     <ImplicitUsings>enable</ImplicitUsings>
     <Nullable>enable</Nullable>
+    <EnableDefaultCompileItems>false</EnableDefaultCompileItems>
+    <DefineConstants Condition="'$(FixtureVersion)' == '2'">$(DefineConstants);V2</DefineConstants>
   </PropertyGroup>
-  <ItemGroup><ProjectReference Include="../ReloadTests.csproj" /></ItemGroup>
+  <ItemGroup>
+    <Compile Include="Inspector.cs" />
+    <Reference Include="NivalisNightsMod.Tests"><HintPath>$(TestAssemblyPath)</HintPath><Private>false</Private></Reference>
+  </ItemGroup>
 </Project>

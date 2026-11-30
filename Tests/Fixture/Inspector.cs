@@ -1,12 +1,15 @@
-namespace NpcInspector;
+namespace NivalisModdingToolkit;
 
-public sealed class Inspector : IReloadableModule
+public sealed class FixtureModule : IFeatureModule
 {
+    private ModuleServices? services;
+    public void Configure(ModuleServices services) => this.services = services;
     private Action<string> log = null!;
     private int count;
     public void Initialize(Action<string> logger, string? state)
     {
         log = logger;
+        if (services != null) log($"configured:{services.InspectorOpen}");
 #if V2
         log("behavior:v2");
 #else

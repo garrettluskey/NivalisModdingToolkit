@@ -1,0 +1,1 @@
+{"Status":"ok","ApiVersion":1,"BuildId":"63cb9ba8-eb36-4a2d-aa1b-f9348a9c4488","ActiveScene":"13_Stacks","InspectorOpen":false,"Modules":{"Inspector":true,"Api":true,"Greeting":true},"ModuleBuilds":{"Inspector":"29466eed","Greeting":"2319b380","Api":"014c8719"},"Capabilities":["npcs","quests","dialogue","dialogue-current","items","recipes","screenshot","ui","ui-actions"]}

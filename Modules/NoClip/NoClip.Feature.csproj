@@ -1,0 +1,4 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <Import Project="../../Base/GameReferences.props" />
+  <ItemGroup><ProjectReference Include="../../Base/Host/NivalisModdingToolkit.csproj" /></ItemGroup>
+</Project>

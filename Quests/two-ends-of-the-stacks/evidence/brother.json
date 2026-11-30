@@ -1,0 +1,22 @@
+{
+ "PrefabKey": "Waiter_2",
+ "Scene": "13_Stacks",
+ "Position": {
+  "X": 56.806877,
+  "Y": -3.8704894,
+  "Z": -235.82547
+ },
+ "Identity": {
+  "Kind": "person",
+  "PersonGuid": "feca64e4-b833-4cc7-8bcf-e328e8369f9b",
+  "Prefab": null,
+  "Scene": null
+ },
+ "PersonAsset": "Damian Rakes",
+ "HasStory": false,
+ "Vendor": false,
+ "Eligible": true,
+ "InConversation": false,
+ "CapturedAt": "2026-11-14T19:18:55.3574254-06:00",
+ "Source": "GET /quest-candidates row (trimmed; session instance id omitted). Earlier capture @ 19:18:14 in evidence/research-candidates-13_Stacks.json."
+}

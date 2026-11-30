@@ -1,0 +1,52 @@
+{
+  "schema": 1,
+  "id": "two-ends-of-the-stacks",
+  "title": "Two Ends of the Stacks",
+  "phase": 1,
+  "capabilities": ["dialogue-menu", "session-progress"],
+  "npcs": {
+    "giver": {
+      "role": "Rollant Rakes, a Stacks local who walks around the district; no fixed spot",
+      "identity": { "kind": "person", "personGuid": "72ff6c16-0976-4a1c-ae13-6249abab2c98" }
+    },
+    "brother": {
+      "role": "Damian Rakes, Rollant's brother, somewhere in the Stacks; his spot varies between visits",
+      "identity": { "kind": "person", "personGuid": "feca64e4-b833-4cc7-8bcf-e328e8369f9b" }
+    }
+  },
+  "steps": [
+    {
+      "id": "start",
+      "npc": "giver",
+      "lines": [
+        "Got a minute? My brother Damian hasn't turned up to our spot in weeks. Not a word.",
+        "Since he moved out, the plan is the stairs after his shift. Split a bowl, complain about the gangs.",
+        "He's out somewhere in the Stacks; never stays put. Find Damian Rakes and ask him what I did wrong."
+      ],
+      "replies": ["I'll find him.", "Maybe he's just busy?"],
+      "next": "visit"
+    },
+    {
+      "id": "visit",
+      "npc": "brother",
+      "lines": [
+        "Rollant sent you? He's the one who stopped coming!",
+        "I've stood by our stairs every night after my shift. Every single night. Nobody.",
+        "...Wait. I mean the stairs by MY place. He's been waiting at the stairs by HIS, hasn't he?",
+        "Tell him: halfway between. Tomorrow. I'm bringing the bowls."
+      ],
+      "replies": ["I'll tell him.", "Halfway it is."],
+      "next": "finish"
+    },
+    {
+      "id": "finish",
+      "npc": "giver",
+      "lines": [
+        "His stairs? I've been glaring at strangers on mine for weeks.",
+        "Halfway, then. Thanks, friend. Round here you learn to love whoever actually shows up."
+      ],
+      "replies": ["Save me a bowl."],
+      "completes": true
+    }
+  ]
+}

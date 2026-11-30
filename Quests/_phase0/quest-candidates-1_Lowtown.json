@@ -1,0 +1,659 @@
+{
+ "CapturedAt": "2026-11-14T18:59:27.5060044-06:00",
+ "ActiveScene": "1_Lowtown",
+ "Source": "GET /quest-candidates (two captures ~1 min apart; identical Person GUID/asset/prefab sets)",
+ "Count": 203,
+ "EligibleCount": 167,
+ "PersonCount": 62,
+ "ByKindEligibility": [
+  {
+   "Kind": "selector",
+   "Eligible": true,
+   "Rejection": null,
+   "Count": 115
+  },
+  {
+   "Kind": "person",
+   "Eligible": true,
+   "Rejection": null,
+   "Count": 52
+  },
+  {
+   "Kind": "selector",
+   "Eligible": false,
+   "Rejection": "no-name-display",
+   "Count": 26
+  },
+  {
+   "Kind": "person",
+   "Eligible": false,
+   "Rejection": "has-story",
+   "Count": 7
+  },
+  {
+   "Kind": "person",
+   "Eligible": false,
+   "Rejection": "vendor",
+   "Count": 3
+  }
+ ],
+ "Persons": [
+  {
+   "PersonAsset": "Addy Hoan",
+   "PersonGuid": "8885c274-e1c0-4fd1-b76e-061559fa6819",
+   "PrefabKey": "Random Male 07",
+   "TechnicalName": "Addy Hoan",
+   "HasStory": false,
+   "Vendor": true,
+   "Eligible": false
+  },
+  {
+   "PersonAsset": "Alex Townsend",
+   "PersonGuid": "ceade1a3-4657-4518-be8d-4c686b86cb85",
+   "PrefabKey": "Male016",
+   "TechnicalName": null,
+   "HasStory": false,
+   "Vendor": false,
+   "Eligible": true
+  },
+  {
+   "PersonAsset": "Alice Monday",
+   "PersonGuid": "c7dac0d6-14ad-44c4-8c3d-75856dbcd319",
+   "PrefabKey": "Female005",
+   "TechnicalName": null,
+   "HasStory": false,
+   "Vendor": false,
+   "Eligible": true
+  },
+  {
+   "PersonAsset": "Alma Cannon",
+   "PersonGuid": "585b0cac-ba36-4e32-8c4f-9194708f16cc",
+   "PrefabKey": "Random Female 01",
+   "TechnicalName": null,
+   "HasStory": false,
+   "Vendor": false,
+   "Eligible": true
+  },
+  {
+   "PersonAsset": "Arjun Oberto",
+   "PersonGuid": "68732c52-d46c-4f06-885b-9b30f021b931",
+   "PrefabKey": "Cleaner_4",
+   "TechnicalName": null,
+   "HasStory": false,
+   "Vendor": false,
+   "Eligible": true
+  },
+  {
+   "PersonAsset": "Augusto Joiner",
+   "PersonGuid": "d18653ca-f538-459e-a289-98c65640b24c",
+   "PrefabKey": "Male008",
+   "TechnicalName": null,
+   "HasStory": false,
+   "Vendor": false,
+   "Eligible": true
+  },
+  {
+   "PersonAsset": "Brooke Hazard",
+   "PersonGuid": "f2398b27-e3d2-4037-9c29-1ca13c93cf80",
+   "PrefabKey": "Brook Hazard",
+   "TechnicalName": "Ntt_D0B776E1",
+   "HasStory": true,
+   "Vendor": false,
+   "Eligible": false
+  },
+  {
+   "PersonAsset": "Bryant Clicker",
+   "PersonGuid": "6be5dd6f-6fe4-405d-ae7d-1ca41bf9280f",
+   "PrefabKey": "Male007",
+   "TechnicalName": "Bryant Clicker",
+   "HasStory": false,
+   "Vendor": true,
+   "Eligible": false
+  },
+  {
+   "PersonAsset": "Brynja Kerner",
+   "PersonGuid": "73a22220-82c7-4a1c-9083-407ad2e77836",
+   "PrefabKey": "Fizzy",
+   "TechnicalName": null,
+   "HasStory": false,
+   "Vendor": false,
+   "Eligible": true
+  },
+  {
+   "PersonAsset": "Bug Tedex",
+   "PersonGuid": "d1d7bc86-13ee-485c-8744-57508aee5400",
+   "PrefabKey": "Random Male 01_2",
+   "TechnicalName": "Bug Tedex",
+   "HasStory": false,
+   "Vendor": true,
+   "Eligible": false
+  },
+  {
+   "PersonAsset": "Cale Wyer",
+   "PersonGuid": "cc64a28c-c045-4748-af2e-3690b4c65883",
+   "PrefabKey": "Cale Wyer",
+   "TechnicalName": "Ntt_BD75DC29",
+   "HasStory": true,
+   "Vendor": false,
+   "Eligible": false
+  },
+  {
+   "PersonAsset": "Chima Villar",
+   "PersonGuid": "7fe6692b-4fda-4de9-96e0-a28a85590981",
+   "PrefabKey": "Female 08",
+   "TechnicalName": null,
+   "HasStory": false,
+   "Vendor": false,
+   "Eligible": true
+  },
+  {
+   "PersonAsset": "Clementia Pender",
+   "PersonGuid": "fae4ebd4-1838-4b91-a711-415b113e792d",
+   "PrefabKey": "Random Female 09",
+   "TechnicalName": null,
+   "HasStory": false,
+   "Vendor": false,
+   "Eligible": true
+  },
+  {
+   "PersonAsset": "Danny Danetti",
+   "PersonGuid": "c343777d-32bb-469e-a0c0-421f43febeb6",
+   "PrefabKey": "Danny Danetti",
+   "TechnicalName": "Ntt_BB92D958",
+   "HasStory": true,
+   "Vendor": false,
+   "Eligible": false
+  },
+  {
+   "PersonAsset": "Dewey Oliversson",
+   "PersonGuid": "e97c8e8d-fd3b-40a3-a596-99a8c54bb8b5",
+   "PrefabKey": "Male016",
+   "TechnicalName": null,
+   "HasStory": false,
+   "Vendor": false,
+   "Eligible": true
+  },
+  {
+   "PersonAsset": "Dillan Brandt",
+   "PersonGuid": "1378d4a1-e4ca-4aef-8daf-89593425e9b7",
+   "PrefabKey": "Police Man",
+   "TechnicalName": null,
+   "HasStory": false,
+   "Vendor": false,
+   "Eligible": true
+  },
+  {
+   "PersonAsset": "Eden Amador",
+   "PersonGuid": "78f6293c-5a6e-4427-a7ea-5c5711db5d1f",
+   "PrefabKey": "Female013",
+   "TechnicalName": null,
+   "HasStory": false,
+   "Vendor": false,
+   "Eligible": true
+  },
+  {
+   "PersonAsset": "Elna Schuhart",
+   "PersonGuid": "6e8473ab-a788-4b15-bede-9f3251c1fb44",
+   "PrefabKey": "BusinessWoman",
+   "TechnicalName": null,
+   "HasStory": false,
+   "Vendor": false,
+   "Eligible": true
+  },
+  {
+   "PersonAsset": "Evelyn Huxley",
+   "PersonGuid": "9c08e330-e055-4b64-9669-0658f7f1267a",
+   "PrefabKey": "Random Female 04_2",
+   "TechnicalName": null,
+   "HasStory": false,
+   "Vendor": false,
+   "Eligible": true
+  },
+  {
+   "PersonAsset": "Evy Sherman",
+   "PersonGuid": "b6488378-eae7-42c4-8f9a-7f21c081eadb",
+   "PrefabKey": "Random Female 06",
+   "TechnicalName": null,
+   "HasStory": false,
+   "Vendor": false,
+   "Eligible": true
+  },
+  {
+   "PersonAsset": "Felicitas Winfield",
+   "PersonGuid": "3435a0b6-5364-4add-bde5-f4ade0f8cb97",
+   "PrefabKey": "Female002",
+   "TechnicalName": null,
+   "HasStory": false,
+   "Vendor": false,
+   "Eligible": true
+  },
+  {
+   "PersonAsset": "Frances Pierno",
+   "PersonGuid": "ea67d945-cdd5-480b-8613-d254ffffe7ec",
+   "PrefabKey": "Female013",
+   "TechnicalName": null,
+   "HasStory": false,
+   "Vendor": false,
+   "Eligible": true
+  },
+  {
+   "PersonAsset": "Harper Osiris",
+   "PersonGuid": "a89da3e3-6dfc-4f82-97d7-bbd7e08a3426",
+   "PrefabKey": "Harper Osiris",
+   "TechnicalName": "Ntt_1FFCB1D8",
+   "HasStory": true,
+   "Vendor": false,
+   "Eligible": false
+  },
+  {
+   "PersonAsset": "Hira Allard",
+   "PersonGuid": "2cb85a8f-c73a-4db2-a821-32bb01108a52",
+   "PrefabKey": "Random Female 08_2",
+   "TechnicalName": null,
+   "HasStory": false,
+   "Vendor": false,
+   "Eligible": true
+  },
+  {
+   "PersonAsset": "Hynthia Molebeam",
+   "PersonGuid": "0b98a584-2092-451a-a880-b38841d5b530",
+   "PrefabKey": "Chef-1",
+   "TechnicalName": "HynthiaMolebeam",
+   "HasStory": true,
+   "Vendor": false,
+   "Eligible": false
+  },
+  {
+   "PersonAsset": "Inara Moya",
+   "PersonGuid": "81d401d8-56d3-4e7e-b056-62c557a3c4ff",
+   "PrefabKey": "Waiter_1",
+   "TechnicalName": null,
+   "HasStory": false,
+   "Vendor": false,
+   "Eligible": true
+  },
+  {
+   "PersonAsset": "Jaylene Otero",
+   "PersonGuid": "07e1c6de-17a1-46cc-b327-e6a2e6a98a95",
+   "PrefabKey": "Female026",
+   "TechnicalName": null,
+   "HasStory": false,
+   "Vendor": false,
+   "Eligible": true
+  },
+  {
+   "PersonAsset": "John Jadark",
+   "PersonGuid": "c6408a07-0502-4671-853c-009174081022",
+   "PrefabKey": "Random Male 04",
+   "TechnicalName": null,
+   "HasStory": false,
+   "Vendor": false,
+   "Eligible": true
+  },
+  {
+   "PersonAsset": "Julianna Feldt",
+   "PersonGuid": "3e997cef-086b-4d23-b1d6-3996b779f68d",
+   "PrefabKey": "Bartender_1",
+   "TechnicalName": null,
+   "HasStory": false,
+   "Vendor": false,
+   "Eligible": true
+  },
+  {
+   "PersonAsset": "Kairi Cuevas",
+   "PersonGuid": "92416941-addf-4da3-b530-c86e63493c69",
+   "PrefabKey": "Female001",
+   "TechnicalName": null,
+   "HasStory": false,
+   "Vendor": false,
+   "Eligible": true
+  },
+  {
+   "PersonAsset": "Laura Rhodes",
+   "PersonGuid": "0af1554f-5fad-457a-9e27-992a96d38d77",
+   "PrefabKey": "Chef-1",
+   "TechnicalName": "Laura Rhodes",
+   "HasStory": false,
+   "Vendor": false,
+   "Eligible": true
+  },
+  {
+   "PersonAsset": "Lino Cino",
+   "PersonGuid": "bde29141-98e4-45f0-a21f-d89ed8a70108",
+   "PrefabKey": "Random Male 01",
+   "TechnicalName": null,
+   "HasStory": false,
+   "Vendor": false,
+   "Eligible": true
+  },
+  {
+   "PersonAsset": "Mara Romão",
+   "PersonGuid": "0e1fa871-50b0-41f7-844a-883b1848aba3",
+   "PrefabKey": "Chef-1",
+   "TechnicalName": null,
+   "HasStory": false,
+   "Vendor": false,
+   "Eligible": true
+  },
+  {
+   "PersonAsset": "Marely Parkins",
+   "PersonGuid": "7d57a12c-add7-4b38-ac70-911f61d54344",
+   "PrefabKey": "Female007",
+   "TechnicalName": null,
+   "HasStory": false,
+   "Vendor": false,
+   "Eligible": true
+  },
+  {
+   "PersonAsset": "Maria Evanson",
+   "PersonGuid": "d3e50f89-cbf6-4fd3-ab5e-b18d1994610b",
+   "PrefabKey": "Female004",
+   "TechnicalName": null,
+   "HasStory": false,
+   "Vendor": false,
+   "Eligible": true
+  },
+  {
+   "PersonAsset": "Marielle Moulin",
+   "PersonGuid": "8fc58a9c-9f92-47bc-baae-b7839f6d0a90",
+   "PrefabKey": "Female014",
+   "TechnicalName": null,
+   "HasStory": false,
+   "Vendor": false,
+   "Eligible": true
+  },
+  {
+   "PersonAsset": "Mia Zając",
+   "PersonGuid": "843d3fc8-5d79-409b-b8ef-57e3da42d8cf",
+   "PrefabKey": "Female018",
+   "TechnicalName": null,
+   "HasStory": false,
+   "Vendor": false,
+   "Eligible": true
+  },
+  {
+   "PersonAsset": "Mollie Moe",
+   "PersonGuid": "3e791138-6960-41eb-a62e-e54289121d09",
+   "PrefabKey": "Bartender_1",
+   "TechnicalName": null,
+   "HasStory": false,
+   "Vendor": false,
+   "Eligible": true
+  },
+  {
+   "PersonAsset": "Morpheus Coleman",
+   "PersonGuid": "27733cb7-7faf-4e38-a5a0-4875c6471f31",
+   "PrefabKey": "Male015",
+   "TechnicalName": "Beep Morpheus",
+   "HasStory": false,
+   "Vendor": false,
+   "Eligible": true
+  },
+  {
+   "PersonAsset": "Noa Garbo",
+   "PersonGuid": "079c7cfa-5f69-43eb-9e39-95835b73bfc4",
+   "PrefabKey": "Random Female 07",
+   "TechnicalName": null,
+   "HasStory": false,
+   "Vendor": false,
+   "Eligible": true
+  },
+  {
+   "PersonAsset": "Old Thera-Pay Bot",
+   "PersonGuid": "6493ccc8-72c7-4547-b9cd-eefeca571aa3",
+   "PrefabKey": "Old Thera-Pay Bot",
+   "TechnicalName": "Ntt_69B519F3",
+   "HasStory": true,
+   "Vendor": false,
+   "Eligible": false
+  },
+  {
+   "PersonAsset": "Raimondo Parkins",
+   "PersonGuid": "174a1163-5aae-41d4-960a-128eb2e64fef",
+   "PrefabKey": "Vendor_Male_1",
+   "TechnicalName": null,
+   "HasStory": false,
+   "Vendor": false,
+   "Eligible": true
+  },
+  {
+   "PersonAsset": "Rain Krellis",
+   "PersonGuid": "3e039004-678a-4909-862c-7293f81c7990",
+   "PrefabKey": "Bartender_2",
+   "TechnicalName": "Rain Krellis",
+   "HasStory": false,
+   "Vendor": false,
+   "Eligible": true
+  },
+  {
+   "PersonAsset": "Ralf Aleppo",
+   "PersonGuid": "47f68a2e-eed1-4fac-af1e-77740bd76174",
+   "PrefabKey": "Vendor_Male_1",
+   "TechnicalName": null,
+   "HasStory": false,
+   "Vendor": false,
+   "Eligible": true
+  },
+  {
+   "PersonAsset": "Razlo",
+   "PersonGuid": "caed85ff-f1a1-44c3-a5e7-7f1a6ce7e0d9",
+   "PrefabKey": "Razlo",
+   "TechnicalName": "Ntt_914F2AC5",
+   "HasStory": true,
+   "Vendor": false,
+   "Eligible": false
+  },
+  {
+   "PersonAsset": "Rebekka Ferraro",
+   "PersonGuid": "2a7a455d-b91b-48e9-a388-2aab15b01b63",
+   "PrefabKey": "Police Woman",
+   "TechnicalName": null,
+   "HasStory": false,
+   "Vendor": false,
+   "Eligible": true
+  },
+  {
+   "PersonAsset": "Sergios Spada",
+   "PersonGuid": "600bc3cd-7948-4a22-997b-122a5dc91b4d",
+   "PrefabKey": "Male016",
+   "TechnicalName": null,
+   "HasStory": false,
+   "Vendor": false,
+   "Eligible": true
+  },
+  {
+   "PersonAsset": "Speranza Duane",
+   "PersonGuid": "eb4b874e-8862-4039-96d2-dc573bc2e444",
+   "PrefabKey": "Female020",
+   "TechnicalName": null,
+   "HasStory": false,
+   "Vendor": false,
+   "Eligible": true
+  },
+  {
+   "PersonAsset": "Tao Rivest",
+   "PersonGuid": "c939784d-835a-4084-9328-1390fa0a7f69",
+   "PrefabKey": "Cleaner_4",
+   "TechnicalName": null,
+   "HasStory": false,
+   "Vendor": false,
+   "Eligible": true
+  },
+  {
+   "PersonAsset": "Tara Gensch",
+   "PersonGuid": "adc6c148-9d68-4fa6-8fcd-6ebc02a35d0d",
+   "PrefabKey": "Female017",
+   "TechnicalName": null,
+   "HasStory": false,
+   "Vendor": false,
+   "Eligible": true
+  },
+  {
+   "PersonAsset": "Tatjana Hamilton",
+   "PersonGuid": "a75e41d7-1e02-45ad-b2c5-e229a8acc568",
+   "PrefabKey": "Fizzy",
+   "TechnicalName": null,
+   "HasStory": false,
+   "Vendor": false,
+   "Eligible": true
+  },
+  {
+   "PersonAsset": "Thomas Dries",
+   "PersonGuid": "02fca5fa-b2ba-416f-a800-344857cc7d98",
+   "PrefabKey": "Chef-2",
+   "TechnicalName": null,
+   "HasStory": false,
+   "Vendor": false,
+   "Eligible": true
+  },
+  {
+   "PersonAsset": "Tilda Barbu",
+   "PersonGuid": "c8ce27e6-4319-4089-923a-5f7747e8f4d5",
+   "PrefabKey": "Female019",
+   "TechnicalName": null,
+   "HasStory": false,
+   "Vendor": false,
+   "Eligible": true
+  },
+  {
+   "PersonAsset": "Tina Pacheco",
+   "PersonGuid": "3b732ec8-4608-4d71-b8c8-c3a5756f3139",
+   "PrefabKey": "Female025",
+   "TechnicalName": null,
+   "HasStory": false,
+   "Vendor": false,
+   "Eligible": true
+  },
+  {
+   "PersonAsset": "Tovi Paul",
+   "PersonGuid": "cd02c9f9-1033-4de8-9908-35f9e5010653",
+   "PrefabKey": "Police Man",
+   "TechnicalName": null,
+   "HasStory": false,
+   "Vendor": false,
+   "Eligible": true
+  },
+  {
+   "PersonAsset": "Tsiuri North",
+   "PersonGuid": "72bff8a1-397e-428d-9bb2-3c0a22d7fab4",
+   "PrefabKey": "Female011",
+   "TechnicalName": null,
+   "HasStory": false,
+   "Vendor": false,
+   "Eligible": true
+  },
+  {
+   "PersonAsset": "Vern Shirazi",
+   "PersonGuid": "460d4b37-9af1-484b-b47f-f3749f6847b9",
+   "PrefabKey": "Male016",
+   "TechnicalName": null,
+   "HasStory": false,
+   "Vendor": false,
+   "Eligible": true
+  },
+  {
+   "PersonAsset": "Vicki Kuroda",
+   "PersonGuid": "94ea32bb-e02e-4243-b6a6-848217c2a293",
+   "PrefabKey": "Female008",
+   "TechnicalName": null,
+   "HasStory": false,
+   "Vendor": false,
+   "Eligible": true
+  },
+  {
+   "PersonAsset": "Vincent Mayer",
+   "PersonGuid": "2ce71e21-af45-43d4-9c5e-d04c8906d05e",
+   "PrefabKey": "Random Male 04",
+   "TechnicalName": null,
+   "HasStory": false,
+   "Vendor": false,
+   "Eligible": true
+  },
+  {
+   "PersonAsset": "Vinny Bernard",
+   "PersonGuid": "cafb5b3a-078e-4fdc-9a3e-3a91cfe843dd",
+   "PrefabKey": "Police Man",
+   "TechnicalName": null,
+   "HasStory": false,
+   "Vendor": false,
+   "Eligible": true
+  },
+  {
+   "PersonAsset": "Waiter Bot 1",
+   "PersonGuid": "8cd45160-8184-43d8-a0cd-7aa172dac627",
+   "PrefabKey": "Waiter Bot",
+   "TechnicalName": null,
+   "HasStory": false,
+   "Vendor": false,
+   "Eligible": true
+  },
+  {
+   "PersonAsset": "Yenny Rosario",
+   "PersonGuid": "04d21a11-b5dc-442d-baf8-5659421be253",
+   "PrefabKey": "Female019",
+   "TechnicalName": null,
+   "HasStory": false,
+   "Vendor": false,
+   "Eligible": true
+  }
+ ],
+ "SelectorPrefabsEligible": {
+  "Male009": 6,
+  "Female012": 5,
+  "Female006": 5,
+  "Female019": 4,
+  "Male012": 4,
+  "Female025": 4,
+  "Male010": 4,
+  "Female005": 4,
+  "Random Female 01": 3,
+  "Random Male 07": 3,
+  "Female016": 3,
+  "Male014": 3,
+  "Male018": 3,
+  "Male008": 3,
+  "Random Female 07": 2,
+  "Female008": 2,
+  "Male019": 2,
+  "Female020": 2,
+  "Random Female 06": 2,
+  "Female022": 2,
+  "Male015": 2,
+  "Female014": 2,
+  "Female002": 2,
+  "Female009": 2,
+  "Male003": 2,
+  "Random Female 08": 2,
+  "Male013": 2,
+  "Male006": 2,
+  "Random Male 01": 2,
+  "Random Female 05": 2,
+  "Male001": 2,
+  "Police Man": 2,
+  "Chef-4": 1,
+  "Random Male 02": 1,
+  "Random Male 05": 1,
+  "Random Male 03": 1,
+  "Male016": 1,
+  "Female015": 1,
+  "Female 08": 1,
+  "Female018": 1,
+  "Female007": 1,
+  "Female024": 1,
+  "Female010": 1,
+  "Female021": 1,
+  "Female011": 1,
+  "Female004": 1,
+  "Male005": 1,
+  "Female017": 1,
+  "Female001": 1,
+  "Random Male 06": 1,
+  "Male017": 1,
+  "Male004": 1,
+  "Male011": 1,
+  "Random Female 02": 1,
+  "Female003": 1,
+  "Female013": 1,
+  "Random Male 04": 1
+ }
+}
