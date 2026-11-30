@@ -1,0 +1,6 @@
+# The build context is staged by tools/publish-refs.sh; admit only the reference DLLs and manifest.
+*
+!Dockerfile
+!refs-manifest.txt
+!BepInEx/core/*.dll
+!BepInEx/interop/*.dll

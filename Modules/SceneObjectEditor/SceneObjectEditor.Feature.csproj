@@ -1,0 +1,11 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <Import Project="../../Base/GameReferences.props" />
+  <PropertyGroup><DefineConstants Condition="'$(VerifyEditor)' == 'true'">$(DefineConstants);VERIFY_EDITOR</DefineConstants></PropertyGroup>
+  <ItemGroup>
+    <Reference Include="UnityEngine.AnimationModule"><HintPath>$(GameDir)/BepInEx/interop/UnityEngine.AnimationModule.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="UnityEngine.ImageConversionModule" Condition="'$(VerifyEditor)' == 'true'"><HintPath>$(GameDir)/BepInEx/interop/UnityEngine.ImageConversionModule.dll</HintPath><Private>false</Private></Reference>
+    <ProjectReference Include="../../Base/Host/NivalisModdingToolkit.csproj" />
+    <Compile Include="../../Tests/Integration/SceneEditorIntegrationCheck.cs" Condition="'$(VerifyEditor)' == 'true'" />
+    <Compile Include="../../Tests/Integration/ScenePropInspection.cs" Condition="'$(VerifyEditor)' == 'true'" />
+  </ItemGroup>
+</Project>

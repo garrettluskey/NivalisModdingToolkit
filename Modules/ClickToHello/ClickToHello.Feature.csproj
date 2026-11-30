@@ -1,0 +1,7 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <Import Project="../../Base/GameReferences.props" />
+  <ItemGroup>
+    <ProjectReference Include="../../Base/Host/NivalisModdingToolkit.csproj" />
+    <Compile Include="../../API/Npcs/CrowdEligibility.cs;../../API/Quests/QuestSpec.cs;../../API/Quests/QuestSpecValidator.cs;../../API/Quests/QuestNpcResolver.cs;../../API/Quests/QuestSession.cs;../../API/Quests/QuestDialogue.cs;../../API/Quests/QuestGuide.cs;../../API/Quests/QuestRuntimeChannel.cs;../../API/Quests/QuestCandidates.cs" />
+  </ItemGroup>
+</Project>

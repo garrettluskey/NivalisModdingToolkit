@@ -1,0 +1,111 @@
+{
+ "Source": "GET /quest-candidates rows for both role GUIDs on the return visit to 13_Stacks (trimmed; session instance ids omitted)",
+ "Captures": [
+  {
+   "CapturedAt": "2026-11-14T19:27:57.2836989-06:00",
+   "ActiveScene": "13_Stacks",
+   "PlayerPosition": {
+    "X": 65.34513,
+    "Y": -3.8573263,
+    "Z": -97.51643
+   },
+   "Rows": [
+    {
+     "PersonAsset": "Rollant Rakes",
+     "PrefabKey": "Random Male 05_2",
+     "Scene": "13_Stacks",
+     "Position": {
+      "X": 82.45945,
+      "Y": -1.2093639,
+      "Z": -85.00956
+     },
+     "Identity": {
+      "Kind": "person",
+      "PersonGuid": "72ff6c16-0976-4a1c-ae13-6249abab2c98",
+      "Prefab": null,
+      "Scene": null
+     },
+     "HasStory": false,
+     "Vendor": false,
+     "InConversation": false,
+     "Eligible": true,
+     "Rejection": null
+    },
+    {
+     "PersonAsset": "Damian Rakes",
+     "PrefabKey": "Waiter_2",
+     "Scene": "13_Stacks",
+     "Position": {
+      "X": 8.12146,
+      "Y": 3.4831924,
+      "Z": -103.20384
+     },
+     "Identity": {
+      "Kind": "person",
+      "PersonGuid": "feca64e4-b833-4cc7-8bcf-e328e8369f9b",
+      "Prefab": null,
+      "Scene": null
+     },
+     "HasStory": false,
+     "Vendor": false,
+     "InConversation": false,
+     "Eligible": true,
+     "Rejection": null
+    }
+   ]
+  },
+  {
+   "CapturedAt": "2026-11-14T19:28:12.2193189-06:00",
+   "ActiveScene": "13_Stacks",
+   "PlayerPosition": {
+    "X": 64.03647,
+    "Y": -3.9399996,
+    "Z": -89.51579
+   },
+   "Rows": [
+    {
+     "PersonAsset": "Rollant Rakes",
+     "PrefabKey": "Random Male 05_2",
+     "Scene": "13_Stacks",
+     "Position": {
+      "X": 67.85707,
+      "Y": -4.0145984,
+      "Z": -85.60311
+     },
+     "Identity": {
+      "Kind": "person",
+      "PersonGuid": "72ff6c16-0976-4a1c-ae13-6249abab2c98",
+      "Prefab": null,
+      "Scene": null
+     },
+     "HasStory": false,
+     "Vendor": false,
+     "InConversation": false,
+     "Eligible": true,
+     "Rejection": null
+    },
+    {
+     "PersonAsset": "Damian Rakes",
+     "PrefabKey": "Waiter_2",
+     "Scene": "13_Stacks",
+     "Position": {
+      "X": 8.12146,
+      "Y": 3.4831924,
+      "Z": -103.20384
+     },
+     "Identity": {
+      "Kind": "person",
+      "PersonGuid": "feca64e4-b833-4cc7-8bcf-e328e8369f9b",
+      "Prefab": null,
+      "Scene": null
+     },
+     "HasStory": false,
+     "Vendor": false,
+     "InConversation": false,
+     "Eligible": true,
+     "Rejection": null
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,33 @@
+﻿{
+    "Baseline":  "G:\\.tmp\\nivalis-saves\\two-ends-20261114\\manifest.json",
+    "BaselineCapturedAt":  "2026-11-14T19:24:23.9638201-06:00",
+    "ComparedAt":  "2026-11-14T19:28:52.9468020-06:00",
+    "Unchanged":  14,
+    "Differences":  [
+                        {
+                            "State":  "added",
+                            "Name":  "AUTOSAVE_2026_11_15_01_24_47.png",
+                            "AutoSave":  true,
+                            "LastWriteUtc":  "2026-11-15T01:24:47.6020737Z"
+                        },
+                        {
+                            "State":  "added",
+                            "Name":  "AUTOSAVE_2026_11_15_01_24_47.sav",
+                            "AutoSave":  true,
+                            "LastWriteUtc":  "2026-11-15T01:24:47.8367386Z"
+                        },
+                        {
+                            "State":  "removed",
+                            "Name":  "AUTOSAVE_2026_11_13_16_41_18.png",
+                            "AutoSave":  true,
+                            "LastWriteUtc":  "2026-11-13T16:41:18.1014817Z"
+                        },
+                        {
+                            "State":  "removed",
+                            "Name":  "AUTOSAVE_2026_11_13_16_41_18.sav",
+                            "AutoSave":  true,
+                            "LastWriteUtc":  "2026-11-13T16:41:18.2576639Z"
+                        }
+                    ],
+    "Attribution":  "Differences are not attributed: autosaves and manual saves also write here. See Quests/PHASE0.md (G2)."
+}

@@ -1,0 +1,101 @@
+# Builds the release zip inside the private refs image and publishes it as a GitHub Release.
+# Triggered only by pushing a version tag (vX.Y.Z) that points at a commit on main. See RELEASING.md.
+name: Release
+
+on:
+  push:
+    tags: ['v*']
+
+permissions: {}
+
+concurrency:
+  group: release-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  build:
+    name: Test and package
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    permissions:
+      contents: read
+      packages: read # pull the private refs image with GITHUB_TOKEN
+    container:
+      # Private: game/BepInEx reference DLLs at /refs. Refresh with tools/publish-refs.sh (pushes :latest).
+      image: ghcr.io/garrettluskey/nivalis-modding-toolkit-refs:latest
+      credentials:
+        username: ${{ github.actor }}
+        password: ${{ secrets.GITHUB_TOKEN }}
+    outputs:
+      version: ${{ steps.version.outputs.version }}
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v7
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+
+      - name: Validate tag
+        id: version
+        shell: bash
+        env:
+          TAG: ${{ github.ref_name }}
+        run: |
+          set -euo pipefail
+          if [[ ! "$TAG" =~ ^v[0-9]+\.[0-9]+\.[0-9]+(-(0|[1-9][0-9]*|[0-9]*[A-Za-z-][0-9A-Za-z-]*)(\.(0|[1-9][0-9]*|[0-9]*[A-Za-z-][0-9A-Za-z-]*))*)?$ ]]; then
+            echo "::error::Tag '$TAG' is not vX.Y.Z (optionally vX.Y.Z-suffix)."
+            exit 1
+          fi
+          git config --global --add safe.directory "$GITHUB_WORKSPACE"
+          if ! git merge-base --is-ancestor "$GITHUB_SHA" origin/main; then
+            echo "::error::Tagged commit $GITHUB_SHA is not on origin/main. Tag a commit on main."
+            exit 1
+          fi
+          echo "version=${TAG#v}" >> "$GITHUB_OUTPUT"
+
+      - name: Test
+        run: dotnet test Tests/NivalisNightsMod.Tests.csproj -c Release -p:GameDir=/refs --nologo
+
+      - name: Package
+        shell: bash
+        env:
+          VERSION: ${{ steps.version.outputs.version }}
+        run: |
+          set -euo pipefail
+          bash ./build.sh --package --version "$VERSION" --game-dir /refs
+          zip="artifacts/NivalisModdingToolkit-$VERSION.zip"
+          if [[ ! -f "$zip" ]]; then echo "::error::build.sh --package did not produce $zip."; exit 1; fi
+
+      - name: Upload zip
+        uses: actions/upload-artifact@v7
+        with:
+          name: release-zip
+          path: artifacts/NivalisModdingToolkit-${{ steps.version.outputs.version }}.zip
+          if-no-files-found: error
+          retention-days: 7
+
+  release:
+    name: Publish GitHub Release
+    needs: build
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    permissions:
+      contents: write # create the release and upload the asset
+    steps:
+      - name: Download zip
+        uses: actions/download-artifact@v8
+        with:
+          name: release-zip
+          path: dist
+
+      - name: Create release
+        env:
+          GH_TOKEN: ${{ github.token }}
+          TAG: ${{ github.ref_name }}
+          VERSION: ${{ needs.build.outputs.version }}
+        run: |
+          set -euo pipefail
+          prerelease=()
+          if [[ "$VERSION" == *-* ]]; then prerelease=(--prerelease); fi
+          gh release create "$TAG" "dist/NivalisModdingToolkit-$VERSION.zip" \
+            --repo "$GITHUB_REPOSITORY" --verify-tag --title "$TAG" --generate-notes "${prerelease[@]}"

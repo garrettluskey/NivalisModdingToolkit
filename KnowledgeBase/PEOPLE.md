@@ -1,0 +1,1642 @@
+---
+update_policy: "Do not update without user permission"
+---
+
+# People
+
+## Overview
+
+People and named character references extracted from the base-game English localization, serialized character assets, dialogue, and quest data. Includes androids and persona constructs. Story spoilers follow.
+
+The extraction covers 1,589 NPC localization records and all 1,815 API-indexed dialogue definitions. This list retains 1,626 deduplicated entries, including 1,447 name-only records whose role and distinct in-game use are not established. Generic speaker slots, anonymous roles, terminals, and audio-log labels are excluded.
+
+Known aliases are grouped under the localized name. Unresolved mention-only identities stay separate rather than being guessed. Unloaded dialogue and incidental mentions may still be missing. Source IDs are preserved in comments; `loc` IDs refer to `LocFile_En` in `resources.assets` (TextAsset 1086).
+
+## Elements
+
+- **Aaron Hauser** — Name-only NPC record; role not established. <!-- Sources: loc:ab6f0df672ed08c4197938c1f49114ea -->
+- **Abel Gilson** — Name-only NPC record; role not established. <!-- Sources: loc:e21d7ba322551cf4bac52bf51830c02b -->
+- **Ada Andresen** — Name-only NPC record; role not established. <!-- Sources: loc:c1eddfbc9efae084f929fb5206b06ab5 -->
+- **Ada O'Donnell** — Name-only NPC record; role not established. <!-- Sources: loc:1ab056f6e65d31c459eeb667518d7f63 -->
+- **Adam Cervantes** — Name-only NPC record; role not established. <!-- Sources: loc:f9564ec4d1e0923489a252a902f27069 -->
+- **Adam Dahl** — Name-only NPC record; role not established. <!-- Sources: loc:74d8cf6a39de0b049818831abd49fdb2 -->
+- **Adam Snell** — Name-only NPC record; role not established. <!-- Sources: loc:83e55f9c27056b240a8a0755c19702e9 -->
+- **Adam Swann** — Name-only NPC record; role not established. <!-- Sources: loc:b362cbad52b781b468b537c275d87c86 -->
+- **Addy Curie** — Name-only NPC record; role not established. <!-- Sources: loc:7ddc139e64134364e81c810228a73300 -->
+- **Addy Hoan** — Name-only NPC record; role not established. <!-- Sources: loc:aaa02b26ea605114d92cf7cd1e7dd51e -->
+- **Adelina Richard** — Name-only NPC record; role not established. <!-- Sources: loc:00c056969d238544d8406dddacb5f633 -->
+- **Adi Dodwin** — Name-only NPC record; role not established. <!-- Sources: loc:35b055d35eb79b5439d675c5563fb17f -->
+- **Adil Cooney** — Name-only NPC record; role not established. <!-- Sources: loc:518ebbb21e4efc14f890fc7dd6dc824d -->
+- **Adria Pocket** — Name-only NPC record; role not established. <!-- Sources: loc:90a6b87898c3c4f458525f5ecc4019a1 -->
+- **Adrian Dawson** — Name-only NPC record; role not established. <!-- Sources: loc:440c6b8c48bf7804795efc67f0378fe8 -->
+- **Adrian Nowak** — Name-only NPC record; role not established. <!-- Sources: loc:064077a84123f024fb3fb6bdcdf79e4a -->
+- **Adrienne McAlister** — Name-only NPC record; role not established. <!-- Sources: loc:ca292985bdcfa4e4496ea329c4b77d2e -->
+- **Adrienne Neagu** — Name-only NPC record; role not established. <!-- Sources: loc:6623bbbb8f858c8498d2c86573c0dfad -->
+- **Aella García** — Name-only NPC record; role not established. <!-- Sources: loc:a8324f6949b9a9b4bbe5fd5287a0be37 -->
+- **Aengus Prince** — A disgraced former mathematician who now runs a profitable catering business. <!-- Sources: loc:d35660c906f8b0647bc9425a5f26b02c; speaker:Ntt_C9C0FB0B; Dlg_12434599; Dlg_3A467F88; d35660c906f8b0647bc9425a5f26b02c -->
+- **Aerona Owen** — Name-only NPC record; role not established. <!-- Sources: loc:187d650fd2f967a4cb8fb4b8a307badf -->
+- **Aerona Peak** — Name-only NPC record; role not established. <!-- Sources: loc:790d6237adf75264ea411376fd3da491 -->
+- **Aesop Hext** — Name-only NPC record; role not established. <!-- Sources: loc:dd60189caba85374986360ca54a2bde7 -->
+- **Aga Lowe** — Name-only NPC record; role not established. <!-- Sources: loc:c1dc482ca3008d143bae1dafbc624117 -->
+- **Agata Wechsler** — Name-only NPC record; role not established. <!-- Sources: loc:1adc00cffbdc3e446ba0e3a6194453a9 -->
+- **Agent Teleshko** (also Agent Beef, Teleshko) — A CorpSec local community action investigator. <!-- Sources: loc:9f91a3dccaab42240a2da761ee31b8cc; speaker:Ntt_2B1C9A1E; Dlg_13B2FE2E; Dlg_41ED6EE5; 9f91a3dccaab42240a2da761ee31b8cc; Dlg_1720922D; FFr_DB126A5D; DFr_111D1A18; DFr_69835C2A; DFr_2B5EA569 -->
+- **Aiden Siegel** — Name-only NPC record; role not established. <!-- Sources: loc:039d85e99c23be6439339358154a43c8 -->
+- **Aileen Nickleby** — Name-only NPC record; role not established. <!-- Sources: loc:d2df8e6996c4c404e92476af59f1c063 -->
+- **Aimi Salome** — Name-only NPC record; role not established. <!-- Sources: loc:92f38bf39024ec84c8336930516cf9dc -->
+- **Aina Holtman** — Name-only NPC record; role not established. <!-- Sources: loc:bdda05beecd3a5e4395790986c365615 -->
+- **Ainhara Das** — Name-only NPC record; role not established. <!-- Sources: loc:fb313a5a6c462a74e9cddd25f37e9566 -->
+- **Aisha Silveira** — Name-only NPC record; role not established. <!-- Sources: loc:6f6183e80e194904bba42102dff5eed1 -->
+- **Aiza Herriot** — Name-only NPC record; role not established. <!-- Sources: loc:7292c25d85a61d04d88fceb65a6890ff -->
+- **Akiko Peyoun** — Name-only NPC record; role not established. <!-- Sources: loc:0d6bb24806489f74fa507df972ac621a -->
+- **Akuchi Aarens** — Name-only NPC record; role not established. <!-- Sources: loc:67f3b30a98d76a946a0eeaa215b71b21 -->
+- **Alain Ardovini** — Name-only NPC record; role not established. <!-- Sources: loc:ed969a4b98b95e04d985c62c1a7a9dca -->
+- **Alan Douglas** — Name-only NPC record; role not established. <!-- Sources: loc:027605973a1759b4aa27f6688f87b567 -->
+- **Alan Fontus** — A geneticist who perfected life-extension technology after failing to save his late wife Ariadne. <!-- Sources: loc:43d9a77a8de1d7641a3101d224cd3ea0; speaker:Ntt_47EFC7D8; Dlg_54C9DB4F; Dlg_775D769F; 43d9a77a8de1d7641a3101d224cd3ea0; Dlg_A13DB5D0 -->
+- **Alayah Brent** — Name-only NPC record; role not established. <!-- Sources: loc:ac5d0027b9c57654a8044d810863e879 -->
+- **Alayna Nicole** — A zero-gravity gymnast mentioned by Kai Reston. <!-- Sources: Dlg_BDF71982; DFr_A7F96629 -->
+- **Alba Niftrik** — Name-only NPC record; role not established. <!-- Sources: loc:cfbfe538c8623a74fa70744977c33537 -->
+- **Albert Claeys** — Name-only NPC record; role not established. <!-- Sources: loc:d82034f60923df449bfea81fcdcce45c -->
+- **Albert Rosenberg** — Name-only NPC record; role not established. <!-- Sources: loc:49991c8c944741d47a8432dd1ebc6a0f -->
+- **Albert Snyder** — Name-only NPC record; role not established. <!-- Sources: loc:adab8e70091b9de4ea7f439ebb38cb83 -->
+- **Albina Connery** — Name-only NPC record; role not established. <!-- Sources: loc:bae298445f243ba4a967f08877b66352 -->
+- **Albina Watson** — Name-only NPC record; role not established. <!-- Sources: loc:64331ea839a1c6542ab6d8c69d23d782 -->
+- **Alda Ferraro** — Name-only NPC record; role not established. <!-- Sources: loc:86931f4a8c8b3b14e8ce0f6879d89563 -->
+- **Ale Evers** — Name-only NPC record; role not established. <!-- Sources: loc:4ebc08c93dd323e4bbf7046e9e67b135 -->
+- **Alena Bellini** — Name-only NPC record; role not established. <!-- Sources: loc:2ae438ded4f4c404f8db44bca69a4681 -->
+- **Alex Townsend** — Name-only NPC record; role not established. <!-- Sources: loc:98e5ee9d3c7fd7c44bff56557c4a3999 -->
+- **Alexander** — A security worker who grew up in Undertown with his twin sister Alexandria. <!-- Sources: loc:6c9caf5bf4eb62b429b7d8b3977e1916; speaker:Ntt_77C2F6EA; Dlg_1387EDE7; Dlg_45BEB91C; 6c9caf5bf4eb62b429b7d8b3977e1916; Dlg_AE350D4B -->
+- **Alexandra Baas** — Name-only NPC record; role not established. <!-- Sources: loc:2ae41cb02e8ad15478ec3008f9c272f0 -->
+- **Alexandra Gale** — Name-only NPC record; role not established. <!-- Sources: loc:19d85838fa7667d4ea9ac514bbca9b68 -->
+- **Alexandra Janson** — Name-only NPC record; role not established. <!-- Sources: loc:b205cf1a5a204e344942c0f116b72031 -->
+- **Alexandra Mas** — Name-only NPC record; role not established. <!-- Sources: loc:76cd9ef202650424bae788547cbed4b2 -->
+- **Alexandria** — A security worker who grew up in Undertown with her twin brother Alexander. <!-- Sources: loc:e52f08cda58953147b7633f00cdc08e2; speaker:Ntt_F4D5BF52; Dlg_4CAA2882; Dlg_68650983; e52f08cda58953147b7633f00cdc08e2; Dlg_AE350D4B -->
+- **Alexis Daniels** — Name-only NPC record; role not established. <!-- Sources: loc:13ad059bf0fc34e489f708a413ea0d91 -->
+- **Alfie Gunfibel** (also Alfie) — A former nightclub owner required to provide therapy through the Sanguine Minds Therapy Project after his assets were seized. <!-- Sources: loc:4abc94532e15d3f4ea09290cbd34652e; speaker:Ntt_B75F0339; Dlg_0363E0CA; Dlg_4F6C49FB; 4abc94532e15d3f4ea09290cbd34652e; FFr_00E1FAE4 -->
+- **Alfred Sanz** — Name-only NPC record; role not established. <!-- Sources: loc:aff5dfe605aab0c4683e3236dd4edf9d -->
+- **Alia Little** — Name-only NPC record; role not established. <!-- Sources: loc:c4e564ad196aaa841934e86109ab84d6 -->
+- **Alice Larue** — Name-only NPC record; role not established. <!-- Sources: loc:bc7912fdf404aa648bd562c5a4ffc909 -->
+- **Alice Monday** — Name-only NPC record; role not established. <!-- Sources: loc:9feb1a27510614d4786115fd6606dd4e -->
+- **Alicia Lindquist** — Name-only NPC record; role not established. <!-- Sources: loc:37e7d62c4d1094642a3ea4a716e559c0 -->
+- **Alicia Wang** — Name-only NPC record; role not established. <!-- Sources: loc:7932e9243bfe159428a6cf92f3448f78 -->
+- **Alisa Irving** — Name-only NPC record; role not established. <!-- Sources: loc:0f23cbcf25b5d5541aa6c24123fb8d82 -->
+- **Alishia Korhonen** — Name-only NPC record; role not established. <!-- Sources: loc:8aa8b5c76e069bc4c8bb0719dc40be86 -->
+- **Alivia Messana** — Name-only NPC record; role not established. <!-- Sources: loc:931ecd5befadd764cac892968eec3fea -->
+- **Aliz Macková** — Name-only NPC record; role not established. <!-- Sources: loc:21e25383485f45a4e9be54bae8a6f196 -->
+- **Allison MacBay** — Name-only NPC record; role not established. <!-- Sources: loc:490ac54ba8d5c9f46a72e291d8944b9d -->
+- **Alma Beulen** — Name-only NPC record; role not established. <!-- Sources: loc:8ad2bc508e844fc4f971b48c7165299f -->
+- **Alma Cannon** — Name-only NPC record; role not established. <!-- Sources: loc:f94ed93e3b03563489470d1f804fb0c2 -->
+- **Altan Linton** — Name-only NPC record; role not established. <!-- Sources: loc:fa31fc2f2fd76ef48bb4554400bd2973 -->
+- **Alvin Bader** — Name-only NPC record; role not established. <!-- Sources: loc:669beb77e631e3d4899e9547ba4e21d4 -->
+- **Alvíss Tighe** — Name-only NPC record; role not established. <!-- Sources: loc:ba111f7b7bae502409b4e542bede1108 -->
+- **Alwin Marks** — Name-only NPC record; role not established. <!-- Sources: loc:212ae75c95e1ec04a90fcda293e32334 -->
+- **Alyn Curie** — Name-only NPC record; role not established. <!-- Sources: loc:c809946ef2b2a29409ad7751a14ff85d -->
+- **Amahia Todaro** — Name-only NPC record; role not established. <!-- Sources: loc:c754b81998aa5b340bcf283a170a329b -->
+- **Amalia Siegert** — Name-only NPC record; role not established. <!-- Sources: loc:d1967e93269a4404e97f0de98bcc29be -->
+- **Amalia Wanderley** — Name-only NPC record; role not established. <!-- Sources: loc:e582e599a17ee1e448cf1e2aa5e9f2b9 -->
+- **Amanda North** — Name-only NPC record; role not established. <!-- Sources: loc:1add29b5ba693284293f5f6a5b38303a -->
+- **Ambrosius Lee** — Name-only NPC record; role not established. <!-- Sources: loc:e7d568ab95d1af644be97b74aff6ff08 -->
+- **Ameli Parish** — Name-only NPC record; role not established. <!-- Sources: loc:f65841aa9824ccd48b802371f9e82556 -->
+- **Amelia Derrickson** — Name-only NPC record; role not established. <!-- Sources: loc:b3e43adda7944cf4e8e6d1fe20329aae -->
+- **Amie Friis** — Name-only NPC record; role not established. <!-- Sources: loc:f5bda627cbe010a41bf1adde9cf2e43f -->
+- **Amina Deacon** — Name-only NPC record; role not established. <!-- Sources: loc:cf39fc3b9362c884099cac7e6b1be507 -->
+- **Amoura Kipling** — Name-only NPC record; role not established. <!-- Sources: loc:08f1b586229a7354a8726841ce34fd2a -->
+- **Amrita Adami** — Name-only NPC record; role not established. <!-- Sources: loc:25561656dee2b1c4cbaabd71bc4db615 -->
+- **Ana María Agosti** — Name-only NPC record; role not established. <!-- Sources: loc:fb55c5a8801d5084cb2b6298cf2f7df9 -->
+- **Anabela Lin** — Name-only NPC record; role not established. <!-- Sources: loc:77033c9cfd6ec7e438c91f4b838449a9 -->
+- **Anand Merino** — Name-only NPC record; role not established. <!-- Sources: loc:a33d92ac93718ae4d8e07ef7f9cb2935 -->
+- **Anand Sastre** — Name-only NPC record; role not established. <!-- Sources: loc:84087f43eae2b474fbeb6c055687a406 -->
+- **Anaís Royston** — Name-only NPC record; role not established. <!-- Sources: loc:f2951802ab702834d871ddb08e756311 -->
+- **Andrea Cellini** (also Andrea) — A jazz singer from the lower sectors affected by the criminalization of jazz. <!-- Sources: loc:12b749583dbdac549807ff1423942bc5; speaker:Ntt_A5F46049; Dlg_007F8593; Dlg_4AF36288; 12b749583dbdac549807ff1423942bc5; FFr_3BC31E7B -->
+- **Andrea Monroe** — Name-only NPC record; role not established. <!-- Sources: loc:fd48b945ed96bcb4a939e27ad6bb4e18 -->
+- **Andrea Van Dael** — Name-only NPC record; role not established. <!-- Sources: loc:f5838021bb7d40c4cbed950730755625 -->
+- **Andreas Reardon** — Name-only NPC record; role not established. <!-- Sources: loc:cfbd9367e97f96d40b18df01c4d454bd -->
+- **Andressa Miles** — Name-only NPC record; role not established. <!-- Sources: loc:cf2aad8190ded2a40933f0cc8a47a950 -->
+- **Aneta Rush** — Name-only NPC record; role not established. <!-- Sources: loc:ffd8dac36defd5f4aad3e81e24e64a4b -->
+- **Angela Patyn** — Name-only NPC record; role not established. <!-- Sources: loc:3f7d3388d2a759b4e9d88545d928b845 -->
+- **Angelė Rosenberger** — Name-only NPC record; role not established. <!-- Sources: loc:778b786398e178047a451eb1cde188ea -->
+- **Ani Beatty** — Name-only NPC record; role not established. <!-- Sources: loc:7a698b4b462432d478c03b8019c6f4db -->
+- **Anika Corvi** — Name-only NPC record; role not established. <!-- Sources: loc:a7273d13587a85141a754831dbe9cef5 -->
+- **Anil Gilroy** — Name-only NPC record; role not established. <!-- Sources: loc:4aea4bb60d092fd488228a0185ebe0bd -->
+- **Anita De Lang** — Name-only NPC record; role not established. <!-- Sources: loc:4e3b46cf757fb6047b8991719a6c2e44 -->
+- **Anita Varga** — Name-only NPC record; role not established. <!-- Sources: loc:d9c85b0cf7878d942bd58af937bc8d58 -->
+- **Anjali Carran** — Name-only NPC record; role not established. <!-- Sources: loc:01456ba244c9c4d4e841942aa32e52e6 -->
+- **Anjali Cheng** — Name-only NPC record; role not established. <!-- Sources: loc:a91db8f42041fe946a24373862010d8a -->
+- **Anke Zambrano** — Name-only NPC record; role not established. <!-- Sources: loc:9079f4eb6c3ca02468a6c05e7f36cb55 -->
+- **Ann Van Can** — Name-only NPC record; role not established. <!-- Sources: loc:3beffb25a2a0f1a4a9e3283ea8e76ee0 -->
+- **Anna Hamilton** — Name-only NPC record; role not established. <!-- Sources: loc:df004b70351859942b873515aa935bf4 -->
+- **Anna St Pierre** — Name-only NPC record; role not established. <!-- Sources: loc:9397b737d1ed03343a9ca5f1a890d4d2 -->
+- **Anne Schoorl** — Name-only NPC record; role not established. <!-- Sources: loc:986671b7eace8514585fcbbf2355c577 -->
+- **Anne Swain** — Name-only NPC record; role not established. <!-- Sources: loc:406b139614f4fd44ca5ec2b2472be738 -->
+- **Annika Rieck** — Name-only NPC record; role not established. <!-- Sources: loc:75c0884b0f78ab24bacb5e68b5ba1f77 -->
+- **Antero Sharpe** — Name-only NPC record; role not established. <!-- Sources: loc:ac0149e81ed62394ca145c18090c465b -->
+- **Anthony G** — Artist and musician mentioned in dialogue. <!-- Sources: Dlg_1CAD5C07; Dlg_39790398 -->
+- **Antonina Banner** — Name-only NPC record; role not established. <!-- Sources: loc:fdde64bb3aed8e44dbabf98c07d405ec -->
+- **Anuja Ng** — Name-only NPC record; role not established. <!-- Sources: loc:da59952fa905fa94c93d263d851466e1 -->
+- **April Williams** — Name-only NPC record; role not established. <!-- Sources: loc:d9d71ecbd83f7da4d81a0f6bafd19e6a -->
+- **Aranza Saari** — Name-only NPC record; role not established. <!-- Sources: loc:d88c8ce70f29b9d4ba6f08c1adb16544 -->
+- **Arax Pulse** — Name-only NPC record; role not established. <!-- Sources: loc:4e4160bd4367efe46971c659f20dd4e8 -->
+- **Arcadia Warner** — Name-only NPC record; role not established. <!-- Sources: loc:158cbc4732bca6a49a3321252949e1c6 -->
+- **Argentina Magro** — Name-only NPC record; role not established. <!-- Sources: loc:44e6289fdb6fd6c4988d13471730c57d -->
+- **Ariadne** — Alan Fontus’s late wife. <!-- Sources: 43d9a77a8de1d7641a3101d224cd3ea0 -->
+- **Ariane Wojda** — Name-only NPC record; role not established. <!-- Sources: loc:35975a4230e2cdc4fa88d66744b56c85 -->
+- **Arin Sims** — Name-only NPC record; role not established. <!-- Sources: loc:e7c96fbde82d1bf4caf14e8c07bdf442 -->
+- **Arjun Oberto** — Name-only NPC record; role not established. <!-- Sources: loc:d0975d8e0a33de542947a738acab1a11 -->
+- **Arlette Wickham** — Name-only NPC record; role not established. <!-- Sources: loc:9c25f685c1c6e644abe5f2306d0b8252 -->
+- **Armands Montero** — Name-only NPC record; role not established. <!-- Sources: loc:7ce7c9f21170b974d9cb2c74833c4484 -->
+- **Arminius Sepp** — Name-only NPC record; role not established. <!-- Sources: loc:d836c51f638eb414f9034976d3c9fa22 -->
+- **Arsen Loris** — Name-only NPC record; role not established. <!-- Sources: loc:eb7642799981075429362bc30d316aa4 -->
+- **Arsenio Tuft** — Name-only NPC record; role not established. <!-- Sources: loc:26d157f04f6131443a753ff58b1ff433 -->
+- **Artemis** — Someone Mizzy speaks to about filling seats. <!-- Sources: Dlg_5AE2BBC1; DFr_40B0AB9A -->
+- **Arthur Sun** — Name-only NPC record; role not established. <!-- Sources: loc:c66dce14a1754e4489cde30f7a4a35f4 -->
+- **Artur Lehr** — Name-only NPC record; role not established. <!-- Sources: loc:81b2384d580b493428cfdc588d0935a6 -->
+- **Arvid Bendtsen** — Name-only NPC record; role not established. <!-- Sources: loc:86e1a99d7dde613428e9f5bfd6fc7eaa -->
+- **Aryana Flynn** — Name-only NPC record; role not established. <!-- Sources: loc:26688d45d4c594a4e9bdc597cb1516a2 -->
+- **Ash Gonic** — Name-only NPC record; role not established. <!-- Sources: loc:4815efafe6c83ce41925396dce729cf6 -->
+- **Ashok Singh** — Name-only NPC record; role not established. <!-- Sources: loc:ed6ec8d1762db4345a689553fd73cc7f -->
+- **Ashwin Chopra** — A cleaner living in Eastern Residential. <!-- Sources: loc:7bcefb308a75ef94ab672b02f505138b; speaker:AshwinChopra; Dlg_0B01A9C2; Dlg_0F73E8BC -->
+- **Aska Hosaka** — A waiter living in Lowtown. <!-- Sources: loc:dde608a0697d49545af8cb264fc7cbff; speaker:AskaHosaka; Dlg_17475616; Dlg_4D1A2A46 -->
+- **Aslan Iversen** — Name-only NPC record; role not established. <!-- Sources: loc:3ef4607f8def375439057b6b49ea49c9 -->
+- **Asterius Lundin** — Name-only NPC record; role not established. <!-- Sources: loc:8dc2ca774cb3f4744948c876263b7adb -->
+- **Astria Flores** — Name-only NPC record; role not established. <!-- Sources: loc:0813ec59554131a4ab5d2298545b60a9 -->
+- **Astria Rose** — Name-only NPC record; role not established. <!-- Sources: loc:7c4fd00b7399de24ca715d7b6c952e6b -->
+- **Atalia Devi** — Name-only NPC record; role not established. <!-- Sources: loc:9988ae1390ce8fd4399743d8ad4ddbd4 -->
+- **Audie Clausen** — Name-only NPC record; role not established. <!-- Sources: loc:cae547e9061bbdf4fb04ff991377779c -->
+- **Augusto Joiner** — Name-only NPC record; role not established. <!-- Sources: loc:95044d830b43ecb46a98b5588c89e206 -->
+- **Aureliana Nolan** — Name-only NPC record; role not established. <!-- Sources: loc:cdc72a28c2dc3cc4cb510e5cdbda8bc2 -->
+- **Aurica Jiang** — Name-only NPC record; role not established. <!-- Sources: loc:a5d82a47d2e3db64ea08096025e985d1 -->
+- **Auróra Mack** — Name-only NPC record; role not established. <!-- Sources: loc:ad6e65171b0fcfe4b98397dc018fd264 -->
+- **Ava** — An advanced automata who describes herself as having little more to say about her background. <!-- Sources: loc:a833a81e372f1484c91b8b89c31a5df1; speaker:Ntt_DC270F89; Dlg_002F1B5A; Dlg_00C3E2BE; a833a81e372f1484c91b8b89c31a5df1; Dlg_F79E9A55; Dlg_4C214CA3 -->
+- **Avani Perry** — Name-only NPC record; role not established. <!-- Sources: loc:4be515b8f6abbe54d8896b096e5de2df -->
+- **Avelino Jeffries** — Name-only NPC record; role not established. <!-- Sources: loc:8a0163949f5be3340a557867ce523238 -->
+- **Awee Ashton** — Name-only NPC record; role not established. <!-- Sources: loc:6b1ae912f4b9ca94ab363463682218ed -->
+- **Axel Zapatero** — Name-only NPC record; role not established. <!-- Sources: loc:a4738c95dfe32f94d8f71751a964d2b3 -->
+- **Ayanna Sullivan** — Name-only NPC record; role not established. <!-- Sources: loc:49124305d922ce6459c686b8b0043e58 -->
+- **Aybek Ridley** — Name-only NPC record; role not established. <!-- Sources: loc:7ce8e36665ae6124f8957a8f19ae532d -->
+- **Ayo Parkins** — Name-only NPC record; role not established. <!-- Sources: loc:8d45f0f68b4bdb64488e398abd497f3a -->
+- **Ayvee Cooper** — Name-only NPC record; role not established. <!-- Sources: loc:37a26b2af540aa944bd317862b339746 -->
+- **Azalea Dean** — Name-only NPC record; role not established. <!-- Sources: loc:68a49ab74c94c2d4e9ffa0407629d1ca -->
+- **Azra Green** — Name-only NPC record; role not established. <!-- Sources: loc:afcad40118855b64dac2f1596f122236 -->
+- **Aïcha Curry** — Name-only NPC record; role not established. <!-- Sources: loc:48b93b6c29967fe47a643ec9de4aa9f7 -->
+- **Bahman Baudin** — Name-only NPC record; role not established. <!-- Sources: loc:e132ba2cf05fddf4da0a3339278058a1 -->
+- **Bala Fontaine** — Name-only NPC record; role not established. <!-- Sources: loc:ed089e550b4f1b74da2a6ef3ab77387f -->
+- **Banor** — A former employee of Thaddeus who now works for the player and offers advice. <!-- Sources: loc:f9c8fd499699fd74b838200ed59441ec; speaker:Ntt_A23B2702; Dlg_06DDDC94; Dlg_0C49C947; f9c8fd499699fd74b838200ed59441ec; Dlg_A0295837; Dlg_5DC1F1B2 -->
+- **Barica Nielson** — Name-only NPC record; role not established. <!-- Sources: loc:2ede59a68dfad31448e47bcb37b669a6 -->
+- **Barry Lesauvage** — Name-only NPC record; role not established. <!-- Sources: loc:314d7a6efe5f36443a156ca3c1a011d5 -->
+- **Basil Derby** — Name-only NPC record; role not established. <!-- Sources: loc:7e1ee985f2032df4182b3fec11da0bab -->
+- **Basil Ryder** — Name-only NPC record; role not established. <!-- Sources: loc:8fde80adade00c14bbd7c65a28f6791a -->
+- **Basilia Groen** — Name-only NPC record; role not established. <!-- Sources: loc:555cbec485f5414408e5d9454209f82d -->
+- **Batya Fay** — Name-only NPC record; role not established. <!-- Sources: loc:e48fc53d2d14f0748ae0ad5f2f7412f6 -->
+- **Bayley Pfeiffer** — Name-only NPC record; role not established. <!-- Sources: loc:5a8fdd9d1d4ba5148a3673496edbaba3 -->
+- **Bea Chaplin** — Name-only NPC record; role not established. <!-- Sources: loc:c90ac484f3233e84c99623214209dac3 -->
+- **Beatrise Fay** — Name-only NPC record; role not established. <!-- Sources: loc:6f6f685b0a0684344a63d9680d91c4a1 -->
+- **Becka Silva** — Name-only NPC record; role not established. <!-- Sources: loc:8c17ba66d34630749bef4a8e8f36ceae -->
+- **Beniamin Vang** — Name-only NPC record; role not established. <!-- Sources: loc:78add3f378cb6f645a0be15c5eaa1441 -->
+- **Berard Brand** — Name-only NPC record; role not established. <!-- Sources: loc:33c22d4b1429f934dab4946111193647 -->
+- **Berk Holst** — Name-only NPC record; role not established. <!-- Sources: loc:0f5b58163f3ceaf499e8182f1cafd5f3 -->
+- **Bermudo Collins** — Name-only NPC record; role not established. <!-- Sources: loc:f36ec15ef85eeff4fbc587e5e237b0c6 -->
+- **Bernd Schnitzel** — Name-only NPC record; role not established. <!-- Sources: loc:6ebf289cbb08ed04cb1bfd747c7c581c -->
+- **Betty Devine** — Name-only NPC record; role not established. <!-- Sources: loc:cac6a6fe315523445ad2fd469cdac7e5 -->
+- **Bettye Holt** — Name-only NPC record; role not established. <!-- Sources: loc:acdce752ab011624287e004079aaeb48 -->
+- **Beverly Hsieh** — Name-only NPC record; role not established. <!-- Sources: loc:bdf51331ff94be745811308dec2ecb1f -->
+- **Bia Arany** — Name-only NPC record; role not established. <!-- Sources: loc:71ee2a1d636fc34488035913a6c6f864 -->
+- **Bianka Prichard** — Name-only NPC record; role not established. <!-- Sources: loc:7207fd35b1cc6924e91c443da310083e -->
+- **Bianka Underhill** — Name-only NPC record; role not established. <!-- Sources: loc:51944f07571290549bd6512064bede5e -->
+- **Bo Bo** — A person mentioned in Eldridge’s account of a party. <!-- Sources: Dlg_405E78AB; DFr_7797FF32 -->
+- **Boardwalk Ady** (also Ady) — A fisherman known for his patience and bad jokes. <!-- Sources: loc:a8503a551f8519e4088e58e309c1e91a; speaker:Ntt_45DA943C; Dlg_9E59EFA2; Dlg_FEACE0C3; a8503a551f8519e4088e58e309c1e91a -->
+- **Bogdan Hayes** — Name-only NPC record; role not established. <!-- Sources: loc:841fffd1e10fc1b4b9b32b3bca8ccf8c -->
+- **Bonaventure** — One of Nivalis’s longest-serving restaurant owners. <!-- Sources: loc:94fac2709da2f05459a5d16f44d4cd6d; speaker:Bonaventure; Dlg_8903FD33; Dlg_EE4841D6 -->
+- **Booker Hanson** — Name-only NPC record; role not established. <!-- Sources: loc:58aba84cafb22374ba592d9a84e71bac -->
+- **Booker Nelson** — Name-only NPC record; role not established. <!-- Sources: loc:513ad9b725bc5574580c081d8568270f -->
+- **Boris Ledger** — Name-only NPC record; role not established. <!-- Sources: loc:4924ad220c98d614da3914b0e01eb50f -->
+- **Boris Svendsen** — Name-only NPC record; role not established. <!-- Sources: loc:c8849919f8c502343a3e1451fb73d939 -->
+- **Botan Ireby** — Name-only NPC record; role not established. <!-- Sources: loc:6ebc93ffbe6150c4f9bb70921b797ab5 -->
+- **Botan Noss** (also Botan) — A HOVA mechanic skilled at repairing engines. <!-- Sources: loc:ae4d8c04c8d890b4caf8ce6b02994a9f; speaker:Ntt_54000CAA; Dlg_033843CE; Dlg_1BDCEAAD; ae4d8c04c8d890b4caf8ce6b02994a9f; FFr_4503DC15 -->
+- **Botan Shell** — Name-only NPC record; role not established. <!-- Sources: loc:2e4acaba2dfb4994291561bbfdd24cec -->
+- **Bou Friday** (also Boutique, Bou, Boutique Friday) — A CoffeePoccoCup worker who grew up in MetroHub and has worked there since age thirteen. <!-- Sources: loc:8ad79aa3fdfac834f8020198919a9146; speaker:Ntt_1D9055C4; Dlg_24359A26; Dlg_3A60261C; 8ad79aa3fdfac834f8020198919a9146; FFr_2770F57D -->
+- **Brad Martins** — Name-only NPC record; role not established. <!-- Sources: loc:7651fc1b937bb4e48a1d347d347ab6fc -->
+- **Branko Alexander** — Name-only NPC record; role not established. <!-- Sources: loc:270294d81d8f97944b6716195555d455 -->
+- **Brenda** — An aunt in a speaker’s anecdote; the context does not establish whether she is real. <!-- Sources: Dlg_2689F7AA; DFr_E0611134 -->
+- **Brent Foster** — Name-only NPC record; role not established. <!-- Sources: loc:3402d236278c565459d9226e76c82cf2 -->
+- **Brent Larsen** — Name-only NPC record; role not established. <!-- Sources: loc:f973db2de905c6b469d92517ea06e45b -->
+- **Brent Nexus** — Name-only NPC record; role not established. <!-- Sources: loc:5385dcd49f40b4747865c0ebc386b826 -->
+- **Brianna Ryley** — Name-only NPC record; role not established. <!-- Sources: loc:f5f5fdeb270eac5459c1319f0b1143c6 -->
+- **Briella Sarkisian** — Name-only NPC record; role not established. <!-- Sources: loc:9b3af2930d1154a488c123000a357bb3 -->
+- **Brigham Vaccaro** — Name-only NPC record; role not established. <!-- Sources: loc:c36dfbd0d7d661a45a587dc6c20b5d17 -->
+- **Brita Holgersen** — Name-only NPC record; role not established. <!-- Sources: loc:d212ec7c1fae47540a91935270a64566 -->
+- **Britt Allen** — Name-only NPC record; role not established. <!-- Sources: loc:6b7aec9e62194a644aa8ca2427c4fb75 -->
+- **Britt Fiedler** — Name-only NPC record; role not established. <!-- Sources: loc:dddf759fd123808448d3337a6317680d -->
+- **Brittany Behrend** — Name-only NPC record; role not established. <!-- Sources: loc:940a1dba3de35e54e9c8350f33c14168 -->
+- **Brooke Hazard** (also Brooke) — A comic book artist, writer, distributor and publisher whose claimed accolades are questioned in the biography. <!-- Sources: loc:82671400171f5664b92d97aa910f5460; speaker:Ntt_D0B776E1; Dlg_42B55D76; Dlg_61EECF6D; 82671400171f5664b92d97aa910f5460; FFr_B2E6B764 -->
+- **Bruce Irvine** — Name-only NPC record; role not established. <!-- Sources: loc:0631db3c7734d5544baba859348410d5 -->
+- **Bryana Blaise** — Name-only NPC record; role not established. <!-- Sources: loc:c0a928fd90d6e664e8ee2bd7963625de -->
+- **Bryant Clicker** — Name-only NPC record; role not established. <!-- Sources: loc:f463c0b05f4db684e9820ca61dbe0df3 -->
+- **Brynja Kerner** — Name-only NPC record; role not established. <!-- Sources: loc:fd4ff919109850343aff4b8606595215 -->
+- **Brynn Harland** — Name-only NPC record; role not established. <!-- Sources: loc:be248274aa2aa44468560d19c71b5bdf -->
+- **Brân Aiken** — Name-only NPC record; role not established. <!-- Sources: loc:a3dfcd2bb2edd724fafc7929dea680bf -->
+- **Buddy Krellis** — Name-only NPC record; role not established. <!-- Sources: loc:83da6eb877131fe4ab2d57785f296a5d -->
+- **Bug Tedex** — Name-only NPC record; role not established. <!-- Sources: loc:9fe04dc218a57ce4796236129fc08a30 -->
+- **Byal Lapin** — Artist described by Zaffer as an artpunk. <!-- Sources: Dlg_9AD837A7 -->
+- **Cadfan Daniel** — Name-only NPC record; role not established. <!-- Sources: loc:fbbd1e98533863f40948939c1a046c1b -->
+- **Caelinus Everest** — Name-only NPC record; role not established. <!-- Sources: loc:457f28e143fca6b439e7afb14af7c0dd -->
+- **Caelius Brand** — Name-only NPC record; role not established. <!-- Sources: loc:9d687a85f047617439f4ab3d638d5a27 -->
+- **Caio Hochberg** — Name-only NPC record; role not established. <!-- Sources: loc:f8404818e7de21149af5b0232c903174 -->
+- **Cale Wyer** (also Cale) — A man burdened by inherited debt after his mother died from Pallid 3.0. <!-- Sources: loc:f566b9c94da22ab43ac6da1db19944a7; speaker:Ntt_BD75DC29; Dlg_1C39661F; Dlg_28CAFB02; f566b9c94da22ab43ac6da1db19944a7; FFr_F8E8E129 -->
+- **Caleb Foamheart** — A former cargo robot who commandeered a ship of abandoned robots and androids and spent centuries at sea. <!-- Sources: loc:223d847b8ca082d4d87c383523dd89e9; speaker:Ntt_5D312080; Dlg_269006E1; Dlg_663C0BDD; 223d847b8ca082d4d87c383523dd89e9 -->
+- **Calhoun** — An android loanshark known for brutal debt collection. <!-- Sources: loc:fc70d7c9a4709454a85c3fa11be07850; speaker:Ntt_162D9112; Dlg_161BAD85; Dlg_3A7DC5BA; fc70d7c9a4709454a85c3fa11be07850; Dlg_69654E9A -->
+- **Calie Rao** — Name-only NPC record; role not established. <!-- Sources: loc:96c4a9edc3338614e94fde2bc9e3df45 -->
+- **Camille Delacroix** — Name-only NPC record; role not established. <!-- Sources: loc:5ef6a87efc0c81844addf7487216b772 -->
+- **Camille Wilms** — Name-only NPC record; role not established. <!-- Sources: loc:42b7118f20414e2498ca8329099410a8 -->
+- **Candela Smithenter** — Name-only NPC record; role not established. <!-- Sources: loc:842722cb0c352754b9fca0fed4d79b09 -->
+- **Candi Simard** — Name-only NPC record; role not established. <!-- Sources: loc:c254e0691eac1a143a5cdb71ba23371a -->
+- **Captain Andalucia Ophelia Marquez** — The former captain of Salt Pete and Caleb; dialogue disagrees whether she was the Third or the Fourth. <!-- Sources: Dlg_57AC3AE8; DFr_D624579C; Dlg_7A7BF4E2; DFr_CDA4F4D3 -->
+- **Carl London** — Name-only NPC record; role not established. <!-- Sources: loc:b44ce921dc83f0d45a5666fa4052c197 -->
+- **Carlijn Schuster** — Name-only NPC record; role not established. <!-- Sources: loc:8af1d8cb5f0ad974da55e3c28e8ac445 -->
+- **Carlisa Sauvageot** — Name-only NPC record; role not established. <!-- Sources: loc:3497dffe06028f14caff1119edb7fd22 -->
+- **Carly Bauer** — Name-only NPC record; role not established. <!-- Sources: loc:f81ebcf6658474540b050ac8790fc01e -->
+- **Caroline David** — Name-only NPC record; role not established. <!-- Sources: loc:9200aaebd79b83740975a03fa9c7577d -->
+- **Carwyn Rico** — Name-only NPC record; role not established. <!-- Sources: loc:b405e597b23cef0469decb51d33a599e -->
+- **Casandra Jiang** — Name-only NPC record; role not established. <!-- Sources: loc:2922b339908b781419c4e6c2341787fc -->
+- **Case Gates** — Name-only NPC record; role not established. <!-- Sources: loc:9dfe61554efaea441bd349dd865091a6 -->
+- **Caspian Finch** — Name-only NPC record; role not established. <!-- Sources: loc:cc6f16b42b10f324fbf285d1d856eb57 -->
+- **Cassidy Flint** — Name-only NPC record; role not established. <!-- Sources: loc:f025572645c6ae846934e3097a807fb6 -->
+- **Cassius Pierrepont IV** — An off-world traveler awaiting a criminal hearing for alleged reckless vacuum flight conduct. <!-- Sources: loc:9abc2ee8638fb5d4e8d4459457bc319a; speaker:Ntt_6462C222; Dlg_16EF48AA; Dlg_524F01B6; 9abc2ee8638fb5d4e8d4459457bc319a; Dlg_63ED46EF -->
+- **Catharina Ambrosi** — Name-only NPC record; role not established. <!-- Sources: loc:4e07c13b13d94c848916569f08c09f7a -->
+- **Catherine Fisher** — Name-only NPC record; role not established. <!-- Sources: loc:2a3adc1ae5b3c6b4ea26d84a9debffb5 -->
+- **Cathrin Leclair** — Name-only NPC record; role not established. <!-- Sources: loc:14a525061d7586b47b9240f4a128f87d -->
+- **Catriona Sobel** — Name-only NPC record; role not established. <!-- Sources: loc:1fcc1a31cd065e2458d718c48a3bbb38 -->
+- **Cayson Key** — Name-only NPC record; role not established. <!-- Sources: loc:42edd5706af979e4eb144fbbd0e7ab33 -->
+- **Cecil Grimes** (also Cecil) — An assistant sub-deputy hygiene inspector at CorpSec’s Bureau of Sanitation. <!-- Sources: loc:1b2b1a8c26e6c864a8aeb3a0861e1e62; speaker:Ntt_6F0086F5; Dlg_21346FCA; Dlg_25C2966C; 1b2b1a8c26e6c864a8aeb3a0861e1e62; FFr_18C6D3A5 -->
+- **Cecília Johnson** — Name-only NPC record; role not established. <!-- Sources: loc:b3d98ab92467d454db8629f04889f878 -->
+- **Ceedee Sellis** — An appliances vendor in Meridian Market. <!-- Sources: loc:2171c000c8bafa04e80c9e00d04cd985; speaker:Ntt_874A441B -->
+- **Celeste Fairburn** — Name-only NPC record; role not established. <!-- Sources: loc:9734f59457f2a444b9ee5dcdf401bf4a -->
+- **Celeste Fortune** — Name-only NPC record; role not established. <!-- Sources: loc:cd5b43055e9c1684787523da47da1ac9 -->
+- **Celeste Jöllenbeck** — Name-only NPC record; role not established. <!-- Sources: loc:4b4da6918bb449941babcb5c896ca3ee -->
+- **Celestina Peralta** — Name-only NPC record; role not established. <!-- Sources: loc:2d2a518c97c6a1440bb51579107979c6 -->
+- **Celsa Dufort** — Name-only NPC record; role not established. <!-- Sources: loc:4b15c81cfee43e544834a9ee5965f911 -->
+- **Ceres Coilson** (also Ceres) — A member of the bourgeoisie who uploaded her late husband’s consciousness before he escaped into a robot vacuum. <!-- Sources: loc:32e4ce7f0fc1b004fb85b8e2f6ec43c9; speaker:Ntt_50CC216A; Dlg_04890349; Dlg_3493750C; 32e4ce7f0fc1b004fb85b8e2f6ec43c9; FFr_00CB3895; Dlg_AEFDCDEF -->
+- **Cesar Veres** — Name-only NPC record; role not established. <!-- Sources: loc:80cd2cb44e0c16a4a8dc49bef1fe332d -->
+- **Chandra Elmersson** — Name-only NPC record; role not established. <!-- Sources: loc:ba8ac2cd50ae47d4db62f57c5a3bf057 -->
+- **Chantel Cho** — Name-only NPC record; role not established. <!-- Sources: loc:77e3eaebd6d9a0f4fa025c85e90f6d83 -->
+- **Charlotte Halloran** — Name-only NPC record; role not established. <!-- Sources: loc:90c51fe4c027f574094e2686b36db69c -->
+- **Charlotte Kiefer** — Name-only NPC record; role not established. <!-- Sources: loc:042514cc2e51fc948bedc8c2024892e1 -->
+- **Charlotte Lannon** — Name-only NPC record; role not established. <!-- Sources: loc:d602535892cf84040b3f5dd8ce02e97d -->
+- **Cherice Knef** — Name-only NPC record; role not established. <!-- Sources: loc:6d88f4f4a622e3046b4af46bcb26f4af -->
+- **Chevonne Agli** — Name-only NPC record; role not established. <!-- Sources: loc:3ddbf6463682df94e86e1fb5ab7cdf16 -->
+- **Chima Villar** — Name-only NPC record; role not established. <!-- Sources: loc:bfb46a30985335449b79f6f789601376 -->
+- **China Williams** — Name-only NPC record; role not established. <!-- Sources: loc:8360d36b88c1423448e8619e9f4d548a -->
+- **Chloe Harrington** — Name-only NPC record; role not established. <!-- Sources: loc:7cce2b6d5939f604bb12a3f22b577c7e -->
+- **Christel Harlan** — Name-only NPC record; role not established. <!-- Sources: loc:24ee13581db4a8344989dfed34e02d2b -->
+- **Christiaan Richelieu** — Name-only NPC record; role not established. <!-- Sources: loc:7dc1433fd389a1c4ebe89a870be31810 -->
+- **Christian Falk** — Name-only NPC record; role not established. <!-- Sources: loc:4313f473759c84b41b35f81b75408395 -->
+- **Christian Quesada** — Name-only NPC record; role not established. <!-- Sources: loc:b18ee076f12668b4bbc393d7444cde7b -->
+- **Christine Marino** — Name-only NPC record; role not established. <!-- Sources: loc:0367b8b63d82949478d81ca509eca904 -->
+- **Chrysi Pound** — Name-only NPC record; role not established. <!-- Sources: loc:0fd5dbe2611c8044a8bd906603f424e6 -->
+- **Circe Prifti** — Name-only NPC record; role not established. <!-- Sources: loc:fdcfa70ff3f16ed4ca01abffc4b47532 -->
+- **Cirian Krell** — A small business owner whose CameoPOV Media sells celebrity life experiences. <!-- Sources: loc:ee0a5d6a06f184a4f932bccf1946583a; speaker:Ntt_3B7FAB37; Dlg_454CCC75; Dlg_6F8E37DF; ee0a5d6a06f184a4f932bccf1946583a -->
+- **Cissy Boatwright** — Name-only NPC record; role not established. <!-- Sources: loc:a7e450be6e7e94e49a8a358820c135eb -->
+- **Claire De Bruyne** — Name-only NPC record; role not established. <!-- Sources: loc:72ad7c73e94c13748b7a800d425e4b2e -->
+- **Claire Holm** — Name-only NPC record; role not established. <!-- Sources: loc:1b64f8ef74f42334dade112fd36d92e6 -->
+- **Claire Volaince** — A home furniture retailer in Eastern Residential. <!-- Sources: loc:ce7031f7cd0ae70428e152f85f6acaee; speaker:Ntt_FF68714D -->
+- **Clancy Pantermino** — A travelling salesman for Holohype advertising space. <!-- Sources: loc:5cdaaa2ad036cb248939964ceda83d64; speaker:Ntt_CDA9F8FA; Dlg_02FF4117; Dlg_21AAE113; 5cdaaa2ad036cb248939964ceda83d64 -->
+- **Clara Nishitani** — Name-only NPC record; role not established. <!-- Sources: loc:6122bb55b639fd04ca7e89afa3a53d5e -->
+- **Clara Villeneuve** — Name-only NPC record; role not established. <!-- Sources: loc:156311d539347d5459c4f38a9dabd0b5 -->
+- **Claudia Stoddard** — Name-only NPC record; role not established. <!-- Sources: loc:bfa59fc57ec8ddf40ac324b7757c7c38 -->
+- **Clay Perugia** — Name-only NPC record; role not established. <!-- Sources: loc:5a88bee07a8dd9747a5bad869d5926a3 -->
+- **Clea Apoc** — Name-only NPC record; role not established. <!-- Sources: loc:b2d01903f3967dd4bb468db7739ad754 -->
+- **Cleaner S2** — Name-only NPC record; role not established. <!-- Sources: loc:8fac105a962eae248b45ceaa6eeea90d -->
+- **Cleaner S2A** — Name-only NPC record; role not established. <!-- Sources: loc:be93fadedcbc89a47b91784fe5318549 -->
+- **Cleaner S2X** — Name-only NPC record; role not established. <!-- Sources: loc:6398d7c52309b5d42b386817d865054e -->
+- **Cleaner X1A** — Name-only NPC record; role not established. <!-- Sources: loc:30477ef3ddc8e3e4389bfcde292e210c -->
+- **Cleaner X1S** — Name-only NPC record; role not established. <!-- Sources: loc:6657b9fb18a7d4b4fb7e971d3426695d -->
+- **Clem Hortelano** (also Clementine, Clem, Clementine Hortelano) — A horticultural grower whose records include violations of CorpSec organic vegetation policies. <!-- Sources: loc:556e4de5b07e3b14680e64382e460f4a; speaker:Ntt_B4B449F3; Dlg_0D726668; Dlg_2C34F126; 556e4de5b07e3b14680e64382e460f4a; Dlg_254EABAF -->
+- **Clementia Lázaro** — Name-only NPC record; role not established. <!-- Sources: loc:195de6827d519534bb8016f8cb05884c -->
+- **Clementia Pender** — Name-only NPC record; role not established. <!-- Sources: loc:fdb6181723c58e546867d6fb97ac6212 -->
+- **Cletus Christophers** — Name-only NPC record; role not established. <!-- Sources: loc:b7159289d90025d448c7a229aaaeceac -->
+- **Cleveland Devlin** — Name-only NPC record; role not established. <!-- Sources: loc:f0fa99986f6faa94e9adc59ea0aced44 -->
+- **Cliff Myers** — Name-only NPC record; role not established. <!-- Sources: loc:e8aec3b7066450a43b3ba95ab7941dcd -->
+- **Clive Sherman** — Name-only NPC record; role not established. <!-- Sources: loc:603d501638fb86340846700e64043d15 -->
+- **Cloé Lewis** — Name-only NPC record; role not established. <!-- Sources: loc:a57d7813886a3084ab4d7e7bb1fa7686 -->
+- **Code Mechsmith** — Name-only NPC record; role not established. <!-- Sources: loc:3166ebb26506f6c40854475268a5b0e2 -->
+- **Col Valdez** — Name-only NPC record; role not established. <!-- Sources: loc:eae286990a0526640bb77f0cdd52166a -->
+- **Coleen Ojala** — Name-only NPC record; role not established. <!-- Sources: loc:de79f92132ed7e54f95065f37fa8ab28 -->
+- **Colin Smith** — Name-only NPC record; role not established. <!-- Sources: loc:f9ea5072a67e215458b3459c008d0200 -->
+- **Colombina Fitzpatrick** — Name-only NPC record; role not established. <!-- Sources: loc:795a92f88b88c0646bd902c3dc332f3d -->
+- **Concha Montero** — Name-only NPC record; role not established. <!-- Sources: loc:fd6b19b92fb33c740830456e76357b8b -->
+- **Connell Yaffe** — Name-only NPC record; role not established. <!-- Sources: loc:e96602a3f337ea740ac7ff90ef3dae1b -->
+- **Constance Tran** — Name-only NPC record; role not established. <!-- Sources: loc:90a8c83beeca20e498a297a7513fdae4 -->
+- **Cooper Vincent** — Name-only NPC record; role not established. <!-- Sources: loc:c22ad18c558c8eb4f9ce7ae64a4fe93d -->
+- **Coraline Barta** — Name-only NPC record; role not established. <!-- Sources: loc:77f3901cd70a5e64b91c35a71318cfd3 -->
+- **Corey Niles** — Name-only NPC record; role not established. <!-- Sources: loc:e5c3804bcafd0ed489926eb21ac77d53 -->
+- **Corina Josephson** — Name-only NPC record; role not established. <!-- Sources: loc:dd21c33b6c31ae649845ca63fa0e976a -->
+- **Corona Sparkles** — Name-only NPC record; role not established. <!-- Sources: loc:7f1a575779ccfc8448bbb878b9bbd02e -->
+- **Costinel Faucher** — Name-only NPC record; role not established. <!-- Sources: loc:1ba78688d34043d44bc41eb3c5e43128 -->
+- **Cotton Scares** — A horror clown named in an apparent conversational distraction; existence is unconfirmed. <!-- Sources: Dlg_BDF71982; DFr_D2F363F0 -->
+- **Cree Oomen** — Name-only NPC record; role not established. <!-- Sources: loc:aa881ffe059c2ad4a95045d0a3d915e6 -->
+- **Creon Vance** — Name-only NPC record; role not established. <!-- Sources: loc:8a0a1607ff6d09945a2e8137b3c12c18 -->
+- **Crescens Kaneko** — Name-only NPC record; role not established. <!-- Sources: loc:1de401b1f52686c499195726e8e20f2e -->
+- **Cybele Hall** — Name-only NPC record; role not established. <!-- Sources: loc:21c3a327c2a9ef148af72f740823ceed -->
+- **Cynthia Elliott** — Name-only NPC record; role not established. <!-- Sources: loc:a1f195faa30d50c4c8a6ca87f0dab9dd -->
+- **Dace Jonsson** — Name-only NPC record; role not established. <!-- Sources: loc:842bfa809e01552468b76554899169fe -->
+- **Dafina Belanger** — Name-only NPC record; role not established. <!-- Sources: loc:aa1b2911f79f43d438454045ff94499a -->
+- **Dagmar Fitz** (also Dagmar) — An ambitious vendor in Meridian Market. <!-- Sources: loc:24e8255277d933647be422360c0389f1; speaker:Ntt_7E28D88A; Dlg_051D4597; Dlg_08BD0207; 24e8255277d933647be422360c0389f1; Dlg_0820B94C -->
+- **Dal McGrath** — A cleaner living on the Oil Rig. <!-- Sources: loc:50b354fb806ff794292ae42c189405cf; speaker:DalMcGrath; Dlg_1256923E; Dlg_1FC3C39D -->
+- **Dalia Rose** — Name-only NPC record; role not established. <!-- Sources: loc:84805a676c791074ca32a10686e07378 -->
+- **Dalia Yamamoto** — Name-only NPC record; role not established. <!-- Sources: loc:9ba70fef1b4407849b0474e78ba849e2 -->
+- **Damian Rakes** — Name-only NPC record; role not established. <!-- Sources: loc:24cd52fa3caa6e74297a6a0824433083 -->
+- **Damian Vela** — Name-only NPC record; role not established. <!-- Sources: loc:52f7c15f64a904f4b872c43ba6ba4909 -->
+- **Damion Chlebek** — Name-only NPC record; role not established. <!-- Sources: loc:6e8d60ce4c9a2a04a9683552e3cd0d69 -->
+- **Damira Kuiper** — Name-only NPC record; role not established. <!-- Sources: loc:a2c8314d106e563408fa1ba3e3b3018e -->
+- **Dan Stenberg** — Name-only NPC record; role not established. <!-- Sources: loc:0ab5d2393f7c5d444bc7d0a3830ee4d4 -->
+- **Dan Ventura** — Name-only NPC record; role not established. <!-- Sources: loc:3b4da896b3814284b9ceb977461096fc -->
+- **Dana Dioli** — Name-only NPC record; role not established. <!-- Sources: loc:67e769dafca73e547a0e38ffd979b18f -->
+- **Danica Romà** — Name-only NPC record; role not established. <!-- Sources: loc:3613cdb278001d34cb1b89a3a4232a31 -->
+- **Danica Vidal** — Name-only NPC record; role not established. <!-- Sources: loc:be4f44142caea7d488e247cca098472e -->
+- **Danica Zaharieva** — Name-only NPC record; role not established. <!-- Sources: loc:d631e645b9bf6f745aa1a66a28e46eef -->
+- **Daniel Glass** — Name-only NPC record; role not established. <!-- Sources: loc:7d2a32f98ef35f1459e691f7f7d1cfe3 -->
+- **Daniella McDevitt** — Name-only NPC record; role not established. <!-- Sources: loc:e07d423718b11f1428a46314e3d281d7 -->
+- **Danko Lewis** — A seed salesman in the Docks. <!-- Sources: loc:68908c73b6b06354d81dc42c746308b4; speaker:Ntt_94F922AD -->
+- **Danny Danetti** (also Daniel Danetti, Danny) — A business owner who started Danny’s Downtown Donuts and is seeking to expand. <!-- Sources: loc:f08075843b193b44bb76bd15e14dfdcc; speaker:Ntt_BB92D958; Dlg_0B209AF1; Dlg_1F63C79D; f08075843b193b44bb76bd15e14dfdcc; Dlg_FA7BECDA; Dlg_8F1C43B3; DFr_04C4E5C7 -->
+- **Daphne Truman** — Name-only NPC record; role not established. <!-- Sources: loc:fc24e40462a735744944623fff4b81b2 -->
+- **Darci Adams** — Name-only NPC record; role not established. <!-- Sources: loc:f4d67ad142ff42046a1dcb3d62fc83ac -->
+- **Daria Roscoe** — Name-only NPC record; role not established. <!-- Sources: loc:6d286fcb1f2c2a84292821bc6a3ac44e -->
+- **Darija Kunz** — Name-only NPC record; role not established. <!-- Sources: loc:e782ea9fa6e32564f885246a4e75e526 -->
+- **Darina Dresdner** — Name-only NPC record; role not established. <!-- Sources: loc:edafade8fb4605f4c8827d17d7bd8855 -->
+- **Darius Beringer** — Name-only NPC record; role not established. <!-- Sources: loc:7471527afffd95040937aefdef87a0e0 -->
+- **Darja McKeever** — Name-only NPC record; role not established. <!-- Sources: loc:cdeec518d7e4fe249b0497f6e9d148e2 -->
+- **David Aloi** — Name-only NPC record; role not established. <!-- Sources: loc:d238ed65a563e5f40a56c717b6afebc6 -->
+- **David Berti** — Name-only NPC record; role not established. <!-- Sources: loc:ca9050934e22d0441967290c7fbb3234 -->
+- **David Serra** — Name-only NPC record; role not established. <!-- Sources: loc:e7ff2e8df040b3243a59cb45965ea0fd -->
+- **Davor Duval** — Name-only NPC record; role not established. <!-- Sources: loc:be84fecd2f401d84ea4205e52918c138 -->
+- **Dean Poulson** — Name-only NPC record; role not established. <!-- Sources: loc:06325f6e68281c945952e6cfb67ebf18 -->
+- **Deeala** (also Deeala Obscena) — Deeala Obscena serves drinks at a club on weekends and is paid to insult people online. <!-- Sources: loc:2218416369f65324e998a513bcc12774; speaker:Ntt_621D2725; Dlg_264FA5E9; Dlg_2AFA19D3; 2218416369f65324e998a513bcc12774 -->
+- **DeeDee** (also DeeDee Thumb-It, Dee Dee) — DeeDee Thumb-It is a retired member of the hobo community who advises younger hobos. <!-- Sources: loc:a2f6a26be571e9e478d1f4320952110b; speaker:Ntt_F290F0AE; Dlg_1059C7AA; a2f6a26be571e9e478d1f4320952110b; Dlg_3032027C; Dlg_B90B467E; DFr_0C5A235B -->
+- **Deirdre Finn** — Name-only NPC record; role not established. <!-- Sources: loc:b20ffa69f32962c459c32d2534d6b383 -->
+- **Delbert Cherry** — A leading agitator of the Oil Rig Separatists movement. <!-- Sources: loc:cfcf60b664c7f8641b22ca67477260ae; speaker:Ntt_C2EFECA2; Dlg_00859246; Dlg_101C626B; cfcf60b664c7f8641b22ca67477260ae -->
+- **Delfina Berge** — Name-only NPC record; role not established. <!-- Sources: loc:c8fe764204889e5449abab183ef769bd -->
+- **Demetra Hermann** — Name-only NPC record; role not established. <!-- Sources: loc:4a3bf000064acc440924b89f0551cf11 -->
+- **Den Morton** — Name-only NPC record; role not established. <!-- Sources: loc:f1a9f7d970d33634dbc4bec3cd17a668 -->
+- **Denzil Nicholls** — Name-only NPC record; role not established. <!-- Sources: loc:4a3b21457c6fcfc49a46d5c7cb29424d -->
+- **Deon Kunkle** — Name-only NPC record; role not established. <!-- Sources: loc:6d614bd1e088bc846ae02f48092d51d1 -->
+- **Derek Yacker** — Name-only NPC record; role not established. <!-- Sources: loc:4dc20d8b0a440e546bc4b9ccb1f21e14 -->
+- **Deryn Akter** — Name-only NPC record; role not established. <!-- Sources: loc:b7fa3616bd7493a408904ef2c96d1bbd -->
+- **Dewey Oliversson** — Name-only NPC record; role not established. <!-- Sources: loc:c896d95094157944397cb6a565a20c3b -->
+- **Diana Montes** — Name-only NPC record; role not established. <!-- Sources: loc:44200d9389fe56b438a5d35b299a9649 -->
+- **Dillan Brandt** — Name-only NPC record; role not established. <!-- Sources: loc:e85d83c88ac169248900eaf47693e37b -->
+- **Dina Ghazaryan** — Name-only NPC record; role not established. <!-- Sources: loc:5f991a803525bc64ca9c6c88911ea426 -->
+- **Diniz Ruzzier** — Name-only NPC record; role not established. <!-- Sources: loc:263bc51c10a5328469fa2d851d761cfb -->
+- **Dione Sauveterre** — Name-only NPC record; role not established. <!-- Sources: loc:a2951312120906343a09c565529f44cf -->
+- **Dipa Findlay** — Name-only NPC record; role not established. <!-- Sources: loc:c88ed962de6a75d4180c913dcce7fee7 -->
+- **Divina Kuwata** — Name-only NPC record; role not established. <!-- Sources: loc:2317c495d23bdc74b8d7a67000d60423 -->
+- **Dmitry Luna** — Name-only NPC record; role not established. <!-- Sources: loc:0d36f793e4bfd294283ed3ab62fcc59c -->
+- **Dobrila Oh** — Name-only NPC record; role not established. <!-- Sources: loc:e8caf259dbac131478e7fddae7a7883a -->
+- **Dolly** — An artist associated with songs and a new single. <!-- Sources: ambient:Dlg_36D1D10F; ambient:Dlg_36D1D10F/line/0 -->
+- **Dolores Araujo** — Name-only NPC record; role not established. <!-- Sources: loc:d4ba805f9d6f00d4485e3f5e7d138fe3 -->
+- **Dominus Vilar** — Name-only NPC record; role not established. <!-- Sources: loc:33b600d058f710a409f512fde060c4da -->
+- **Domnius Todd** — Name-only NPC record; role not established. <!-- Sources: loc:bf6930028a0c6504eaf1704e2523fec7 -->
+- **Dor Abramsen** — Name-only NPC record; role not established. <!-- Sources: loc:fd2f672799522ad4f90ccb1bf301fe01 -->
+- **Doreen Martin** — Name-only NPC record; role not established. <!-- Sources: loc:803761b02b62f284fbf75c62ffbc5325 -->
+- **Dorian Garcia** — Name-only NPC record; role not established. <!-- Sources: loc:5338e8a4a4836e541840d7949debe0e2 -->
+- **Doris Akai** — Name-only NPC record; role not established. <!-- Sources: loc:60ee1d6421e39934d94871ce3da76830 -->
+- **Doris Iversen** — Name-only NPC record; role not established. <!-- Sources: loc:fc868d92d1742a64896879d444a64a84 -->
+- **Dorota Coleman** — Name-only NPC record; role not established. <!-- Sources: loc:0a252689cf7441b4ebecaedc5b9a2150 -->
+- **Dorothea Chester** — Name-only NPC record; role not established. <!-- Sources: loc:b33796d2780c7bb4bb17df92520f220e -->
+- **Dorothea Rowland** — Name-only NPC record; role not established. <!-- Sources: loc:c5fe4cf516931754cb8e0b913e8b4147 -->
+- **Dotson** — A robot detective searching for his missing partner while continuing to run their private investigation business. <!-- Sources: loc:0827098dec3568e45affed348c9b4cd4; speaker:Ntt_2861DA65; Dlg_2AE51D73; Dlg_34F36716; 0827098dec3568e45affed348c9b4cd4; FFr_0D74ADC4 -->
+- **Douglas Butler** — Name-only NPC record; role not established. <!-- Sources: loc:cb75e3391e0dde5499a7076590666635 -->
+- **Doyle Wheeler** — Name-only NPC record; role not established. <!-- Sources: loc:256720f4fe6647f40957348a1d72eaa6 -->
+- **Dr Fred Matombo** (also Dr Fred, Dr. Fred) — An unlicensed doctor and flesh mechanic who treats people regardless of insurance or status. <!-- Sources: loc:a7cc6daecdb3c2240a3dd4a506b5b461; speaker:Ntt_59509508; Dlg_594D41D1; Dlg_6FD780CA; a7cc6daecdb3c2240a3dd4a506b5b461; Dlg_215C2570; FFr_EF675536 -->
+- **Draven Elton** — Name-only NPC record; role not established. <!-- Sources: loc:e269b8e55bd7d754496c8c75786917c9 -->
+- **Durdy Bover** — Name-only NPC record; role not established. <!-- Sources: loc:074f9d506148b3f42b2b17e1f9d223a4 -->
+- **Dwayne Paul** — Name-only NPC record; role not established. <!-- Sources: loc:fd64117a6eacf7d42800f069db03b1e2 -->
+- **Dylan Kopitar** — Name-only NPC record; role not established. <!-- Sources: loc:f438fa255e30a194597133a667352e3a -->
+- **Dāvis Hase** — Name-only NPC record; role not established. <!-- Sources: loc:1b91d7dd8090d674c8c560fb8f414402 -->
+- **Echo Adamsen** — Name-only NPC record; role not established. <!-- Sources: loc:14a210454da294c468035a782c8f7d9f -->
+- **Edda De Haas** — Name-only NPC record; role not established. <!-- Sources: loc:9434782edd7d2a649baade3e722e74f4 -->
+- **Eddy Fuentes** — Name-only NPC record; role not established. <!-- Sources: loc:6f4574d9ea65e314ea5f75495c41e6c3 -->
+- **Eden Amador** — Name-only NPC record; role not established. <!-- Sources: loc:c99f714aa616c444985c9e9b9b18019f -->
+- **Edin Jin** — Name-only NPC record; role not established. <!-- Sources: loc:b8b0d6fb6eaac374c8f61171ea98977c -->
+- **Edison Mattix** (also Edison) — A hardworking Nivalis resident whom the narrator describes as trying to bring honesty back to the city. <!-- Sources: loc:4619d9d7147cdd34d86d362c7162eba4; speaker:Ntt_5057514D; Dlg_05AE9AFE; Dlg_2E5D98A4; 4619d9d7147cdd34d86d362c7162eba4; Dlg_F2740272 -->
+- **Edita Atchison** — Name-only NPC record; role not established. <!-- Sources: loc:9be045cc8f74f304e97d298407535e09 -->
+- **Edvard Forrest** — Name-only NPC record; role not established. <!-- Sources: loc:201af98b0ea6ab34685fa68743402ca2 -->
+- **Eija McNee** — Name-only NPC record; role not established. <!-- Sources: loc:052a572d0af20824c9381ca672d8f069 -->
+- **Eira Dahl** — Name-only NPC record; role not established. <!-- Sources: loc:61613e85e6b8e0240b0e2f432bcae6aa -->
+- **Eisa Daiquiri** — Name-only NPC record; role not established. <!-- Sources: loc:1ac356956955f924ca77f1788357aac3 -->
+- **Ejiro Arts** — Name-only NPC record; role not established. <!-- Sources: loc:6872c6b4a8835ca499ea05ad6a505136 -->
+- **Ela Vega** — Name-only NPC record; role not established. <!-- Sources: loc:5c2535d4835a89144bfa192f714f982f -->
+- **Elaine Malloy** (also Elaine) — A street photographer whose mentor died mysteriously; she denies involvement. <!-- Sources: loc:7248cd1879b03a04dacc274116292288; speaker:Ntt_1C8A801A; Dlg_0440A899; Dlg_21A49DF3; 7248cd1879b03a04dacc274116292288; Dlg_F6FFE93F -->
+- **Eldar Anand** — Name-only NPC record; role not established. <!-- Sources: loc:359eae313db86a34c841e04dd971f5cc -->
+- **Eldon Gallister** — Name-only NPC record; role not established. <!-- Sources: loc:2f1634be78b832d448540664ba05b916 -->
+- **Eldon Trimpot** — Name-only NPC record; role not established. <!-- Sources: loc:3ee6988af48e57841970a77cec941160 -->
+- **Eldridge-Uchuu Nyx Curzona** (also Eldridge) — A minor member of Curzona royalty and socialite who has gone into self-imposed exile on the luxury islands. <!-- Sources: loc:95336cbb924c37b45b9c51ef27804404; speaker:Ntt_0FB12C2A; Dlg_405E78AB; Dlg_83F5F45C; 95336cbb924c37b45b9c51ef27804404 -->
+- **Elene Whittle** — Name-only NPC record; role not established. <!-- Sources: loc:caeb229f16065604fa43f528928fc149 -->
+- **Eleonora Kuzmenko** — Name-only NPC record; role not established. <!-- Sources: loc:166e0ed30ecb0ef4884c6616c5cfde5e -->
+- **Eleonora Pereira** — Name-only NPC record; role not established. <!-- Sources: loc:dcdc7107220c570409b8875b4625c0c6 -->
+- **Eliana Waller** — Name-only NPC record; role not established. <!-- Sources: loc:af392a06c36ead543a8febf0621a2929 -->
+- **Elias Harley** — Name-only NPC record; role not established. <!-- Sources: loc:946526f0a5753334b86e08de92944e24 -->
+- **Elias Malt** (also Elias) — A person with insider knowledge of CorpSec whom the narrator considers dangerous. <!-- Sources: loc:c9eae7d9b0c65574299de3f97911a51d; speaker:Ntt_4E9F3B1B; Dlg_A32F5FCC; Dlg_D52F9EBE; Dlg_410AD2F9; c9eae7d9b0c65574299de3f97911a51d -->
+- **Elias Pfeiffer** — Name-only NPC record; role not established. <!-- Sources: loc:b2fed5a0b4554f3429ef9c226e69143b -->
+- **Elias Wilson** — Name-only NPC record; role not established. <!-- Sources: loc:f777542bb0ceaa04fb37ea4eb1e3d953 -->
+- **Elijah Matthiasen** — Name-only NPC record; role not established. <!-- Sources: loc:76f2d72ad9726f049b37449ca4edc8ba -->
+- **Elinor Sandberg** — Name-only NPC record; role not established. <!-- Sources: loc:f9e0edb18f32608458dbd64c77e8b108 -->
+- **Elisa Coral** — Name-only NPC record; role not established. <!-- Sources: loc:9a489695b9d958049ab3295285024f9c -->
+- **Elisa Morin** — Name-only NPC record; role not established. <!-- Sources: loc:c9c49c184f88dcf4b9b16a9599a36e4c -->
+- **Elisabeth Hogarth** — Name-only NPC record; role not established. <!-- Sources: loc:f2ffdc59eb26d69469280fd68e7cdd3e -->
+- **Elissa Nolan** — Name-only NPC record; role not established. <!-- Sources: loc:e8ae134130cbf5947b6ac7814de8ed5f -->
+- **Eliud Cohen** — Name-only NPC record; role not established. <!-- Sources: loc:c82919646a01c4d4d870e4001d9d7c02 -->
+- **Ella Pisano** — Name-only NPC record; role not established. <!-- Sources: loc:67b19f4f5d112eb45a90fe552330d1ba -->
+- **Ella Summer** — Name-only NPC record; role not established. <!-- Sources: loc:3dd32874f507b2d418ad8c2c2ae942b2 -->
+- **Ellen Haines** — Name-only NPC record; role not established. <!-- Sources: loc:73803e8d481865f4b857df7669ea5a59 -->
+- **Elli Levine** — Name-only NPC record; role not established. <!-- Sources: loc:421e46a5c1329564d870b34bcbece30f -->
+- **Elmar Potter** — Name-only NPC record; role not established. <!-- Sources: loc:c7654709cf7babc41900e05282bb0638 -->
+- **Elmira Kotnik** — Name-only NPC record; role not established. <!-- Sources: loc:e1a814b1f78a174449e07035f77a04a5 -->
+- **Elmo Moen** — Name-only NPC record; role not established. <!-- Sources: loc:078d3d8d6a8d38d4389bd5cdc9e2f247 -->
+- **Elna Schuhart** — Name-only NPC record; role not established. <!-- Sources: loc:6523038b9cba81d4c961ffcb34492a66 -->
+- **Elodie** — A local person of influence for whom Gideon says he works. <!-- Sources: Dlg_03CA2A2F; DFr_0EF1E96A -->
+- **Else Casas** — Name-only NPC record; role not established. <!-- Sources: loc:608daaa1aef77634a870e794495f3407 -->
+- **Elton Lucas** — Name-only NPC record; role not established. <!-- Sources: loc:d9946f1064ac18142a3553593bc84363 -->
+- **Elvan Nespola** — Name-only NPC record; role not established. <!-- Sources: loc:90081c1ef1216504983c20a5a2ddc7c3 -->
+- **Elvina Janz** — Name-only NPC record; role not established. <!-- Sources: loc:fa51a853af1e7314eb22f6eded8403ad -->
+- **Elvira Knowles** — Name-only NPC record; role not established. <!-- Sources: loc:1342b3ba042b3c7428a3982abdc6cad3 -->
+- **Elza Luna** — Name-only NPC record; role not established. <!-- Sources: loc:81548d343c81257488c796f7cd97c069 -->
+- **Ema Sauvageot** — Name-only NPC record; role not established. <!-- Sources: loc:105ac602ad33eec4e8eae327699b5321 -->
+- **Emanuel Appelhof** — Name-only NPC record; role not established. <!-- Sources: loc:0e6485c864de3cc41b3add3b8c06e65b -->
+- **Emanuela Yokota** — Name-only NPC record; role not established. <!-- Sources: loc:2835d8e8523c744468fde314c46dee6b -->
+- **Emem Sommer** — Name-only NPC record; role not established. <!-- Sources: loc:6c29fc6bbd5d1274d82f6299189191b0 -->
+- **Emerie Albero** — Name-only NPC record; role not established. <!-- Sources: loc:5c89f0964d7027442b601a7ca557713f -->
+- **Emilia Rakes** — Name-only NPC record; role not established. <!-- Sources: loc:8127142093569414ca61bf39bcf53243 -->
+- **Emilie Albrici** — Name-only NPC record; role not established. <!-- Sources: loc:e996f0bd5ce0280419cfe2005e28bfe7 -->
+- **Emilio Coombs** — Name-only NPC record; role not established. <!-- Sources: loc:8b8e4c4a29f5a3d469f2e6450340b9f9 -->
+- **Emily Albricci** — Name-only NPC record; role not established. <!-- Sources: loc:6ffeb595c12dcc14fb9e9c0b2484923b -->
+- **Emily Gates** — Name-only NPC record; role not established. <!-- Sources: loc:1371c370d579c66458f1456867eb39c7 -->
+- **Emily Rose** — Name-only NPC record; role not established. <!-- Sources: loc:7891fe63f94f8a9478af9d6090fd2474 -->
+- **Emina Hamm** — Name-only NPC record; role not established. <!-- Sources: loc:8107ad04c9686f045a5969461bfd6d59 -->
+- **Emina Salazar** — Name-only NPC record; role not established. <!-- Sources: loc:264b1c6acdb4bc548b49c3a48839818a -->
+- **Emma Yun** — Name-only NPC record; role not established. <!-- Sources: loc:beb8ed06793bf574ca8d220b138b262c -->
+- **Emmalyn Vos** — Name-only NPC record; role not established. <!-- Sources: loc:ab61fa4f55dacfe4e878afc2a9bb70b7 -->
+- **Enrica Brose** — Name-only NPC record; role not established. <!-- Sources: loc:80e8982695fc45b4d807b0833a8f3f6f -->
+- **Eran Cox** — Name-only NPC record; role not established. <!-- Sources: loc:c285809dfad5a634bbf0bbfdfc43401c -->
+- **Ergi Arnold** — Name-only NPC record; role not established. <!-- Sources: loc:dc5781deea14e954b99a0a906628e2fe -->
+- **Eric Bourne** — Name-only NPC record; role not established. <!-- Sources: loc:aee59ccb7f724d74b9d89e42d6e7c57a -->
+- **Eric Park** — Name-only NPC record; role not established. <!-- Sources: loc:15adf188c69b6424ba3166d7636ae306 -->
+- **Eric Ruskin** — Name-only NPC record; role not established. <!-- Sources: loc:ee96d0195f3105548a7838fc65b124a5 -->
+- **Erik McFarlane** — Name-only NPC record; role not established. <!-- Sources: loc:ebd1d525a1ef39e4d829717f86af1927 -->
+- **Erika Hsu** — Name-only NPC record; role not established. <!-- Sources: loc:07ea433d992ec204e8231355f6c26a92 -->
+- **Erika Kumar** — Name-only NPC record; role not established. <!-- Sources: loc:ab89d84bc824229418549922bc0dd6f3 -->
+- **Erin Verstappen** — Name-only NPC record; role not established. <!-- Sources: loc:c79fde7749579b3489d9cbdd5c0a37e3 -->
+- **Erna Reyes** — Name-only NPC record; role not established. <!-- Sources: loc:4d54b08f2ec909e46b2fdd80019e0233 -->
+- **Eros Coughlin** — Name-only NPC record; role not established. <!-- Sources: loc:49a35b188faa182429d1cdd22a838963 -->
+- **Ersi Hathaway** — Name-only NPC record; role not established. <!-- Sources: loc:97a8b18562dfdee439ddcc41a55decd6 -->
+- **Ervin Kay** — Name-only NPC record; role not established. <!-- Sources: loc:680a8c7cdaf02e84f8b44fb2a507bd8a -->
+- **Esko Rivas** — Name-only NPC record; role not established. <!-- Sources: loc:24daf6e039eebc549bc77a0c13464f1d -->
+- **Esmeralda Siena** — Name-only NPC record; role not established. <!-- Sources: loc:0d6ec25a433e5994dbe0fb9594200efa -->
+- **Ester Brodie** — Name-only NPC record; role not established. <!-- Sources: loc:a2562c1ec457a564089b0caf674038f1 -->
+- **Ester Ivers** — Name-only NPC record; role not established. <!-- Sources: loc:a0284ba60fea096469c7bb2fb668a3bc -->
+- **Estera Dreher** — Name-only NPC record; role not established. <!-- Sources: loc:5493e0828c3e93a49b39dd555ebd20f2 -->
+- **Esther Hertz** — Name-only NPC record; role not established. <!-- Sources: loc:946427f513b2201458733be52ee60c7a -->
+- **Ethan Russo** — Name-only NPC record; role not established. <!-- Sources: loc:e5d5aa853d4792b4ca16a198be078413 -->
+- **Ethan Zhuk** — Name-only NPC record; role not established. <!-- Sources: loc:0d6b6677aeb6cc244a0c7cfaad68131b -->
+- **Ethel Gilliam** — Name-only NPC record; role not established. <!-- Sources: loc:e70d17eee2a74764e98814eb002c4d2a -->
+- **Eugene** — Lynnphora carries Eugene’s ashes. <!-- Sources: Dlg_120127A5; DFr_703CFBE8 -->
+- **Eugenia Deniel** — Name-only NPC record; role not established. <!-- Sources: loc:a63c9890d12f6e14092666875a6f6cc2 -->
+- **Eugenia West** — Name-only NPC record; role not established. <!-- Sources: loc:84b62b3ff7346164ba22cde4afdf1574 -->
+- **Eunice Géroux** — Name-only NPC record; role not established. <!-- Sources: loc:2cff6fa78a04d3743946a02a3cf7d993 -->
+- **Euphemios Whitney** — Name-only NPC record; role not established. <!-- Sources: loc:b6f5108f8b47e8641b4191a7c31fa223 -->
+- **Evander Cross** — Name-only NPC record; role not established. <!-- Sources: loc:e7afef93d0d099f4086a1024b6c94567 -->
+- **Evander Mattson** — Name-only NPC record; role not established. <!-- Sources: loc:853870a6c49b17a45b6afb43e082411a -->
+- **Evangeline Leitner** — Name-only NPC record; role not established. <!-- Sources: loc:ef540791b04a3f04bbdb6e7a8911560a -->
+- **Eve Lagorio** — Name-only NPC record; role not established. <!-- Sources: loc:b038b3b073fffd843a6a78bdf805ae43 -->
+- **Eve McPherson** — Name-only NPC record; role not established. <!-- Sources: loc:926bcd20eb47c77419a7514b4178198b -->
+- **Evelin Jack** — Name-only NPC record; role not established. <!-- Sources: loc:0b2e11b30f72bdd4996f0a65c15dd8c6 -->
+- **Evelina Dioli** — Name-only NPC record; role not established. <!-- Sources: loc:b5fbc6cb897e9c04088d0755a0b167fe -->
+- **Evelyn Huxley** — Name-only NPC record; role not established. <!-- Sources: loc:7d397cd7c99e74643be3bef823d4cf22 -->
+- **Evita Mercier** — Name-only NPC record; role not established. <!-- Sources: loc:32d204d2d4f5e7c49a527be5c820ff24 -->
+- **Evonne Kirchner** — Name-only NPC record; role not established. <!-- Sources: loc:84ce5bdd2d0a91549ae2aa889e0d5641 -->
+- **Evy Sherman** — Name-only NPC record; role not established. <!-- Sources: loc:2e57018ff5b610840b6650b0327cc0ce -->
+- **Evy Zhan** — Name-only NPC record; role not established. <!-- Sources: loc:cd4f0ae1372baa340851df94020d28ef -->
+- **Ezer Merricks** — Name-only NPC record; role not established. <!-- Sources: loc:1200b33b9fca63d499b6345955192858 -->
+- **Fabricia Lehman** — Name-only NPC record; role not established. <!-- Sources: loc:1614a5c7a13c9e74ba5bdf2b8e4511fd -->
+- **Far Hifadden** — Name-only NPC record; role not established. <!-- Sources: loc:3308f8737f64d76429b3f7d81d1e4ee1 -->
+- **Farrah Lovelace** — Name-only NPC record; role not established. <!-- Sources: loc:ce42b366e9967f4409ce98cac13af6c2 -->
+- **Farrah Vega** — Name-only NPC record; role not established. <!-- Sources: loc:7259c02e1b1afb64f8542b29caf9c17f -->
+- **Fauxter Glambeat** (also Fauxter) — A young rock singer and currently the only member of his band. <!-- Sources: loc:e729c856013986747981f7a5516c0efd; speaker:Ntt_EA96D16B; Dlg_0445E476; Dlg_2B7CB087; e729c856013986747981f7a5516c0efd; FFr_927CAE3A -->
+- **Fedelma Watt** — Name-only NPC record; role not established. <!-- Sources: loc:e24af459e024aca47af842f999be5e7b -->
+- **Felicitas Winfield** — Name-only NPC record; role not established. <!-- Sources: loc:4476a78950244bc4cab683a72dd34252 -->
+- **Felizitas Wolff** — Name-only NPC record; role not established. <!-- Sources: loc:d734f55eb01c13f44be85dbbc6100d58 -->
+- **Felyx Sokoloff** — Name-only NPC record; role not established. <!-- Sources: loc:bd07118184a396c4b94867c8a9cc7262 -->
+- **Ferdinand Giehl** — Name-only NPC record; role not established. <!-- Sources: loc:75786a4ad58006441b4eada86b7db72f -->
+- **Ferdinánd Braddock** — Name-only NPC record; role not established. <!-- Sources: loc:988ed9d149337a44fb53f815a27986d5 -->
+- **Ferdo Ryder** — Name-only NPC record; role not established. <!-- Sources: loc:54f5368b8af9f8949b45b283afac3af9 -->
+- **Ferdous Weeks** — Name-only NPC record; role not established. <!-- Sources: loc:fad9cc94afff43d49ac4f8555b1415d8 -->
+- **Fergie Conway** — Name-only NPC record; role not established. <!-- Sources: loc:2e68c7e647ea68944ac3bb59ceafa769 -->
+- **Fergus Brock** — Name-only NPC record; role not established. <!-- Sources: loc:289807199162ec74498ecc095d16b50b -->
+- **Fernanda Vermeulen** — Name-only NPC record; role not established. <!-- Sources: loc:9daca393d749b0342a9425af64eb0251 -->
+- **Feyza Hartley** — Name-only NPC record; role not established. <!-- Sources: loc:b2c29a81f9ef51f47adfbe12f52fdde2 -->
+- **Fidelma Walker** — Name-only NPC record; role not established. <!-- Sources: loc:6be355ae3a7a2e945894c03a9635dc69 -->
+- **Fihr Nordin** — Name-only NPC record; role not established. <!-- Sources: loc:44f3b15ca406bcb4589415bb8c1246e4 -->
+- **Finka Castillo** — Name-only NPC record; role not established. <!-- Sources: loc:d3ba28fa6e93f504588a910c03a5b966 -->
+- **Finlay Basin** — An accident-prone admirer of Oil Rig Separatists leader Delbert Cherry who wants to join the movement. <!-- Sources: loc:8b31b584742e9874ab5a867f0b6f4ae3; speaker:Ntt_1E22700F; Dlg_7F52B65B; Dlg_93B493CA; 8b31b584742e9874ab5a867f0b6f4ae3 -->
+- **Finley Bloom** — Name-only NPC record; role not established. <!-- Sources: loc:7bc95f56fb96c844c9c608a73a8972b4 -->
+- **Finn Amano** — A popular DJ known for his optimistic outlook. <!-- Sources: loc:842518bed558c8a4aa8a5afcc3d00274; speaker:Ntt_465ED049; Dlg_023C5774; Dlg_1CAD5C07; 842518bed558c8a4aa8a5afcc3d00274 -->
+- **Finn Ivers** — Name-only NPC record; role not established. <!-- Sources: loc:5cbfb651c2f976a4491ae602175fe8ce -->
+- **Flann Poletti** — Name-only NPC record; role not established. <!-- Sources: loc:30ae921e036d8bb4e854cc4d72cc334e -->
+- **Fletcher** — An aftermath cleaner mentioned by Rheno. <!-- Sources: Dlg_5B6E2CEB; DFr_3DC9A77B -->
+- **Fletcher Moya** — Name-only NPC record; role not established. <!-- Sources: loc:7d68d48bae6dd7e45a9b09219bebcea3 -->
+- **Fleur Devi** — Name-only NPC record; role not established. <!-- Sources: loc:0806391bb47ceaf4b96ba1a4857de8db -->
+- **Fleur Ismailova** — Name-only NPC record; role not established. <!-- Sources: loc:99927a844df7b4d4c9da9e4a1db5a5c0 -->
+- **Flora** — Garnet’s wife, who died. <!-- Sources: Dlg_64E55961 -->
+- **Florentina Schnell** — Name-only NPC record; role not established. <!-- Sources: loc:90a5af58049ff1f4c8097c50374d0d6e -->
+- **Florian Paquet** — Name-only NPC record; role not established. <!-- Sources: loc:aa22d5e1e9f77ac49b633abb59b31b8b -->
+- **Florinda Banes** — Name-only NPC record; role not established. <!-- Sources: loc:7ee2e280801b66a48ae3dcebbd36ebe9 -->
+- **Florine Lannon** — Name-only NPC record; role not established. <!-- Sources: loc:f719e3a2e00bb9548b705d172937cd1f -->
+- **Floyd** — The surviving Roid-Droid owner of the Mechatomb gym, who escaped an android decommissioning campaign. <!-- Sources: loc:b53df0d0abafccd49bbfeac706697857; speaker:Ntt_4168BF6C; Dlg_4B9EEC84; Dlg_4D59522E; b53df0d0abafccd49bbfeac706697857; FFr_AC5C43AC -->
+- **Floyd Blanchet** — Name-only NPC record; role not established. <!-- Sources: loc:9cc3ec8efbd0d114ea784e097e12014b -->
+- **Frances McAdams** — Name-only NPC record; role not established. <!-- Sources: loc:fb6450e295c6e614e9796b41466a997c -->
+- **Frances Pierno** — Name-only NPC record; role not established. <!-- Sources: loc:3ce93191162652c4c9f56c2bdf1d8027 -->
+- **Francis Hilton** — Name-only NPC record; role not established. <!-- Sources: loc:02efde2248ad426418fb140cf233578d -->
+- **Francisca Truman** — Name-only NPC record; role not established. <!-- Sources: loc:0ca6877406cf8304395787df750d1b8e -->
+- **Francka Bieber** — Name-only NPC record; role not established. <!-- Sources: loc:b8fcb9567afdc474590b36739c76938e -->
+- **Franco Miliscent** — A meat expert living in Meridian Market. <!-- Sources: loc:c9a4ff7b5ffcc9647a963d45e2e2d864; speaker:FrancoMiliscent; Dlg_08CCE65F; Dlg_21E45EDE; Dlg_66AD0F0F -->
+- **Frank Colby** — Name-only NPC record; role not established. <!-- Sources: loc:2887480a811522a41b0a05f56b2711a8 -->
+- **Frank Holden** — Name-only NPC record; role not established. <!-- Sources: loc:dd908d990e1f7c749a54b2bee6f17c17 -->
+- **Franz Fischer** — Name-only NPC record; role not established. <!-- Sources: loc:2318ef2e0ac1cce49b10a50f665870a1 -->
+- **Franziska Cano** — Name-only NPC record; role not established. <!-- Sources: loc:b73997c5167ef024795e73e20c2113a4 -->
+- **Fred Wendell** — Name-only NPC record; role not established. <!-- Sources: loc:6d1e771495d98954fabe7a9b70664055 -->
+- **Frederica Benn** — Name-only NPC record; role not established. <!-- Sources: loc:7afb477528e22e54982f4d6b938aa6b1 -->
+- **Frederikke Neal** — Name-only NPC record; role not established. <!-- Sources: loc:d80e5adbcf0e8b04e84af78a10cfcd31 -->
+- **Fredrika Meyers** — Name-only NPC record; role not established. <!-- Sources: loc:3f77f7c4b3609d44fbfeff12a5a09529 -->
+- **Freya James** — Name-only NPC record; role not established. <!-- Sources: loc:731346b9fdd679145950158a3bd1dcb7 -->
+- **Freya Portlet** (also Freya) — A marathon runner who manages the Last Call resort on Calypso Island. <!-- Sources: loc:d2ef267c3624f444eacb955f1f8e5bb8; speaker:Ntt_1F68839F; Dlg_04C025CD; Dlg_6AF6583E; Dlg_061BE0A7; d2ef267c3624f444eacb955f1f8e5bb8 -->
+- **Gabe Porter** — Name-only NPC record; role not established. <!-- Sources: loc:611f845a6aa9660499fe08fed3bc76d2 -->
+- **Gabi Jackson** — Name-only NPC record; role not established. <!-- Sources: loc:35d8910156538aa4583383fd4d76d679 -->
+- **Gabriela Arnold** — Name-only NPC record; role not established. <!-- Sources: loc:c5db97d3bb2a02b40985df31da03f856 -->
+- **Gaea Bernhard** — Name-only NPC record; role not established. <!-- Sources: loc:e275d6ebe01887b468f04db9face2d28 -->
+- **Gael Kistner** — Name-only NPC record; role not established. <!-- Sources: loc:e56ce86382efcf641b2861e3d6a70856 -->
+- **Gaia Rivers** — Name-only NPC record; role not established. <!-- Sources: loc:32b12aee0d67c0c47a2905317c700915 -->
+- **Gaius Sundberg** — Name-only NPC record; role not established. <!-- Sources: loc:524bdce27ec8e254bbf11305cc79ca3e -->
+- **Galatea Bergman** — Name-only NPC record; role not established. <!-- Sources: loc:f67e7514d27ab864bb9ea18f1ee6ad91 -->
+- **Gamova** — A person using the alias Gamova who appears to work as a fixer, according to the biography. <!-- Sources: loc:9ac42d32c0c502742a89b78d86f42f18; speaker:Gamova; Dlg_110D02CD; Dlg_18D0A394; Dlg_0B179A1D -->
+- **Gan Coilson** (also Gan) — The persona construct of a deceased landlord who transferred into a robot vacuum after his wife uploaded his consciousness. <!-- Sources: loc:7a5fe590b4ca19d43a904befce9ffc9c; speaker:Ntt_6A22389B; Dlg_2C5F1F33; Dlg_4CD0C80D; 7a5fe590b4ca19d43a904befce9ffc9c; Dlg_AEFDCDEF -->
+- **Garey Lehmann** — Name-only NPC record; role not established. <!-- Sources: loc:c4efa68381e6f5542a6742841d8061d9 -->
+- **Garnet** (also Garnet Gospodin) — A taxi driver and single father trying to support his daughter. <!-- Sources: loc:1332d9b804340dc4aaca1348b9789ec9; speaker:Ntt_FC3DC3CE; Dlg_0EAA026C; Dlg_3BC8AF25; 1332d9b804340dc4aaca1348b9789ec9; a1d20b8e0f57a3e40bf3e6017d553692; Dlg_6A77D132; DFr_78748DC2 -->
+- **Gato** — An acquaintance mentioned by Gunger in connection with a wedding. <!-- Sources: DFr_F30A5076; Dlg_0C40A362 -->
+- **Gaz Roderick** — Name-only NPC record; role not established. <!-- Sources: loc:5824b51ca80714f4eaca75ab339b7b7c -->
+- **Gefen Lombardi** — Name-only NPC record; role not established. <!-- Sources: loc:4f262ca316f965c46ab2517e1fa2d696 -->
+- **Geggory** — A named person mentioned in ambient conversations; identity is uncertain. <!-- Sources: ambient:Dlg_8F45BA92; ambient:Dlg_8F45BA92/line/0 -->
+- **Geirr Greene** — Name-only NPC record; role not established. <!-- Sources: loc:65689686aeefc724da4959ab6868a108 -->
+- **Gemelar Eggleston** — A pasta chef living in Central Canyon. <!-- Sources: loc:79b0de6cc0ff0dc4f8a759cf48589ac3; speaker:GemelarEggleston; Dlg_1B9DC1E5; Dlg_2C85F431 -->
+- **Gemma Cochran** — Name-only NPC record; role not established. <!-- Sources: loc:bd521d7314cbf8743a9f153f92ba5f13 -->
+- **Gemo O'Brien** — A photographer mentioned by Ava. <!-- Sources: Dlg_C8D397FD; DFr_A5C44405 -->
+- **Gene Aliev** — Name-only NPC record; role not established. <!-- Sources: loc:b288a873cf259ba4ba10d7d343030cd5 -->
+- **Gennaro Howell** — Name-only NPC record; role not established. <!-- Sources: loc:90c93feeb23c5324d9cf8e7d9167aea6 -->
+- **Geno Martel** — Name-only NPC record; role not established. <!-- Sources: loc:69d803a6d34548e478c7ab3a0d545c42 -->
+- **Georg Probert** — Name-only NPC record; role not established. <!-- Sources: loc:155eac25ad2a81741aa2c4913fa612d9 -->
+- **George Hull** — Name-only NPC record; role not established. <!-- Sources: loc:4e101de5c7e4074458a649aa7a2fa1dc -->
+- **Gerarda Walter** — Name-only NPC record; role not established. <!-- Sources: loc:83359e7c1ccf55649841b78835d3738b -->
+- **Gerda Kyles** — Name-only NPC record; role not established. <!-- Sources: loc:5e0e02c550dddd3439ea14295d0aaaab -->
+- **Gero Kidd** — Name-only NPC record; role not established. <!-- Sources: loc:a6f2367c66c9441468881ccfbd0f9d5a -->
+- **Gerrit Causer** — Name-only NPC record; role not established. <!-- Sources: loc:b9a90da3582f0aa469a8b97f6d657b26 -->
+- **Gia Jahn** — Name-only NPC record; role not established. <!-- Sources: loc:e0a922191fed58a4fadf5c7ce0c73a5b -->
+- **Gia Perry** — Name-only NPC record; role not established. <!-- Sources: loc:8c1bc522866daee4c944e764c0f4c918 -->
+- **Gideon** — His biography offers an endorsement of his honesty but supplies no role or background. <!-- Sources: loc:943334bd2de3e0d409c620b4225430dc; speaker:Ntt_970ECEDA; Dlg_03CA2A2F; Dlg_300E7F1B; 943334bd2de3e0d409c620b4225430dc; Dlg_DEAB8064 -->
+- **Giltbert Turchi** — Name-only NPC record; role not established. <!-- Sources: loc:083a24d9baffef24f9577497dd723010 -->
+- **Giovana Lê** — Name-only NPC record; role not established. <!-- Sources: loc:d6670463a83581c48bb9b3f9f99e9f7b -->
+- **Gisbert Bukoski** — Name-only NPC record; role not established. <!-- Sources: loc:57e5c895173ed814ebd936c297a61454 -->
+- **Gisela Sherburne** — Name-only NPC record; role not established. <!-- Sources: loc:f7d6f83ef752c3249ae19dcfc71e58da -->
+- **Gisele Denzel** — Name-only NPC record; role not established. <!-- Sources: loc:a4e42024a61618b49a27e27e80f2d4f5 -->
+- **Gislin Voss** — Name-only NPC record; role not established. <!-- Sources: loc:c077c1756c8a79848a8194561e8124f4 -->
+- **Gizela Ramsay** — Name-only NPC record; role not established. <!-- Sources: loc:d16edd3add353fb4d921f1221145616b -->
+- **Gladstone** — A rat trapper who sells the meat and claims to hear rats talking. <!-- Sources: loc:0233d788b08469045b9bd7c4e3e67fdb; speaker:Ntt_B44D6973; Dlg_17E6B8D5; Dlg_53A3B062; 0233d788b08469045b9bd7c4e3e67fdb; FFr_7CD851E4 -->
+- **Glen Kovalev** — Name-only NPC record; role not established. <!-- Sources: loc:2e11cc7093e649d4a8aec1c85f0e84d3 -->
+- **Godwin Bergman** — Name-only NPC record; role not established. <!-- Sources: loc:283bc7cd89425824b88e4fb9bdaf2f3b -->
+- **Golzar Sandford** — Name-only NPC record; role not established. <!-- Sources: loc:4250c17a7594d104ca162681609b9748 -->
+- **Gordon** — Lois’s colleague, a junior survival-horror game designer. <!-- Sources: Dlg_8E6A2DD0; DFr_DC21018A -->
+- **Govind McKinley** — Name-only NPC record; role not established. <!-- Sources: loc:20a3cd9d608c87643aea7dc8a17d04e4 -->
+- **Graze Quanson** — Name-only NPC record; role not established. <!-- Sources: loc:b5ce7fcb9e4f5b94cb1b66fabcccfe4f -->
+- **Graze Turner** — Name-only NPC record; role not established. <!-- Sources: loc:d1f188dbc46c4d641ac24ef3bdb49690 -->
+- **Greig Antonino** — Name-only NPC record; role not established. <!-- Sources: loc:57be828282099c54da8c0621ba516f03 -->
+- **Guido Henley** — Name-only NPC record; role not established. <!-- Sources: loc:f5ff2d8b72f843146a86fcfa4b104c9f -->
+- **Gul Paredes** — Name-only NPC record; role not established. <!-- Sources: loc:ffc35879bb1fcb643ac2e6131dfd62dc -->
+- **Gunger Hahn** (also Gunger) — A former baker who lost his partner, business and home after a gang shootout. <!-- Sources: loc:f4230b53f1f7f6448af18771b2c29a91; speaker:Ntt_6D1840C0; Dlg_0C40A362; Dlg_3571CB0B; f4230b53f1f7f6448af18771b2c29a91; Dlg_0D2F3E3F -->
+- **Gunnar Darzi** — Name-only NPC record; role not established. <!-- Sources: loc:ee652a7effa1f2e45b5350d2e8fbedf4 -->
+- **Hagen Jain** — Name-only NPC record; role not established. <!-- Sources: loc:d2dfe4c6a04ffc44591e34aee160e82e -->
+- **Haley** — Edison Mattix’s niece. <!-- Sources: Dlg_97650E6F; DFr_1F8780B1 -->
+- **Hamid Yonker** — Name-only NPC record; role not established. <!-- Sources: loc:e1110ed47c56c184a998244cbbf396bb -->
+- **Hank Mullins** — Name-only NPC record; role not established. <!-- Sources: loc:5b3cdb51c0f297549b07ab509796f3ed -->
+- **Hann Spillum** — Name-only NPC record; role not established. <!-- Sources: loc:58cad05ebe90d1a4789936915eb39d5b -->
+- **Hannah Mendel** — Name-only NPC record; role not established. <!-- Sources: loc:a83a9a6f2bf434b419b1478dda004986 -->
+- **Hannes Just** — Name-only NPC record; role not established. <!-- Sources: loc:6f5d149c6ac52a141a2dd2a9ffaca239 -->
+- **Hans Buffer** — Name-only NPC record; role not established. <!-- Sources: loc:461fa549df6b4ae459f1ac2c25ee01e2 -->
+- **Hans Macaton** — Name-only NPC record; role not established. <!-- Sources: loc:8c4ea3ba67483fd4f9381a22b985e0f5 -->
+- **Hanz Grundown** (also Hanz) — The night manager of the Grundown Ritz luxury hotel. <!-- Sources: loc:671d6507494d4be4d993d8e53deec7ae; speaker:Ntt_13AFCC77; Dlg_074DD895; Dlg_1C10A877; 671d6507494d4be4d993d8e53deec7ae; Dlg_B92295F9 -->
+- **Harel Fuchs** — Name-only NPC record; role not established. <!-- Sources: loc:9f419973a9773a2418fdfb79c53ef598 -->
+- **Hariman Ramos** — Name-only NPC record; role not established. <!-- Sources: loc:cbf0357fbe1c4964d9bd9f28f6340633 -->
+- **Harmon Laurent** — Name-only NPC record; role not established. <!-- Sources: loc:4f5abbf864c78f14c995b330ac0ab3d7 -->
+- **Harmony** — A vendor known for carrying her colorful personal retail unit on her back. <!-- Sources: loc:2aa36d8c57082564587b2bbbe8ffe25d; speaker:Ntt_9493E357; Dlg_01C37C34; Dlg_308FCF7C; 2aa36d8c57082564587b2bbbe8ffe25d; Dlg_C37E99A5 -->
+- **Harper Osiris** (also Harper) — A former silicon-weaving student who alleges she was expelled after finding evidence about questionable clients. <!-- Sources: loc:b9224351a3b8ca742b0cbef3255caf1d; speaker:Ntt_1FFCB1D8; Dlg_1199D121; Dlg_1944D6EC; b9224351a3b8ca742b0cbef3255caf1d; FFr_93FBE77B -->
+- **Hartwin Forester** — Name-only NPC record; role not established. <!-- Sources: loc:d4541021f17e7514fa523b978fee5f7f -->
+- **Haya Foley** — Name-only NPC record; role not established. <!-- Sources: loc:f8940f21db2dc47479af775835cbc131 -->
+- **Haya Wang** — Name-only NPC record; role not established. <!-- Sources: loc:0ba89dcc6f4b0d34ebfffb74d5dcebc6 -->
+- **Hayden** — A weather presenter mentioned by Kai Reston. <!-- Sources: Dlg_E1346224; DFr_F1FF117E -->
+- **Haylie Deighton** — Name-only NPC record; role not established. <!-- Sources: loc:706fe1a6b2cf8b841913946e3bf3cc6c -->
+- **Hayse** — A named person mentioned in an ambient rumour; identity is uncertain. <!-- Sources: ambient:Dlg_FF5BC9D5; ambient:Dlg_FF5BC9D5/line/0 -->
+- **Hector Miguel** — Name-only NPC record; role not established. <!-- Sources: loc:b284287b88a28bd489b6f7fa3e894937 -->
+- **Hedley Yong** — Name-only NPC record; role not established. <!-- Sources: loc:dff4bc5845a07624e8e07cb339db4a6f -->
+- **Hedvig Ridley** — Name-only NPC record; role not established. <!-- Sources: loc:9e2501a37739eec46af5b7257789cc26 -->
+- **Heidi Andreu** — Name-only NPC record; role not established. <!-- Sources: loc:4e933381c2f387443b4f3446ab6c9e89 -->
+- **Heike Aston** — Name-only NPC record; role not established. <!-- Sources: loc:3f1bbb3b5d4a8a24085f8a9c51407d64 -->
+- **Helen** — A former hotdog vendor mentioned by Teleshko. <!-- Sources: Dlg_AD15D492; DFr_7616726E -->
+- **Helena Karagianni** — Name-only NPC record; role not established. <!-- Sources: loc:ab8ac48f2f93f6146a0ba807191776d7 -->
+- **Heli Moreno** — Name-only NPC record; role not established. <!-- Sources: loc:5f5465938436c90498ee686f84a0fd43 -->
+- **Helmine Jokumsen** — Name-only NPC record; role not established. <!-- Sources: loc:269ee2f480577584781e3e7887e37c54 -->
+- **Hemera Metz** — Name-only NPC record; role not established. <!-- Sources: loc:c97f45717ec271649b61da408d60de1a -->
+- **Henry Pulse** — Name-only NPC record; role not established. <!-- Sources: loc:aef2ca95b86584044801763230a49959 -->
+- **Hepzibah Gimble** (also Hep) — A retired CorpSec Erasure Technician known for effective methods. <!-- Sources: loc:9590728f75effbe4fb05d2c3b3aba4fd; speaker:Hepzibah_Gimble; Dlg_9A273E1F; Dlg_A9292362 -->
+- **Herman Vilaró** — Name-only NPC record; role not established. <!-- Sources: loc:3e4ad11a1b69372458e9da860e9ef18b -->
+- **Hermine Rosa** — Name-only NPC record; role not established. <!-- Sources: loc:2e8e55d894370d24fbd818697d9abbe8 -->
+- **Hilja Bird** — Name-only NPC record; role not established. <!-- Sources: loc:a901b739c1005de4085aa5b5e1102a5c -->
+- **Hira Allard** — Name-only NPC record; role not established. <!-- Sources: loc:75ec5a8b4f7b6734f814035bef5c2a14 -->
+- **Honey Bruce** — Name-only NPC record; role not established. <!-- Sources: loc:0fcd409f627fada458a4b9183e0f2b85 -->
+- **Horatio Fernández** — Name-only NPC record; role not established. <!-- Sources: loc:388d0468db1df424fbbeaa2e3ee2d2c2 -->
+- **Hosanna Siegel** — Name-only NPC record; role not established. <!-- Sources: loc:047f25b063f188a408c0b886adb13da1 -->
+- **Huang Moon** — Name-only NPC record; role not established. <!-- Sources: loc:006923951f197bb47bc8967405c35bfc -->
+- **Hubert Aikawa** — Name-only NPC record; role not established. <!-- Sources: loc:bb839d79a7d58cb47b1dd36192063144 -->
+- **Hubert Cardoso** — Name-only NPC record; role not established. <!-- Sources: loc:bbca31096f4f67d48a22d14c0f2a6cb4 -->
+- **Huckstash** — The leader of the Crusty Punk railway gang, whose background is disputed. <!-- Sources: loc:2f1b9aed417d10642aa3c114d1925e72; speaker:Ntt_8EB3DB7D; Dlg_028DC66C; Dlg_2D2EA8FF; 2f1b9aed417d10642aa3c114d1925e72; Dlg_3032027C -->
+- **Hugo Kaufman** — Name-only NPC record; role not established. <!-- Sources: loc:d4c03672dc53e1a45881db70e516de6f -->
+- **Hugo Petri** — Name-only NPC record; role not established. <!-- Sources: loc:a5184c63d791a644fb24f988fbf77c34 -->
+- **Hugo Wirner** — Name-only NPC record; role not established. <!-- Sources: loc:ca5391d10343bb748a0b2aebd2c0169a -->
+- **Humour Bot 17** (also Humor Bot 17) — A cash-strapped Humour Bot model built by Atsa Alda Robotics Corporation to generate jokes. <!-- Sources: loc:385cf63d429b5c14f9b16199e893c8d5; speaker:Ntt_B269912D; Dlg_1EF46EA9; Dlg_4658CE6E; 385cf63d429b5c14f9b16199e893c8d5; Dlg_9C42FDB4 -->
+- **Hye Wirth** — Name-only NPC record; role not established. <!-- Sources: loc:a85d0c1148ecb5c40979a8c0fb7aeae6 -->
+- **Hynthia Molebeam** — A sushi chef living in the Docks. <!-- Sources: loc:45c833c64fc70064182ebff85a27eddc; speaker:HynthiaMolebeam; Dlg_284AEFBB; Dlg_95EE431C -->
+- **Ian Wernher** — Name-only NPC record; role not established. <!-- Sources: loc:87d4d306e81784141b08f13a7b125a61 -->
+- **Iann** — Lochlainn McKenna’s son. <!-- Sources: Dlg_18580A86 -->
+- **Ianus Baines** — Name-only NPC record; role not established. <!-- Sources: loc:14af481b657a1b046818354f46a1a011 -->
+- **Ida Ainsworth** — Name-only NPC record; role not established. <!-- Sources: loc:6f7256da69ae99a4cba6f5f4e576ffac -->
+- **Ida König** — Name-only NPC record; role not established. <!-- Sources: loc:bb28f903dd5e91f4baa1a653e178064c -->
+- **Idlehands** — A street-level drug dealer kept under the influence of local gangs. <!-- Sources: loc:8447deb575c581b43b77476a3db8ea29; speaker:Ntt_52277EAC; Dlg_3C04692F; Dlg_6F86A422; 8447deb575c581b43b77476a3db8ea29 -->
+- **Ilar Marin** — Name-only NPC record; role not established. <!-- Sources: loc:8e1f5da69bc99b84fb2869002971f338 -->
+- **Ilaria Trask** — Name-only NPC record; role not established. <!-- Sources: loc:3185d26a35876254ab1d3cb4c443279a -->
+- **Imelda Saar** — Name-only NPC record; role not established. <!-- Sources: loc:1986c9cd441366549bdaa60da745d685 -->
+- **Imke Ambrogi** — Name-only NPC record; role not established. <!-- Sources: loc:d8465987a20a58d4a850f50cc1a44ddf -->
+- **Inara Moya** — Name-only NPC record; role not established. <!-- Sources: loc:789471620c01b544ebcd97c4402ab9a2 -->
+- **Indira Beckert** — Name-only NPC record; role not established. <!-- Sources: loc:2761b451c9586814391290cf2f6501bd -->
+- **Inga Davidson** — Name-only NPC record; role not established. <!-- Sources: loc:8daf14027b422bc438cd9f20c594c6c3 -->
+- **Iqra Parker** — Name-only NPC record; role not established. <!-- Sources: loc:01fb78a89ebec4544848ebaf804519bf -->
+- **Ira Strudwick** — Name-only NPC record; role not established. <!-- Sources: loc:6caf327850693624b9155cda7486dc59 -->
+- **Iris Augustine** — Name-only NPC record; role not established. <!-- Sources: loc:f24a17d29893aef42899891c744359e0 -->
+- **Irmina Martinez** — Name-only NPC record; role not established. <!-- Sources: loc:d8b9f1f8085f74244ac56dc077a3351c -->
+- **Iroda Haas** — Name-only NPC record; role not established. <!-- Sources: loc:7ed5a2f684b6c9646ab18ecab4eab41a -->
+- **Isaac Boomsmith** — Name-only NPC record; role not established. <!-- Sources: loc:afc662987ef03d8418066973b0db3b4c -->
+- **Isaac Green** — Name-only NPC record; role not established. <!-- Sources: loc:6974930c53abf8443b0083c78230854e -->
+- **Isaac Takenaka** — Name-only NPC record; role not established. <!-- Sources: loc:651c122130bd936428fc6e0456cfa53f -->
+- **Isabela Agnelli** — Name-only NPC record; role not established. <!-- Sources: loc:afb9249a67e17fb44a394b7fcada025e -->
+- **Isabelle Proxy** — Name-only NPC record; role not established. <!-- Sources: loc:599013b85d61afe44993e916d4b396de -->
+- **Isador Caden** — Name-only NPC record; role not established. <!-- Sources: loc:25e988c82d10d12498587764f0508462 -->
+- **Isha Amatore** — Name-only NPC record; role not established. <!-- Sources: loc:4b229f3877b71874dbe236562ac6e21e -->
+- **Iside Filipek** — Name-only NPC record; role not established. <!-- Sources: loc:7bdd810af9d94ed48b827531c482fdaf -->
+- **Iulia Clemente** — Name-only NPC record; role not established. <!-- Sources: loc:0f586f01fda75ab4ab2bf7d6f799e8a6 -->
+- **Iustina Vaughn** — Name-only NPC record; role not established. <!-- Sources: loc:b6a38d0e83b14e14d89d8b5cece846cc -->
+- **Iuturna Quincy** — Name-only NPC record; role not established. <!-- Sources: loc:3ecfb4dc807a0344fac6a3443cf346e1 -->
+- **Izan Oliver** — Name-only NPC record; role not established. <!-- Sources: loc:a2a19cfbbf0b8f64e81723eaf07ec9ab -->
+- **Jaap Dannel** — Name-only NPC record; role not established. <!-- Sources: loc:5d29f441cba51d54b9a6072a1e24daec -->
+- **Jacinthe Morales** — Name-only NPC record; role not established. <!-- Sources: loc:77d3c99d20adab946b0f133a3aaba23c -->
+- **Jack Cole** — Name-only NPC record; role not established. <!-- Sources: loc:f961c696c80d11248be800dc77a97ded -->
+- **Jacob Pace** — Name-only NPC record; role not established. <!-- Sources: loc:27f2f952e82513f4eaa3fb75932da1db -->
+- **Jacob Willey** — Name-only NPC record; role not established. <!-- Sources: loc:49a1998646ec0c94c8b235b9a7f8f826 -->
+- **Jaden** — A name mentioned by Teleshko; identity and context are unclear. <!-- Sources: DFr_6BEED4B1; Dlg_41ED6EE5 -->
+- **Jaime Engman** — Name-only NPC record; role not established. <!-- Sources: loc:770ce3ede9a1ccb41aca68f14bcebc81 -->
+- **Jake Anderson** — Name-only NPC record; role not established. <!-- Sources: loc:df431653089bfda439252fa38a881861 -->
+- **Jamal Godwin** — Name-only NPC record; role not established. <!-- Sources: loc:7d5569b07ce2d974da83f86f342eb0d6 -->
+- **James Fiber** — A hardware vendor at Hive Mall. <!-- Sources: loc:c9aefcd156e2e94498d5c2d9cad42798; speaker:Ntt_5BA8F28A -->
+- **James Messner** — Name-only NPC record; role not established. <!-- Sources: loc:7f38aa72d96a9ec46b1dab359f418d55 -->
+- **Jan Santo** — Name-only NPC record; role not established. <!-- Sources: loc:4e6038e985baa244ea57e719ce1393d9 -->
+- **Jana Félix** — Name-only NPC record; role not established. <!-- Sources: loc:b6e6c8beb38e49147a9a130f4e80029d -->
+- **Jane Lewin** — Name-only NPC record; role not established. <!-- Sources: loc:b2e11204c701ab84db73d53378722f3f -->
+- **Janek Carver** — Name-only NPC record; role not established. <!-- Sources: loc:28a9781297594a84fb1ea0de31fb4c7d -->
+- **Janella Lindgren** — Name-only NPC record; role not established. <!-- Sources: loc:00628c3183ccc8744a817169074aa603 -->
+- **Janet Laserface** — Name-only NPC record; role not established. <!-- Sources: loc:67108f3adc945df408daf4612c3c0645 -->
+- **Janeth Tichá** — Name-only NPC record; role not established. <!-- Sources: loc:014992edaa42b024e85dec19816d5b17 -->
+- **Janeth Vos** — Name-only NPC record; role not established. <!-- Sources: loc:1667cc3fb377ed24e9c4a4343aa926ef -->
+- **Janice Greenberg** — Name-only NPC record; role not established. <!-- Sources: loc:9e04362c2740bb94c8da9e048d574f72 -->
+- **Janie McAfee** — Name-only NPC record; role not established. <!-- Sources: loc:56cb03ba414f9c047b1680fc7448cd5d -->
+- **Janina Schumacher** — Name-only NPC record; role not established. <!-- Sources: loc:27330af7315d9984b97c57d93215e27a -->
+- **Janka Wiley** — Name-only NPC record; role not established. <!-- Sources: loc:4a5fe110f25a291449230ceaac115407 -->
+- **Jarek Matheson** — Name-only NPC record; role not established. <!-- Sources: loc:ca61d7e1180b8a74491a8344b26bdf51 -->
+- **Jasmin Watts** — Name-only NPC record; role not established. <!-- Sources: loc:41c14fd639f43be439d5e6072bcbb331 -->
+- **Jasper Summerfield** — Name-only NPC record; role not established. <!-- Sources: loc:ad5fae92546fe1e4fbab10ca519e58b2 -->
+- **Jaylani Forest** — Name-only NPC record; role not established. <!-- Sources: loc:55f54ccd88a8b4b4e852603e1aa0f574 -->
+- **Jaylene Otero** — Name-only NPC record; role not established. <!-- Sources: loc:2209b06310be5ae4db81b960265c9740 -->
+- **Jeanette Agnelli** — Name-only NPC record; role not established. <!-- Sources: loc:7ee4f685d3fb2a44896a8ee6e2064045 -->
+- **Jeanina Claasen** — Name-only NPC record; role not established. <!-- Sources: loc:f38c3e4455ef72140b41c9965e81074b -->
+- **Jeanne O'Neal** — Name-only NPC record; role not established. <!-- Sources: loc:3d437da168849f44cba88b9057d34297 -->
+- **Jeannine Holmberg** — Name-only NPC record; role not established. <!-- Sources: loc:7ba35f310edd88648b8bffc6db7db5c0 -->
+- **Jehu Peters** — Name-only NPC record; role not established. <!-- Sources: loc:98a3559fce7e7a848ac1c148a5680686 -->
+- **Jelica Rebane** — Name-only NPC record; role not established. <!-- Sources: loc:a8212342094d34049af67a83bf742d42 -->
+- **Jem Csonka** — Name-only NPC record; role not established. <!-- Sources: loc:2aa8107e7050f05468245ce9c66d7ef8 -->
+- **Jemima Perez** — Name-only NPC record; role not established. <!-- Sources: loc:e95beac05e0b0f342b4eeb8e34608567 -->
+- **Jenesis Koizumi** — Name-only NPC record; role not established. <!-- Sources: loc:c2403fdfea7e63b4db8a46d1c3466035 -->
+- **Jenny Graner** — Name-only NPC record; role not established. <!-- Sources: loc:5556fa64c08092f44afd33c8589cf993 -->
+- **Jens Kevorkian** — Name-only NPC record; role not established. <!-- Sources: loc:fa41d68393d127d4a8852743d6ab4856 -->
+- **Jenson Zima** — Name-only NPC record; role not established. <!-- Sources: loc:1f21d2c351c77364c9467a27680acdb5 -->
+- **Jeremy Steuben** — Name-only NPC record; role not established. <!-- Sources: loc:7bea73e4173f39145b893418afc4569d -->
+- **Jeremías Bellomo** — Name-only NPC record; role not established. <!-- Sources: loc:586de4d00c7ff874480d0c2f8205227d -->
+- **Jerry Triggs** — Name-only NPC record; role not established. <!-- Sources: loc:edd420622fe89d547abe84d1b251fe40 -->
+- **Jessica Lindsey** — Name-only NPC record; role not established. <!-- Sources: loc:d73b2873d49b5e44cb5b7a24de8f575f -->
+- **Jessie Stryker** — Name-only NPC record; role not established. <!-- Sources: loc:1b7c45e8604ff02418850e5e1077d557 -->
+- **Jet Paisley** — Name-only NPC record; role not established. <!-- Sources: loc:84736141d306728409f1cf96ecb0944e -->
+- **Jette Lamont** — Name-only NPC record; role not established. <!-- Sources: loc:e6742270bbfeba347a7114ff9248fbc6 -->
+- **Jia Spinler** — Name-only NPC record; role not established. <!-- Sources: loc:c52b5322f04306a4dbf2cac69b093bd4 -->
+- **Jim Pulse** — Name-only NPC record; role not established. <!-- Sources: loc:8aed00a873519a543804e276ba63db70 -->
+- **Jimi Gorman** — Name-only NPC record; role not established. <!-- Sources: loc:67652a07e5f443846a9292c0fe4ac637 -->
+- **Jimmu Mittelman** — Name-only NPC record; role not established. <!-- Sources: loc:e76026ad053290e4191a5cae41d2478f -->
+- **Jing Borg** — Name-only NPC record; role not established. <!-- Sources: loc:1c2e84c8acbd41343a0ae7fe71f26c0c -->
+- **Jip Fay** — Name-only NPC record; role not established. <!-- Sources: loc:6f1960743d7a5c24a8118da13900bfad -->
+- **Joah Donohoe** — Name-only NPC record; role not established. <!-- Sources: loc:a5fe601d20f06e048bb4eacac5550da7 -->
+- **Joan Santos** — Name-only NPC record; role not established. <!-- Sources: loc:51060068635e79e49ba96b71a414ca44 -->
+- **Job Bello** — Name-only NPC record; role not established. <!-- Sources: loc:de21bf00da3b78148992e1adee6d92b4 -->
+- **Jody Bower** — Name-only NPC record; role not established. <!-- Sources: loc:004cb279aacf4214aa27939e4925840c -->
+- **Joe Abbes** — Name-only NPC record; role not established. <!-- Sources: loc:032f2dc1856a2094d9dea3fc7832eaa4 -->
+- **Joel Carter** — Name-only NPC record; role not established. <!-- Sources: loc:4da31ef8c1b14174a8ff2130eb23be3c -->
+- **Joeri Phelps** — Name-only NPC record; role not established. <!-- Sources: loc:13b9c3fca9f5f1f4280ee9cbd2016834 -->
+- **Johanna Briley** — Name-only NPC record; role not established. <!-- Sources: loc:578e952a062ea774ea70be6da25132df -->
+- **Johanna Denzel** — Name-only NPC record; role not established. <!-- Sources: loc:caceccf6e8171524ba158163bdc591b0 -->
+- **John Doe** — A person enrolled in an experimental transportation trial whose records provide few details. <!-- Sources: loc:7583281e8648ed243addbc80ddbc8dc9; speaker:Ntt_3D2F8262; Dlg_4D59A140; Dlg_E8C7AE73; 7583281e8648ed243addbc80ddbc8dc9 -->
+- **John Jadark** — Name-only NPC record; role not established. <!-- Sources: loc:59243f7b8346ab249af2a54dccab29c4 -->
+- **John Noguera** — Name-only NPC record; role not established. <!-- Sources: loc:89b81f12690c8054c8388491f66b2c65 -->
+- **John Pocket** — Name-only NPC record; role not established. <!-- Sources: loc:3f4429ce91958a04eb4625a48e415368 -->
+- **John Rocca** — Name-only NPC record; role not established. <!-- Sources: loc:cd6fa7a6259535246a6bc473af0f1be1 -->
+- **Johnny Silverface** — Name-only NPC record; role not established. <!-- Sources: loc:5809c161b3fd28d4d9e93f1f27cf4a52 -->
+- **Joi Jordan** — Name-only NPC record; role not established. <!-- Sources: loc:38e9c628b91a3ab4a93969873940774f -->
+- **Jokum Gori** — Name-only NPC record; role not established. <!-- Sources: loc:cbaf48374f522fc43b743d8308e3f788 -->
+- **Jolie Bouvier** — Name-only NPC record; role not established. <!-- Sources: loc:5603bc8caeccc6b46a5cfdc3d328827f -->
+- **Jonas Chen** — Name-only NPC record; role not established. <!-- Sources: loc:45079fe6479a6b44a8327ba3a7774453 -->
+- **Jonathan Murtas** — Name-only NPC record; role not established. <!-- Sources: loc:5633e1c31d8453740b36b80a7df7e54a -->
+- **Jonathan Pine** — Name-only NPC record; role not established. <!-- Sources: loc:afe05a0378c05534eaa9f40e1d24f43e -->
+- **Joop Loman** — Name-only NPC record; role not established. <!-- Sources: loc:26730b69b5306d7428340fce9d769c0e -->
+- **Jordon Denis** — Name-only NPC record; role not established. <!-- Sources: loc:d6df6770a783571499ffe5bf733622e4 -->
+- **Joseane Pilgrim** — Name-only NPC record; role not established. <!-- Sources: loc:964f16606e1aa114c88fe8d672ac47a6 -->
+- **Josefa Scott** — Name-only NPC record; role not established. <!-- Sources: loc:1acf35d709bdea8478c9d8e013fc2a31 -->
+- **Joseline Paquet** — Name-only NPC record; role not established. <!-- Sources: loc:446fea5e0875aa148af31732b42d67af -->
+- **Joseph Dahl** — Name-only NPC record; role not established. <!-- Sources: loc:b72aa68a3b62241438095d1f6ad4bc21 -->
+- **Josephina Winter** — Name-only NPC record; role not established. <!-- Sources: loc:e4b155849c37360458ad7e53a66140ac -->
+- **Jovan McCoy** — Name-only NPC record; role not established. <!-- Sources: loc:fb1cb41fbf036874493d6fbb88c9447b -->
+- **JR Amiga** — An unpublished author writing a self-help novel and rehabilitation scenarios implanted into criminals’ minds. <!-- Sources: loc:3634cb3c9a882b04f99ff7f3d36c7aa1; speaker:Ntt_1F18DC48; Dlg_462F60EF; Dlg_9F0B5053; 3634cb3c9a882b04f99ff7f3d36c7aa1; Dlg_005E9800 -->
+- **Judy** — Edison refers to Conland Containers as Judy’s company. <!-- Sources: Dlg_05AE9AFE; DFr_2A265F87 -->
+- **Juho Senft** — Name-only NPC record; role not established. <!-- Sources: loc:493e29b2527ab044c920397573650d11 -->
+- **Julia De Haan** — Name-only NPC record; role not established. <!-- Sources: loc:24e2115dd8b39a342bc68643d7d06243 -->
+- **Julian Vance** — Name-only NPC record; role not established. <!-- Sources: loc:b2d3805693268f64ba32336577dd9ff7 -->
+- **Julianna Feldt** — Name-only NPC record; role not established. <!-- Sources: loc:39f99067d929494408f5767f2222b7b3 -->
+- **Julie Van Aarle** — Name-only NPC record; role not established. <!-- Sources: loc:56241db69b7b6de4b9ba1ca655de8a6e -->
+- **Julijana Rasmussen** — Name-only NPC record; role not established. <!-- Sources: loc:7d89910efdb24d74a85dc3960dee32af -->
+- **Julinha Spearing** — Name-only NPC record; role not established. <!-- Sources: loc:eb70e1864f2901745adb8290eebc86ff -->
+- **July Moon** — Name-only NPC record; role not established. <!-- Sources: loc:b87898f0af760e04fa034dd9e078c985 -->
+- **Julyan Vidal** — Name-only NPC record; role not established. <!-- Sources: loc:c45ebad036469e846bd5445d8630f977 -->
+- **June Mayer** — Name-only NPC record; role not established. <!-- Sources: loc:8a6777bcd5df1ea48b17fb65fe3f74f5 -->
+- **Jung-ho Hakala** — Name-only NPC record; role not established. <!-- Sources: loc:d9ccb35d5cf76d54f9fe35cc33e2dfc8 -->
+- **Junius Merck** — Name-only NPC record; role not established. <!-- Sources: loc:7f42cc7096dac8a44a96b79687a85545 -->
+- **Juno Ainsworth** — Name-only NPC record; role not established. <!-- Sources: loc:0fdecf7086b3b294ba85b0bd4dd855c4 -->
+- **Jurek Samara** — Name-only NPC record; role not established. <!-- Sources: loc:f1d521da274ee9c4cabb8c34f0ba9db6 -->
+- **Juro Ashton** — Name-only NPC record; role not established. <!-- Sources: loc:47145534cdff18c4c8979d445c331d92 -->
+- **Justina Jacques** — Name-only NPC record; role not established. <!-- Sources: loc:f4655a6a548c57340b4367aea37d022f -->
+- **Justina Mihai** — Name-only NPC record; role not established. <!-- Sources: loc:0f1906c9c0895434b8525b385e7a260b -->
+- **Justus Mack** — Name-only NPC record; role not established. <!-- Sources: loc:ccbdd57d759974b499224d7d96363c39 -->
+- **Justus Smedley** — Name-only NPC record; role not established. <!-- Sources: loc:86da5313c28ad82458ef658fc9a5ddb8 -->
+- **Jya Tanner** — Name-only NPC record; role not established. <!-- Sources: loc:accab2667bdc66d448f7e7b01a98735f -->
+- **Kaarlo Bernard** — Name-only NPC record; role not established. <!-- Sources: loc:3ec82b1f838aba044a7040f601d4244c -->
+- **Kade Disk** — Name-only NPC record; role not established. <!-- Sources: loc:e002be936bfc97e488fb96fc9c24d15d -->
+- **Kade Nozhenko** — Name-only NPC record; role not established. <!-- Sources: loc:24b931eb7dfc50a4f999757a78e13d22 -->
+- **Kade Rursor** — Name-only NPC record; role not established. <!-- Sources: loc:fc25c4fda68fee54a80a766df312a013 -->
+- **Kaguya Jurado** — Name-only NPC record; role not established. <!-- Sources: loc:b2df96ea9181e004f8a4d5f7a432be75 -->
+- **Kai Arbeid** — Name-only NPC record; role not established. <!-- Sources: loc:c0d7321d276ad5a40bf18f294797b2f6 -->
+- **Kai Galosh** (also Kai) — A hacker about whom little else is available. <!-- Sources: loc:598938a1f0629a24883de3da9cd12b73; speaker:Ntt_87113D54; Dlg_0A3731B2; Dlg_2AC608E0; 598938a1f0629a24883de3da9cd12b73; FFr_2E21F74E -->
+- **Kai Reston** — A broadcaster who moved beyond e-sports into work for local news outlets. <!-- Sources: loc:da0218ba491c68143a34266860349dfd; speaker:Ntt_7107220B; Dlg_92CE3C1E; Dlg_96FB266F; da0218ba491c68143a34266860349dfd -->
+- **Kairi Cuevas** — Name-only NPC record; role not established. <!-- Sources: loc:2c1dd2c59af409e4491645009279e1b2 -->
+- **Kaito Kikuchi** — Associated with the silicon-weaving school Harper Osiris attended. <!-- Sources: b9224351a3b8ca742b0cbef3255caf1d; Dlg_1944D6EC; DFr_F6DA86C7 -->
+- **Kalyn Greene** — Name-only NPC record; role not established. <!-- Sources: loc:9eb722c65c1c7bc4189d5466bba759c6 -->
+- **Kamala Kean** — Name-only NPC record; role not established. <!-- Sources: loc:5f6c7d47d8a897e499a893aff22097a9 -->
+- **Kamilla Jafarova** — Name-only NPC record; role not established. <!-- Sources: loc:4ddcbb739e5590d438951922c24b63bb -->
+- **Kamryn Mayes** — Name-only NPC record; role not established. <!-- Sources: loc:43c40a552d0c60641a5672dde7e170e8 -->
+- **Kamyla Vovk** — Name-only NPC record; role not established. <!-- Sources: loc:a225a5f1d66fa6b4aad99a61bfda32ae -->
+- **Karel Crabface Jones** (also Karel Jones, Crabface, Crabface Jones) — A former cargo android who sells bait after severe damage left him with limited mobility. <!-- Sources: loc:d75b4f5dc55466448b48510691f9f638; speaker:Ntt_54F0DED1; Dlg_557638E9; Dlg_7A7BF4E2; d75b4f5dc55466448b48510691f9f638 -->
+- **Karine Nicolai** — Name-only NPC record; role not established. <!-- Sources: loc:74d1887a0f3c16447923b3d73f309c3b -->
+- **Karlo Ventura** — Name-only NPC record; role not established. <!-- Sources: loc:6720dc11e2cefd546b9fb18bd25ba3e0 -->
+- **Kartik Stirling** — Name-only NPC record; role not established. <!-- Sources: loc:1039e5b10a4c3464f9c5dd8c41fe1ec4 -->
+- **Kassiopeia Behrens** — Name-only NPC record; role not established. <!-- Sources: loc:a470692dbf6d01249ae8b0e74ad5627c -->
+- **Kasım Martinsson** — Name-only NPC record; role not established. <!-- Sources: loc:e08dae9415f555047ac49f466ad5dbc4 -->
+- **Katharina Mikkelsen** — Name-only NPC record; role not established. <!-- Sources: loc:67df1cfd836464344be557ab1bf9cd37 -->
+- **Katia Tomova** — Name-only NPC record; role not established. <!-- Sources: loc:c867b243b9151fb46a740ee83169e87d -->
+- **Katiuska Middleton** — Name-only NPC record; role not established. <!-- Sources: loc:bf46b22ab01c4cf4681acbe47059bbc2 -->
+- **Katla Leroux** — Name-only NPC record; role not established. <!-- Sources: loc:d6f71b352a53f09459e4053c24ced92c -->
+- **Katsuo Mizono** — Name-only NPC record; role not established. <!-- Sources: loc:d746a81460c16954e9b5ca7ed3f5d48a -->
+- **Keisha Matic** — Name-only NPC record; role not established. <!-- Sources: loc:ddb940a998da0924d83851b09d270fbe -->
+- **Keith** — Mentioned in ambient conversation; the speaker calls Keith a rat, which may be literal or figurative. <!-- Sources: ambient:Dlg_A633B891; ambient:Dlg_A633B891/line/3 -->
+- **Kejsi Abrahams** — Name-only NPC record; role not established. <!-- Sources: loc:2c3c8fd605f82884dba463b66722d7ea -->
+- **Ken Elliston** — Name-only NPC record; role not established. <!-- Sources: loc:1f235d9fb2c1a194687e24c5c709adbf -->
+- **Kendal Jamison** — Name-only NPC record; role not established. <!-- Sources: loc:285d68f218b15474ea3a3d7d621f4b2e -->
+- **Kennet Bell** — Name-only NPC record; role not established. <!-- Sources: loc:54020a5addce1c441a31d47bfc3b4e45 -->
+- **Kennet Murdock** — Name-only NPC record; role not established. <!-- Sources: loc:fa2008585aa25644eac43c55fe57b749 -->
+- **Kenzy Voan** — A nightlife revivalist with extensive connections among club staff and promoters. <!-- Sources: loc:bbf536242d7daa04c9243f7f5ad401c8; speaker:Ntt_08AA48D0; Dlg_182C56D7; Dlg_20F02C0D; bbf536242d7daa04c9243f7f5ad401c8 -->
+- **Kerstin Esteban** — Name-only NPC record; role not established. <!-- Sources: loc:583db523606ccfc408bdd9ddf2371922 -->
+- **Kevin Snow** — Name-only NPC record; role not established. <!-- Sources: loc:a27dcffe9a189b946871b32997d5aa20 -->
+- **Kilian Hennig** — Name-only NPC record; role not established. <!-- Sources: loc:fa98af8801a287143882a1083d7023f3 -->
+- **Kim Albertsen** — Name-only NPC record; role not established. <!-- Sources: loc:28b84ba85990ca942a2e34bd847c6342 -->
+- **Kiran Doherty** — Name-only NPC record; role not established. <!-- Sources: loc:b4d8eee6b67680b46b47fee2c92dd5ce -->
+- **Kirsti Wuyts** — Name-only NPC record; role not established. <!-- Sources: loc:f183579ee5b00b54eac419247bb73adf -->
+- **Kishan Jones** — Name-only NPC record; role not established. <!-- Sources: loc:2fe8c04e5a4b65747b5e7526219c08d9 -->
+- **Kiyo Mata** — Name-only NPC record; role not established. <!-- Sources: loc:67287efb28af3114eb2281b0b35c8bf7 -->
+- **Klaudia Aoki** — Name-only NPC record; role not established. <!-- Sources: loc:ca824f1b8c9e9874396bc4901849cd76 -->
+- **Konrad Edwardson** — Name-only NPC record; role not established. <!-- Sources: loc:ec6233c2ae9863347848da44b7897b56 -->
+- **Koos Capello** — Name-only NPC record; role not established. <!-- Sources: loc:76d95865c35d59c4aad8586aebda42a2 -->
+- **Kosta Acconcio** — Name-only NPC record; role not established. <!-- Sources: loc:88127cf62da1acc4a8e3b3203a46b44a -->
+- **Kris Nacar** — Name-only NPC record; role not established. <!-- Sources: loc:3b9b1f2d1506b154c817deed45d504ea -->
+- **Kristal Heath** — Name-only NPC record; role not established. <!-- Sources: loc:c7fccd26f50ca2b4cb13a7c5cda1bc7b -->
+- **Kristel Dayton** — Name-only NPC record; role not established. <!-- Sources: loc:8c163617ee6909847a314e4eadd5f473 -->
+- **Kristi Hidaka** — Name-only NPC record; role not established. <!-- Sources: loc:41cda4081313f8f4fbb4952c6835ec40 -->
+- **Kristina Gunther** — Name-only NPC record; role not established. <!-- Sources: loc:83082c19850be6847a9f863a099c73e9 -->
+- **Kristina Maas** — Name-only NPC record; role not established. <!-- Sources: loc:0628ce7adfd484547b3c42465ec01bcb -->
+- **Kristine Durant** — Name-only NPC record; role not established. <!-- Sources: loc:794c713d7f383ca498b14df78c755f52 -->
+- **Kumar Morane** — Name-only NPC record; role not established. <!-- Sources: loc:f9e259dd1c9ee294993ca3c723bc7d8c -->
+- **Kun Andreu** — Name-only NPC record; role not established. <!-- Sources: loc:3c4641467cfda7c4db4bc46be97ecc76 -->
+- **Kurt Kolbe** — Name-only NPC record; role not established. <!-- Sources: loc:ba284290b1791ab4c927813b05dd711a -->
+- **Ky Bogie** — Name-only NPC record; role not established. <!-- Sources: loc:e893047dd42a4c04db366e8ff4af737c -->
+- **Kyle Bohr** — Name-only NPC record; role not established. <!-- Sources: loc:cc1c3a736a2fa6a4886824a20ed78b80 -->
+- **Kyle Silverman** — Name-only NPC record; role not established. <!-- Sources: loc:6636ba0a2c6b60b4aaae7fd5840d33df -->
+- **Kyle Trimpot** — Name-only NPC record; role not established. <!-- Sources: loc:581fd885aa56a954d8cc08ca5da5cad6 -->
+- **Kylee Colter** — Name-only NPC record; role not established. <!-- Sources: loc:116fdcd8356188c43bd7d07299870a13 -->
+- **Kyo Ogawa** — Name-only NPC record; role not established. <!-- Sources: loc:e24eb9110ced28040b13adf124e010cf -->
+- **Lady Gray** — A venue furniture vendor at Hive Mall. <!-- Sources: loc:08240fd90389d4f488455e56c4946bef; speaker:Ntt_D6E935B0 -->
+- **Laquisha Mayer** — Name-only NPC record; role not established. <!-- Sources: loc:891ac4eca14d15c4eb7bd1ab9af99b12 -->
+- **Lara Mateu** — Name-only NPC record; role not established. <!-- Sources: loc:f763360c308c9134ab2a675345d8872e -->
+- **Lara Pastore** — Name-only NPC record; role not established. <!-- Sources: loc:edf7be5eebf8e8649863e3f38188c378 -->
+- **Lara Tenley** — Name-only NPC record; role not established. <!-- Sources: loc:9bfea419b089d764e8cc6583322e3dee -->
+- **Larisa Reid** — Name-only NPC record; role not established. <!-- Sources: loc:a7f7255a70c143d448bd78735521eaf6 -->
+- **Lars Travis** — Name-only NPC record; role not established. <!-- Sources: loc:0b49ad7c08bd79148b4d0f79d1a9fbb4 -->
+- **Larysa Cole** — Name-only NPC record; role not established. <!-- Sources: loc:470f30dfd2ab497479c7bc3e3e1e1820 -->
+- **Laura Albert** — Name-only NPC record; role not established. <!-- Sources: loc:548471112710de045b4c88fcfa4c51b7 -->
+- **Laura Rhodes** — Name-only NPC record; role not established. <!-- Sources: loc:f944e367f86ae9840b5995af301cbd4d -->
+- **Laura Wyler** — Name-only NPC record; role not established. <!-- Sources: loc:299f76d9e762f68408ab60fea81efa1a -->
+- **Lauressa Leblanc** — Name-only NPC record; role not established. <!-- Sources: loc:41b4ab5e63e7c0543ae69fa9dfb4f47c -->
+- **Lauriana Macías** — Name-only NPC record; role not established. <!-- Sources: loc:5999f679a124e234589c3dae7b18b91f -->
+- **Laurissa Bernard** — Name-only NPC record; role not established. <!-- Sources: loc:0f06d1701bf89df47bbc38cc973b6243 -->
+- **Lavanya Peak** — Name-only NPC record; role not established. <!-- Sources: loc:fe55ad12219038248846bfca4ca2d03c -->
+- **Lavra Ashley** — Name-only NPC record; role not established. <!-- Sources: loc:6d69bf462d0c5ad4c8bf303d99b8e0b7 -->
+- **Laya Jouleton** — Name-only NPC record; role not established. <!-- Sources: loc:a1860e0f9c0729147b7f84d8fb2d96d4 -->
+- **Layla Fisher** — Name-only NPC record; role not established. <!-- Sources: loc:6929471f051c52a44a9fd21585093de9 -->
+- **Layla Gates** — Name-only NPC record; role not established. <!-- Sources: loc:bdf556a641cccfe4286c3e3b1b83ddaf -->
+- **Laïla Richard** — Name-only NPC record; role not established. <!-- Sources: loc:1041b1702780a1e45b5d2a874dce02ef -->
+- **Lea Rey** — Name-only NPC record; role not established. <!-- Sources: loc:0a58320833d63a34e813fd085e5812ef -->
+- **Leda Riley** — Name-only NPC record; role not established. <!-- Sources: loc:5eb7c14d6034eb446bc7a9d6f352a380 -->
+- **Leiv Kendal** — Name-only NPC record; role not established. <!-- Sources: loc:cb50b06ff8a77da4c9a3f64866431b1b -->
+- **Leland Dyson** — Name-only NPC record; role not established. <!-- Sources: loc:e60ea58908a574a448f5441a57fe5f32 -->
+- **Lena Allard** — Name-only NPC record; role not established. <!-- Sources: loc:261266e89b83c7149bb15b5d9ef357c7 -->
+- **Lena Hawkins** — Name-only NPC record; role not established. <!-- Sources: loc:0d2b14f3c2f809d41b30cbfcdd78ac30 -->
+- **Lena Montaña** — Name-only NPC record; role not established. <!-- Sources: loc:099c32911a8aea344bbe2e490ef47644 -->
+- **Lenard Vinter** — Name-only NPC record; role not established. <!-- Sources: loc:923c74246106c9f4ca07e959924a3c15 -->
+- **Lenart Lewin** — Name-only NPC record; role not established. <!-- Sources: loc:99644fd48f2e5e54595edbb8f669681f -->
+- **Lennox David** — Name-only NPC record; role not established. <!-- Sources: loc:c586428f2b2d86f41a75a02b54e38490 -->
+- **Lenora Westerberg** — Name-only NPC record; role not established. <!-- Sources: loc:e3ef4b07f0b079f48a5f4203b3a93dee -->
+- **Lenox Heinrich** — Name-only NPC record; role not established. <!-- Sources: loc:316da7274694ed24699057e81753858e -->
+- **Leo Brinkerhoff** — Name-only NPC record; role not established. <!-- Sources: loc:42d8923a31a6159478b0c0c1bff6a5e4 -->
+- **Leo Sterling** — Name-only NPC record; role not established. <!-- Sources: loc:66036f01e3057a54c93210846b55c118 -->
+- **Leola Calligaris** — Name-only NPC record; role not established. <!-- Sources: loc:0eaf44993f3efbb4aa1ef01a1699e4c0 -->
+- **Leon Berg** — Name-only NPC record; role not established. <!-- Sources: loc:31520a1d1ac4c294e8de60e2ea5dd687 -->
+- **Leon Biskup** — Name-only NPC record; role not established. <!-- Sources: loc:3d80129ab794bfd41b02fc45d11aef85 -->
+- **Leon Quantic** — Name-only NPC record; role not established. <!-- Sources: loc:411ef85711990e64797662a3e3dfd752 -->
+- **Leone McCoy** — Name-only NPC record; role not established. <!-- Sources: loc:0b5bd377069cfa94a98922890f359c97 -->
+- **Leonius Gautier** — Name-only NPC record; role not established. <!-- Sources: loc:0a51bff48d0005848a346b145d953b06 -->
+- **Levi Rémy** — Name-only NPC record; role not established. <!-- Sources: loc:36fd7f35b644dd840a097bc8c1ae8aa0 -->
+- **Leyna Bonnay** — Name-only NPC record; role not established. <!-- Sources: loc:665d4768bb7f0c041be5bfa0c6568d80 -->
+- **Liana Begam** — Name-only NPC record; role not established. <!-- Sources: loc:e2ef76cc6a0d5014d91d37cac5763cb3 -->
+- **Liddy Evans** — A furniture vendor in Meridian Market. <!-- Sources: loc:1396ab258f21d084eb82799e8c21f691; speaker:Ntt_883C87FB -->
+- **Lill Franke** — Name-only NPC record; role not established. <!-- Sources: loc:fd66a0e83265ced44a5de8dcabd0a648 -->
+- **Lilly Marley** — Name-only NPC record; role not established. <!-- Sources: loc:6235ed9ef9f207f4bb105d5b141efd79 -->
+- **Lily Nightingale** (also Noe, Lily) — A performer and former LifeCorp employee who now runs nightclubs and prefers her drag name. <!-- Sources: loc:fefcc6d976138174da61e706c39e1445; speaker:Ntt_95277809; Dlg_323BFEBC; Dlg_5FD42C16; fefcc6d976138174da61e706c39e1445; Cnd_5AF6D4AD; Dlg_903DB3FD -->
+- **Lin Holt** — Name-only NPC record; role not established. <!-- Sources: loc:2f899592fec309e409a8e8b4d5aa6a85 -->
+- **Lina Pedrotti** — Name-only NPC record; role not established. <!-- Sources: loc:a58117afdcdf5c84aa6e0a613a7dcd28 -->
+- **Linda Hopson** — Name-only NPC record; role not established. <!-- Sources: loc:de6c923f10b251149881f13a6bf2b22b -->
+- **Linde Leoni** — Name-only NPC record; role not established. <!-- Sources: loc:51d9174537af5a646a1fd15e9e9497eb -->
+- **Linea Becke** — Name-only NPC record; role not established. <!-- Sources: loc:be8c689d39a9aca4ba56bd308753bb31 -->
+- **Linet Oelberg** — Name-only NPC record; role not established. <!-- Sources: loc:ade53f1a91b8db74481ef5397778f8b5 -->
+- **Link Varano** — Name-only NPC record; role not established. <!-- Sources: loc:fa527990c61cb2444af418385610a9bb -->
+- **Lino Cino** — Name-only NPC record; role not established. <!-- Sources: loc:c4bba9b379e54704681aa56305f35d41 -->
+- **Linton Rollins** — Name-only NPC record; role not established. <!-- Sources: loc:18f741ecc1ce64e4c93d448dfec9c470 -->
+- **Linus Havelka** — Name-only NPC record; role not established. <!-- Sources: loc:e437fa13bce0a674bbae5aee9cbcfffa -->
+- **Linus Karimi** — Name-only NPC record; role not established. <!-- Sources: loc:62f0aa9726c1dd4479e60d0c657c353a -->
+- **Linus Sala** — Name-only NPC record; role not established. <!-- Sources: loc:2445fe84361783c49a699581c8083cf7 -->
+- **Linwood Marek** — Name-only NPC record; role not established. <!-- Sources: loc:f0872ef1a0509264295ea6e9a77e2e5b -->
+- **Lis Abel** — Name-only NPC record; role not established. <!-- Sources: loc:840dcd0a9c3d17545a71cae57e557fb7 -->
+- **Liu Abel** — Name-only NPC record; role not established. <!-- Sources: loc:be50a305abc22324bb9d182edc35a4ad -->
+- **Liza Leon** — Name-only NPC record; role not established. <!-- Sources: loc:7d62349ab4ff142499c0319e8bf92d25 -->
+- **Lizbeth Larson** — Name-only NPC record; role not established. <!-- Sources: loc:05f0030e12c8b8e47b8f16b74ca0aa3b -->
+- **Lo Morton** — Name-only NPC record; role not established. <!-- Sources: loc:e7671d4b28b72624b8630577579cb2bc -->
+- **Lochlainn McKenna** — A baker living at Seaside Boardwalk. <!-- Sources: loc:8936293b808a977459fc406bb24623b7; speaker:LochlainnMcKenna; Dlg_18580A86; Dlg_37F1234E -->
+- **Loes Brand** — Name-only NPC record; role not established. <!-- Sources: loc:3aac45f230574fa4199c612a70dde31f -->
+- **Loida Andresen** — Name-only NPC record; role not established. <!-- Sources: loc:7170d817dbfac0242830b329ce8dec7e -->
+- **Lois Gyo** — A games designer with social anxiety. <!-- Sources: loc:383a3af998fdebb47888667031ffb30f; speaker:Ntt_36265A9E; Dlg_1B2C756B; Dlg_42361EB8; 383a3af998fdebb47888667031ffb30f -->
+- **Lomo** — Someone Danny says had a bruiser squad and was replaced by a new boss. <!-- Sources: Dlg_E0D7156D; DFr_DD87F708 -->
+- **Lorine Bell** — Name-only NPC record; role not established. <!-- Sources: loc:6fe98d4d4a3630642b3b41d52e57195f -->
+- **Lorrin Baran** — Name-only NPC record; role not established. <!-- Sources: loc:b6f6687c0cbc6df46979d961d291faf0 -->
+- **Lorrin Kerner** — Name-only NPC record; role not established. <!-- Sources: loc:b80060a027984614c9f48f108d4e8064 -->
+- **Lotus Meyer** — Name-only NPC record; role not established. <!-- Sources: loc:66541ab13f407484b81a67ee0e900483 -->
+- **Lou Garnier** — Name-only NPC record; role not established. <!-- Sources: loc:b43bc59ac7f57fb4d932e130da2eb43d -->
+- **Lou Mendez** — Name-only NPC record; role not established. <!-- Sources: loc:0f585537575331f4fbf838f3868a4df0 -->
+- **Louis Serafim** — Name-only NPC record; role not established. <!-- Sources: loc:462ee56f27d4fa6478ac7579a9a7b6ea -->
+- **Lucas Brodie** — Name-only NPC record; role not established. <!-- Sources: loc:300940bd2ad85ac46a987c8d4914ebdc -->
+- **Lucetta Clark** — Name-only NPC record; role not established. <!-- Sources: loc:3b38b1ffa77f949439309ad4d4368470 -->
+- **Lucia Antonescu** — Name-only NPC record; role not established. <!-- Sources: loc:7c377aef76933b443a924dfec4abc6e7 -->
+- **Luciana Herberts** — Name-only NPC record; role not established. <!-- Sources: loc:efa15b48db670fd4db89777466fcdc1f -->
+- **Lucius Cowden** — Name-only NPC record; role not established. <!-- Sources: loc:8c5f1328304ff16429a79f8fedb5c55a -->
+- **Lucretia Stuber** — Name-only NPC record; role not established. <!-- Sources: loc:466bba873c01e2b48b5f9cc0a474d2c5 -->
+- **Lucy Lovelace** — A young woman from a privileged background whose reasons for staying in Nivalis are unclear. <!-- Sources: loc:e7c3b8c7e293b7c4b9e19f206bbd3885; speaker:Ntt_5F1C53B5; Dlg_1537E5B3; Dlg_207F7130; e7c3b8c7e293b7c4b9e19f206bbd3885 -->
+- **Lucy Nielsen** — Name-only NPC record; role not established. <!-- Sources: loc:e3a3570fc63cb254a8da8db958f0b5ee -->
+- **Lucyna Osbourne** — Name-only NPC record; role not established. <!-- Sources: loc:1f4f01f3d743f524eb3fe6096ca78d4d -->
+- **Lukas Baumer** — Name-only NPC record; role not established. <!-- Sources: loc:3552facd635a1e9419263aadb410653d -->
+- **Lukas Kolesnik** — Name-only NPC record; role not established. <!-- Sources: loc:c07e791f2d128bb40ace5d038275fea3 -->
+- **Lulu Bonner** — Name-only NPC record; role not established. <!-- Sources: loc:5096db9b80a60e344aee969695acbd21 -->
+- **Luminita Roe** — A street-raised seller of black-market taste enhancers and other profitable goods. <!-- Sources: loc:81c1051bf015c6d44acad2c8bdfd41e7; speaker:Ntt_4C148973; Dlg_17EEB823; Dlg_46401E49; 81c1051bf015c6d44acad2c8bdfd41e7; Dlg_0FB5C2A9 -->
+- **Luvenia Santos** — Name-only NPC record; role not established. <!-- Sources: loc:6e17cb1bbb33c4e4186bd6c44a282609 -->
+- **Lyda Ferreira** — Name-only NPC record; role not established. <!-- Sources: loc:92c90ed337cdb394c86b46219952b89d -->
+- **Lyda Kato** — Name-only NPC record; role not established. <!-- Sources: loc:931036b298adfa649b85c6f065d0a19c -->
+- **Lydia Norris** — Name-only NPC record; role not established. <!-- Sources: loc:2d57ab530a77b1f4abe258755856cc4d -->
+- **Lygia Sandberg** — Name-only NPC record; role not established. <!-- Sources: loc:72940a40dd3bf2a45a7660de98f28e1f -->
+- **Lynnphora Adams** — A widow seeking a place to scatter her late husband’s ashes. <!-- Sources: loc:4a35fb05fa2cf834a981b211beb1d758; speaker:Ntt_F651C091; Dlg_120127A5; Dlg_78B29AEE; 4a35fb05fa2cf834a981b211beb1d758 -->
+- **Lynx De Campo** — Name-only NPC record; role not established. <!-- Sources: loc:e34d727b2ada44b41a7179895f370511 -->
+- **Lyra Kincaid** — Name-only NPC record; role not established. <!-- Sources: loc:d5ca0fd5acf4b054f91a0a47aeaed9d4 -->
+- **Lysandra Allan** — Name-only NPC record; role not established. <!-- Sources: loc:ac1e69922d2c79444bdb97df700e4a1d -->
+- **Ma Gomba** — A renowned mushroom vendor whose human or android status is uncertain. <!-- Sources: loc:92aa555e4596db94bbf6577b5c7adb93; speaker:Ntt_04E593DC; Dlg_22BE1BC0; Dlg_2DF0712A; 92aa555e4596db94bbf6577b5c7adb93; FFr_18C6D3A5 -->
+- **Madelen Renault** — Name-only NPC record; role not established. <!-- Sources: loc:699ef45fbfabca640a727c26fe8c2081 -->
+- **Madiha Adair** — Name-only NPC record; role not established. <!-- Sources: loc:34a70db74da39b74bb9e000df3d97e4c -->
+- **Madlyn Turner** — Name-only NPC record; role not established. <!-- Sources: loc:7726eb2453596ba4fa6667b649c6ac10 -->
+- **Maela Salminen** — Name-only NPC record; role not established. <!-- Sources: loc:0337b138254e38746941c82be8e9077c -->
+- **Maera De Veen** — Name-only NPC record; role not established. <!-- Sources: loc:bd3b2e07fcbc60f47a103738015edd1f -->
+- **Magdi Bullard** — Name-only NPC record; role not established. <!-- Sources: loc:929abd62afebef64fbd64ba0457738ab -->
+- **Magz Zunica** (also Magz) — A venue ticket scanner who preaches about the Church of the Binary God to attendees. <!-- Sources: loc:7a05cb4c1ad7d204282a36b8bd69c6ed; speaker:Ntt_9CFB5A90; Dlg_A1C67290; Dlg_A8B84160; 7a05cb4c1ad7d204282a36b8bd69c6ed -->
+- **Mai Bevan** — Name-only NPC record; role not established. <!-- Sources: loc:fe2a2de0c7d4a6244b6f18d48d1e127f -->
+- **Maie Ramsay** — Name-only NPC record; role not established. <!-- Sources: loc:02fad1ec1b9479b49a92da1757ae2cde -->
+- **Maira Yeung** — Name-only NPC record; role not established. <!-- Sources: loc:8b2ea05f99f044545832888a74bad923 -->
+- **Maja Brewster** — Name-only NPC record; role not established. <!-- Sources: loc:ec2d4f84c69487343aa78b83bdd32951 -->
+- **Mala Spinx** — A young girl working on a school project who dreams of becoming a business tycoon. <!-- Sources: loc:8194697e320d81a47910f3b6a69589fb; speaker:Ntt_45AFF9F2; Dlg_08DE7832; Dlg_5B8BB0A3; 8194697e320d81a47910f3b6a69589fb -->
+- **Malandra Cross** — Name-only NPC record; role not established. <!-- Sources: loc:6b51b1a0d287b034fb2385db288526f8 -->
+- **Malcom Ripley** — Name-only NPC record; role not established. <!-- Sources: loc:8b6d01ea940b64945822c350aec243df -->
+- **Malea McNab** — Name-only NPC record; role not established. <!-- Sources: loc:7a57d3ceea67f034ea83643e8e3a6a67 -->
+- **Malia McCullough** — Name-only NPC record; role not established. <!-- Sources: loc:b78b3ed8f758886449f03435c4bae6a0 -->
+- **Maliyah Paul** — Name-only NPC record; role not established. <!-- Sources: loc:365294c60e7a2284aac5f1319bc268cf -->
+- **Manno Kader** — Name-only NPC record; role not established. <!-- Sources: loc:069818dc68d295c40867adccbf282a78 -->
+- **Manon Portelli** — Name-only NPC record; role not established. <!-- Sources: loc:1474b1b937f19d942a1adcdb569ed7f4 -->
+- **Manuel Stepanyan** — Name-only NPC record; role not established. <!-- Sources: loc:ba0a1b870eea6584591e4d6a0423e1f9 -->
+- **Manya Masin** — Name-only NPC record; role not established. <!-- Sources: loc:46d5e76eeca8dfe4d8fdcde6a294d8fc -->
+- **Mara Romão** — Name-only NPC record; role not established. <!-- Sources: loc:3c54bb495220d704d90fadd68716b0cb -->
+- **Marc Philippe** — Name-only NPC record; role not established. <!-- Sources: loc:52cf66fc763a5794fa736c00aaa4bf76 -->
+- **Marcel Baker** — Name-only NPC record; role not established. <!-- Sources: loc:3eac2cd9a5cfd914692c7a412f29e758 -->
+- **Marcel Sydney** — Name-only NPC record; role not established. <!-- Sources: loc:ac747904964532444b3e9aeaba7ec93a -->
+- **Marcelle DeNuite** (also Marcelle, Mr Denuite) — A prominent restaurant critic known for his poetic columns. <!-- Sources: loc:12fce1c2a1ab6ce49be1b8c7e71f357a; speaker:Ntt_F55BAE21; Dlg_06837366; Dlg_23A3CE44; 12fce1c2a1ab6ce49be1b8c7e71f357a; FFr_3F60B67E; Dlg_2DA24C04 -->
+- **Marcellus Jahn** — Name-only NPC record; role not established. <!-- Sources: loc:6bfe718d2a708c1489b260abc7920189 -->
+- **Marcus Brody** — Name-only NPC record; role not established. <!-- Sources: loc:b4f8d9df2c484974ba66352f9b61a334 -->
+- **Marcy Sherburne** — Name-only NPC record; role not established. <!-- Sources: loc:5b61f8ebf17e45245b284565d78bce73 -->
+- **Marek Žagar** — Name-only NPC record; role not established. <!-- Sources: loc:3a0a31964b59a2840a71136e42fe3052 -->
+- **Marely Parkins** — Name-only NPC record; role not established. <!-- Sources: loc:cae86c33ba5c5d442a222b864b5c14c6 -->
+- **Maren O'Mooney** — Name-only NPC record; role not established. <!-- Sources: loc:bf1dd7bc3c36ff44b86fc3e99eecdfed -->
+- **Margery Wedekind** — Name-only NPC record; role not established. <!-- Sources: loc:731843d04f835774b994f44d2ce4b53c -->
+- **Maria Cardilini** — A cleaner living in Metro Hub. <!-- Sources: loc:788cf7845e308d9418354869616e39c2; speaker:MariaCardilini; Dlg_091B484E; Dlg_2D500E37 -->
+- **Maria Evanson** — Name-only NPC record; role not established. <!-- Sources: loc:64ed629b48787fb41b3abfec70eef1fa -->
+- **Marianne Durward** — Name-only NPC record; role not established. <!-- Sources: loc:47207b3a1e9995a4badcbfe905e3fcdc -->
+- **Marianne Holme** — Name-only NPC record; role not established. <!-- Sources: loc:655b96788f7493a4b85f52a9edf5443c -->
+- **Maricica Frank** — Name-only NPC record; role not established. <!-- Sources: loc:1504f20bea76c2d419497452c342c749 -->
+- **Marieke Dane** — Name-only NPC record; role not established. <!-- Sources: loc:7b1e8f360941d9446943a0bcbf78cb03 -->
+- **Marielle Moulin** — Name-only NPC record; role not established. <!-- Sources: loc:b31c3c8185e79b643951d7ec8a533f5f -->
+- **Marieta Andrews** — Name-only NPC record; role not established. <!-- Sources: loc:aa39a18e9d81dfe4cacc0401bccc61ee -->
+- **Marija López** — Name-only NPC record; role not established. <!-- Sources: loc:ef9059705892f0e4a94ec105c9bc534b -->
+- **Marija Moon** — Name-only NPC record; role not established. <!-- Sources: loc:5f9f271ff1625fb46beb59fdf490ed37 -->
+- **Marijana Yu** — Name-only NPC record; role not established. <!-- Sources: loc:d9e26d4bd92aa4f4c94f1cb14d076e18 -->
+- **Marijke Ioannou** — Name-only NPC record; role not established. <!-- Sources: loc:de223d1b4e3d4e54ca45b0ee7c9bd7a4 -->
+- **Marijn Christison** — Name-only NPC record; role not established. <!-- Sources: loc:25e2082b17023ff4e94feb1ed2f88469 -->
+- **Marika Lupo** — Name-only NPC record; role not established. <!-- Sources: loc:ea9b8f241572c5940880689eb786a2d1 -->
+- **Marina Portelli** — Name-only NPC record; role not established. <!-- Sources: loc:126a912751629f74ca2dcd540487c889 -->
+- **Marina Shirley** — Name-only NPC record; role not established. <!-- Sources: loc:5b7a5eafcf861654b91aed14eac2d5df -->
+- **Mario Lopez** — Name-only NPC record; role not established. <!-- Sources: loc:e86d4bb4fb5c2194bbd0973268e1bf28 -->
+- **Marit Santini** — Name-only NPC record; role not established. <!-- Sources: loc:14a9c4f778a946147949b31052214490 -->
+- **Marita Roberts** — Name-only NPC record; role not established. <!-- Sources: loc:5efb197f361d8a74884abace1f16c2f6 -->
+- **Marius Houben** — Name-only NPC record; role not established. <!-- Sources: loc:d3a7a8354c0512b42a5378775b766d44 -->
+- **Marius Mitchell** (also Marius) — An aspiring hospitality entrepreneur who lost his leg in a bad business deal. <!-- Sources: loc:4192585a83d57f94a805229b621bbdb9; speaker:Ntt_5511B403; Dlg_01AD10FF; Dlg_7D18C45E; 4192585a83d57f94a805229b621bbdb9; Dlg_DDA897A2 -->
+- **Marjana Vicario** — Name-only NPC record; role not established. <!-- Sources: loc:231767b7b21c61746badcab0c2ed6c09 -->
+- **Marjory Stringer** — Name-only NPC record; role not established. <!-- Sources: loc:15bf2bc6dc839c64391467003edb87db -->
+- **Mark Maruška** — Name-only NPC record; role not established. <!-- Sources: loc:dc1a6933bda0cce418f2497375af488c -->
+- **Marnix Jin** — Name-only NPC record; role not established. <!-- Sources: loc:57d78cf6c97f1704e8fb2eaf908d8114 -->
+- **Mart Rotolo** — Name-only NPC record; role not established. <!-- Sources: loc:aa3bff80fc738af4ebd88153c905b179 -->
+- **Marte Ness** — Name-only NPC record; role not established. <!-- Sources: loc:ead722c181127a741ba89e8111cdfdae -->
+- **Martin Bishop** — Name-only NPC record; role not established. <!-- Sources: loc:e17311ceb60cdf041957e83de4a26a16 -->
+- **Martin Gallego** — Name-only NPC record; role not established. <!-- Sources: loc:a4369284f20cfd640a01d73152a23410 -->
+- **Martin Lindbeck** — Name-only NPC record; role not established. <!-- Sources: loc:f021b86f193c2b745bcc696e2609d341 -->
+- **Martin Winter** — Name-only NPC record; role not established. <!-- Sources: loc:4e83f0661d3d36f44b3d4a8dbf643adf -->
+- **Martinha Urbina** — Name-only NPC record; role not established. <!-- Sources: loc:3fbebb6936ece3e408cdf4c827568f1d -->
+- **Martinho Macaulay** — Name-only NPC record; role not established. <!-- Sources: loc:92e89dd5460b4fd4fac97768354a34a4 -->
+- **Marv** — A friend of Gunger who sells performance-enhancing augments. <!-- Sources: Dlg_8AA13379; DFr_19351D4D -->
+- **Mary Bonesmith** — Name-only NPC record; role not established. <!-- Sources: loc:51805f111e6d1774d8432627c7894e79 -->
+- **Mary-Nyx Curzona** (also Mary Nyx Curzona) — The head of Curzona’s Fifth Division, according to public records. <!-- Sources: loc:4d605d4300d78bb4ba06892e4efe0b55; speaker:Ntt_1672A850; Dlg_004BFE7A; Dlg_2635E143; 4d605d4300d78bb4ba06892e4efe0b55 -->
+- **Maryam Jó** — Name-only NPC record; role not established. <!-- Sources: loc:79538d1190cd9114e9c3c588095978e9 -->
+- **Maryam Szabó** — Name-only NPC record; role not established. <!-- Sources: loc:b6bbda2d88a3f7b429a3bed7f9cc3ad3 -->
+- **Maryna Taggart** — Name-only NPC record; role not established. <!-- Sources: loc:78b9fd8f534f4c641b9df1740088c071 -->
+- **Marysia Carr** — Name-only NPC record; role not established. <!-- Sources: loc:ac40ea4c41404af47897c334c6d09893 -->
+- **Marzia Read** — Name-only NPC record; role not established. <!-- Sources: loc:8c68298645a8a0e4780507bd90dc582e -->
+- **Masato Shima** (also Scorpion, The Scorpion) — A person whom the narrator strongly warns against; no role is established in the biography. <!-- Sources: loc:90b00a3b823b3f3419401692d143ef8a; speaker:Ntt_545D5498; Dlg_29ABA4DB; Dlg_3070DE0D; 90b00a3b823b3f3419401692d143ef8a; Dlg_8BBF4403 -->
+- **Mathias Díez** — Name-only NPC record; role not established. <!-- Sources: loc:45d6d720b5cb3be4c9fc3758eab72d23 -->
+- **Matija Forsberg** — Name-only NPC record; role not established. <!-- Sources: loc:40208017b2ec2c644b24768ba9baec2e -->
+- **Matt Ellis** — Name-only NPC record; role not established. <!-- Sources: loc:eb872afd61ef5a645abf47e73fe2712a -->
+- **Matthaios Basile** — Name-only NPC record; role not established. <!-- Sources: loc:a48d9e89c2a829647b19848e2ae60b69 -->
+- **Matthew James** — Name-only NPC record; role not established. <!-- Sources: loc:edd65eae47fbd904abcce74ed6ea84db -->
+- **Matthias Struna** — Name-only NPC record; role not established. <!-- Sources: loc:f6666b8509d801c42b5d4b5a91e9e1ba -->
+- **Maura Chan** — Name-only NPC record; role not established. <!-- Sources: loc:423fd0ff80cf58b4997757bd8b058a10 -->
+- **Maureen Leung** — Name-only NPC record; role not established. <!-- Sources: loc:145538cf5b81c6449b0aa8bb937fde26 -->
+- **Maurine Benbow** — Name-only NPC record; role not established. <!-- Sources: loc:a99ca01f641734b469a5dd384d0277ce -->
+- **Max Olson** — Name-only NPC record; role not established. <!-- Sources: loc:08283dd5b24f6e84dbfbf64e94b355cb -->
+- **Maxima Lowe** — Name-only NPC record; role not established. <!-- Sources: loc:277675317dfe6894383d02f897fad9f4 -->
+- **May Hoan** — Name-only NPC record; role not established. <!-- Sources: loc:e9e31b5e79fb16d4a8e975e6a83c5cd0 -->
+- **May Serra** — Name-only NPC record; role not established. <!-- Sources: loc:95920bd77afc948409c30cf98c0d4b03 -->
+- **Maya Glitch** — Name-only NPC record; role not established. <!-- Sources: loc:4996c5c2b69a160489807d909a7ed2d6 -->
+- **Maya Lindstrom** — Name-only NPC record; role not established. <!-- Sources: loc:6673692cc436910469d9e627551aa332 -->
+- **Maya Sunden** — Name-only NPC record; role not established. <!-- Sources: loc:8e1967b2476a83c43b7dedebe5ff6d39 -->
+- **Medrod Ebner** — Name-only NPC record; role not established. <!-- Sources: loc:49369938d97858740aef45afc3f4430f -->
+- **Medusa Jacobsen** — Name-only NPC record; role not established. <!-- Sources: loc:1226f88a86d8c77428ceb4677bfad439 -->
+- **Meeli Kamau** — Name-only NPC record; role not established. <!-- Sources: loc:c8c60887efe05654cbdf5e24f0944202 -->
+- **Meena Keighley** — Name-only NPC record; role not established. <!-- Sources: loc:c65e2a63151b70c479cd770cb50432d6 -->
+- **Meino Lister** — Name-only NPC record; role not established. <!-- Sources: loc:1eccebae0d5dac246992941f97577641 -->
+- **Melanie Raskob** — Name-only NPC record; role not established. <!-- Sources: loc:8c048772715fdee4eb512534d077052c -->
+- **Melchor Bishop** — Name-only NPC record; role not established. <!-- Sources: loc:3a644a01a4b24b942ab757880da61c61 -->
+- **Melissa De Klerk** — Name-only NPC record; role not established. <!-- Sources: loc:c5933670d3d3b834b878aa1f594a2dfd -->
+- **Melody Faraldo** — Name-only NPC record; role not established. <!-- Sources: loc:d676de79c8cb5224b9f0d3fa896a6198 -->
+- **Melody Moffett** — Name-only NPC record; role not established. <!-- Sources: loc:c8fa1275cbae22e46b9d20b21eb44d60 -->
+- **Mendel Niles** — Name-only NPC record; role not established. <!-- Sources: loc:a5561fcf4f6220e4db0318c707a166e7 -->
+- **Mercedes Glynn** — Name-only NPC record; role not established. <!-- Sources: loc:cb0df65ce810f65419eaaa87dc88c8b2 -->
+- **Merilyn Fontana** — Name-only NPC record; role not established. <!-- Sources: loc:387c2b2e487638549b6ee640559b4964 -->
+- **Mertie Batt** (also Auntie, Mertie) — A neon-monger known locally as Auntie, who sells neon trinkets and tubes. <!-- Sources: loc:8cdeaf6a9a7b1df4ca9b53b10160bc21; speaker:Ntt_AB642C57; Dlg_45F5E709; Dlg_49E2AD4D; 8cdeaf6a9a7b1df4ca9b53b10160bc21; FFr_0FD0D014 -->
+- **Meti Blaise** — Name-only NPC record; role not established. <!-- Sources: loc:0e6fef23799b6874fb7916d951cb9f60 -->
+- **Mia Díaz** — Name-only NPC record; role not established. <!-- Sources: loc:cfceeab0bdf673241922459dfaeb1321 -->
+- **Mia Jay** — A collector of beverage containers bearing a shimmering dog-eyes logo. <!-- Sources: loc:9cfacdc0ddb2b8e448e397204a079c37; speaker:Ntt_4D0C5046; Dlg_22E561F0; Dlg_3A468435; 9cfacdc0ddb2b8e448e397204a079c37; Thirst_Trap -->
+- **Mia Zając** — Name-only NPC record; role not established. <!-- Sources: loc:7a2c0cd2d9ba7b0428f37297d7fb3193 -->
+- **Mica Rain** — A CorpSec special agent in its Neural Graft division. <!-- Sources: loc:b580d90bedf39a647b6f7be908d123a3; speaker:Ntt_82133E14; Dlg_54BEDEFD; Dlg_5903D1B5; b580d90bedf39a647b6f7be908d123a3; Dlg_5D4A8E44 -->
+- **Micha Paulson** — Name-only NPC record; role not established. <!-- Sources: loc:947ebe0811cd61f4b994bce62fd9edd3 -->
+- **Michael Stewart** — Name-only NPC record; role not established. <!-- Sources: loc:0f4114ffeb7a2754695151640da6d3d1 -->
+- **Mickey Shvets** — Name-only NPC record; role not established. <!-- Sources: loc:6b60b74b8e335464490948e6d76fb269 -->
+- **Mila Hashimoto** — Name-only NPC record; role not established. <!-- Sources: loc:56b0d3c3591922d44a8ada7112143086 -->
+- **Mila Kalcifer** (also Mila Calcifer) — A young woman with big dreams and the daughter of Garnet Gospodin. <!-- Sources: loc:a1d20b8e0f57a3e40bf3e6017d553692; speaker:Ntt_B602CE34; Dlg_6A77D132; Dlg_A09A0655; a1d20b8e0f57a3e40bf3e6017d553692 -->
+- **Milena Wakefield** — Name-only NPC record; role not established. <!-- Sources: loc:f034dd12b7807b84bb800f2030f32780 -->
+- **Milja Watson** — Name-only NPC record; role not established. <!-- Sources: loc:dbb76a50f23cce242a2906dcac7f7b56 -->
+- **Milka Stevenson** — Name-only NPC record; role not established. <!-- Sources: loc:22b467fafde135a40b0392e93f2a3833 -->
+- **Milla Alting** — Name-only NPC record; role not established. <!-- Sources: loc:3d5df833359b4d34e917d754c2eae345 -->
+- **Milly Temitope** — Name-only NPC record; role not established. <!-- Sources: loc:fb9efe43d6b76d74f9f36856f26b4f8f -->
+- **Milo** — A municipal seismologist who monitors seismic activity beneath Nivalis. <!-- Sources: loc:f317d6948702d8b4d905b726a0c485db; speaker:Ntt_C9EDDF41; Dlg_2173D450; Dlg_341B3C65; f317d6948702d8b4d905b726a0c485db; FFr_307F82E7 -->
+- **Milo Geisler** — Name-only NPC record; role not established. <!-- Sources: loc:1cc6ffb975ffd294cbbff95b2524a48e -->
+- **Mina Bradley** — Name-only NPC record; role not established. <!-- Sources: loc:f2597edf1375ea24fa16fac63fe3b374 -->
+- **Minali Barr** — Name-only NPC record; role not established. <!-- Sources: loc:c5a8b9fe2c1790b449523e491dcc9a93 -->
+- **Minko Crisp** — Name-only NPC record; role not established. <!-- Sources: loc:62d988fd833cc6f47a9047459e8b2356 -->
+- **Minnie** (also Monty) — Ziggy recalls a trust-fund acquaintance uncertainly as Minnie or Monty. <!-- Sources: Dlg_98FF80E0; DFr_92F133A6 -->
+- **Minty** — A person mentioned in Eldridge’s account of a party. <!-- Sources: Dlg_405E78AB; DFr_7797FF32 -->
+- **Mira Bosque** — Name-only NPC record; role not established. <!-- Sources: loc:cbb6e1e8fca1ba34fb7b9b3d27a429cd -->
+- **Miras Giorgadze** — Name-only NPC record; role not established. <!-- Sources: loc:c3970773ce34a464abe61b65e4ace518 -->
+- **Mirela Lantos** — Name-only NPC record; role not established. <!-- Sources: loc:6cd5d4003de5d6a4d998cdd4870dd031 -->
+- **Mirela Mortimer** — Name-only NPC record; role not established. <!-- Sources: loc:5f88e2dbf266f8143bc986b4e4fdd06b -->
+- **Miriam Scholz** — Name-only NPC record; role not established. <!-- Sources: loc:87935c6552e08eb468a1785e837fb667 -->
+- **Mirjam Snyders** — Name-only NPC record; role not established. <!-- Sources: loc:d086e931b087f7b4cb3756817f7401e8 -->
+- **Mirjana Guerra** — Name-only NPC record; role not established. <!-- Sources: loc:adfee03fdb3a355469903785a3cc343c -->
+- **Miski Elmersson** — Name-only NPC record; role not established. <!-- Sources: loc:12e0879c463b6df4982ff28cb19f0b15 -->
+- **Miso Baron** (also The Miso Baron) — A black-market miso seller who adopted the name after losing his memories in an implant procedure. <!-- Sources: loc:ee2df12f2b93eb34db38cdf7c5e014ed; speaker:Ntt_37275B94; Dlg_267BCEF3; Dlg_267D783E; ee2df12f2b93eb34db38cdf7c5e014ed; FFr_0FD63C0B -->
+- **Misty Eccleston** — Name-only NPC record; role not established. <!-- Sources: loc:f1650988711b57c44907bfc4898f814a -->
+- **Mitsuaki Samson** — Name-only NPC record; role not established. <!-- Sources: loc:575e5783d3fc8a54cb08e1ad6041a3dc -->
+- **Mizuki Ylie** — Name-only NPC record; role not established. <!-- Sources: loc:52a117777281fbf4d9d535c6fa2bcbe1 -->
+- **Mizzy Weiss** — A gambler who organizes e-sports tournaments. <!-- Sources: loc:c5cf4ddabd387474ea5838b0fb79b096; speaker:Ntt_11DAE4D7; Dlg_4DF40D41; Dlg_5AE2BBC1; c5cf4ddabd387474ea5838b0fb79b096 -->
+- **Miša Miura** — Name-only NPC record; role not established. <!-- Sources: loc:0a08029fb15a5b8459242f986b768a46 -->
+- **Modesta Vartanian** — Name-only NPC record; role not established. <!-- Sources: loc:7480912eb644cae40812e4db00c23bff -->
+- **Mollie Moe** — Name-only NPC record; role not established. <!-- Sources: loc:81ae40d493c6f674d8a03de4dfbf1f51 -->
+- **Molly Buffer** — Name-only NPC record; role not established. <!-- Sources: loc:84becdd284bd495469f2d446d0edf564 -->
+- **Monika Bonney** — Name-only NPC record; role not established. <!-- Sources: loc:0b93f2ee951ac234f84064022daa1c2e -->
+- **Monika Tedesco** — Name-only NPC record; role not established. <!-- Sources: loc:0f45fbee0d7c314419bc001a77bedcd6 -->
+- **Morph Young** — Name-only NPC record; role not established. <!-- Sources: loc:80304bde5b2d9e74db0ba0a9aed7712c -->
+- **Morpheus Coleman** — Name-only NPC record; role not established. <!-- Sources: loc:6b03c2e8f28c18e479e50493cfa143dc -->
+- **Mosura Oberto** — Name-only NPC record; role not established. <!-- Sources: loc:53c764d7a6134314181df58402a27f6e -->
+- **Muire Blevins** — Name-only NPC record; role not established. <!-- Sources: loc:c9ccc8b436d7c574988dc9a3a9dd458e -->
+- **Murdo Novik** — Name-only NPC record; role not established. <!-- Sources: loc:ca9f1d83dfdd860458b1581f996f6667 -->
+- **Myra Chang** — Name-only NPC record; role not established. <!-- Sources: loc:597287662ca488942bdd501052e7dbb8 -->
+- **Myriam Stark** — Name-only NPC record; role not established. <!-- Sources: loc:84128e0a76a41864793ae2e52a855504 -->
+- **Mía Oleastro** — Name-only NPC record; role not established. <!-- Sources: loc:5f39e309aeb785f48abefebe949f8083 -->
+- **Nabla the Netphreak** (also Nabla, ∇) — A hacker and former member of the Lesser Weevils who now works alone. <!-- Sources: loc:5a2b3d08ed06c154889f69029b413b98; speaker:Ntt_36643BF2; Dlg_005EEF57; Dlg_260C515B; 5a2b3d08ed06c154889f69029b413b98; FFr_7F5E4BAB -->
+- **Nabu Sørensen** — Name-only NPC record; role not established. <!-- Sources: loc:fb8223e04d199be488b84ccb7d191044 -->
+- **Nada Bauers** — Name-only NPC record; role not established. <!-- Sources: loc:f36d1858a73f24242a35dfb85642eea1 -->
+- **Nadia Thorne** — Name-only NPC record; role not established. <!-- Sources: loc:a0b2b06dc13350244b208f5a3f3044f7 -->
+- **Nadira Eklund** — Name-only NPC record; role not established. <!-- Sources: loc:db8c97a8a587c5b4397df2a7797b7199 -->
+- **Nadya Hochberg** — Name-only NPC record; role not established. <!-- Sources: loc:81933c3a4568f86428ca4b4ec9ee0c51 -->
+- **Naeema Derricks** — Name-only NPC record; role not established. <!-- Sources: loc:3344c1f69aa5b2743a1dfb32220156e4 -->
+- **Naheed Flower** — Name-only NPC record; role not established. <!-- Sources: loc:02b8ece8e51403447a3f313b7fd4c7e9 -->
+- **Nanda Barnes** — Name-only NPC record; role not established. <!-- Sources: loc:5e749dd52ddcbea4d80b16e4c481589e -->
+- **Naomie Herriot** — Name-only NPC record; role not established. <!-- Sources: loc:1619896cd80b70743b65cc6f211d2f59 -->
+- **Naser Gott** — Name-only NPC record; role not established. <!-- Sources: loc:0ba203f3f9d1e24488f473dc5dfe2f17 -->
+- **Natalia Parisi** — Name-only NPC record; role not established. <!-- Sources: loc:9fc33bd6cdff7804882d276d2a87a326 -->
+- **Natascha Perrot** — Name-only NPC record; role not established. <!-- Sources: loc:2d0a45f10f009224a9d265831ff93217 -->
+- **Natasha Marino** — Name-only NPC record; role not established. <!-- Sources: loc:c7aa0c46b833cf04fbadb9b2188d6022 -->
+- **Natasha Mercer** — Name-only NPC record; role not established. <!-- Sources: loc:e3b69629b55e3b54393222469453af29 -->
+- **Nate Kuwata** — Name-only NPC record; role not established. <!-- Sources: loc:a4cd3980c2ab2044086d03c923c3a995 -->
+- **Nate Morton** — Name-only NPC record; role not established. <!-- Sources: loc:b7fc00eb6db7047418578cd50936791c -->
+- **Nathan Grant** — Name-only NPC record; role not established. <!-- Sources: loc:7550c27cc348dad449dc43f3aff001cc -->
+- **Natisha Levi** — Name-only NPC record; role not established. <!-- Sources: loc:b8c5033cea345cc46918de35db7c0c7c -->
+- **Neema Ruud** — Name-only NPC record; role not established. <!-- Sources: loc:130fa3e8115e20a4da1ea005397f2610 -->
+- **Nefeli Perrin** — Name-only NPC record; role not established. <!-- Sources: loc:64b99947f07f0944fa541dc0d1efc5db -->
+- **Nefes Kinnunen** — Name-only NPC record; role not established. <!-- Sources: loc:7193732af5344f943ab97335b9bf86ba -->
+- **Nela Gagnon** — Name-only NPC record; role not established. <!-- Sources: loc:4680443a68b71d245a979860b4d2c865 -->
+- **Nelda Hadaway** — Name-only NPC record; role not established. <!-- Sources: loc:5cfb55bcdcfffdc4bba32a3b48af6f4a -->
+- **Nellie Al-Zahiri** — A cartographer specializing in current maps of Nivalis and its levels. <!-- Sources: loc:fe522a32f11fc964188569ff981fcb86; speaker:Ntt_8918D3AD; Dlg_4F8FC0BC; Dlg_775E82A8; fe522a32f11fc964188569ff981fcb86 -->
+- **Nerina Sharma** — Name-only NPC record; role not established. <!-- Sources: loc:32a9c84b3b2c2784da88e479dfd494d5 -->
+- **Nevil Marin** — Name-only NPC record; role not established. <!-- Sources: loc:978b3450487f16b4cb41feff07cf63b2 -->
+- **Newton Berger** — Name-only NPC record; role not established. <!-- Sources: loc:74c8686c69209354b8ab96be1707e230 -->
+- **Nia Manning** — Name-only NPC record; role not established. <!-- Sources: loc:018086dbf83bc444182427f46c200dbb -->
+- **Nico Koopman** — Name-only NPC record; role not established. <!-- Sources: loc:b7596879a8e63e24f81a4f94b9cbcee1 -->
+- **Nida Ray** — Name-only NPC record; role not established. <!-- Sources: loc:eb27b0d3f9e06dc4aaa247d7ad4d8652 -->
+- **Niek Guerriero** — Name-only NPC record; role not established. <!-- Sources: loc:a2ef609b0bb26a246928048f7567018b -->
+- **Nigel Jeffries** — Name-only NPC record; role not established. <!-- Sources: loc:114a3185e4a6a234a8dc043150fd07d0 -->
+- **Nihal Dahl** — Name-only NPC record; role not established. <!-- Sources: loc:5a2c2f7e249416e45ba7b54d15ba31c8 -->
+- **Nikandr Ottosson** — Name-only NPC record; role not established. <!-- Sources: loc:1e9a3a48f2bc2d748b1555438d7b2997 -->
+- **Niki Velasco** — Name-only NPC record; role not established. <!-- Sources: loc:f4053c535f081b44dab804835f5b7358 -->
+- **Niko Rhodes** — Name-only NPC record; role not established. <!-- Sources: loc:165c2deef8bd15347abe632421790e39 -->
+- **Nikola Kretmer** — Name-only NPC record; role not established. <!-- Sources: loc:fa5653b1d9756e842aa1c42c6d84d039 -->
+- **Nikolina Makri** — Name-only NPC record; role not established. <!-- Sources: loc:2681da84c26e0874a82cc384eaf3a96e -->
+- **Nila Carnevale** — Name-only NPC record; role not established. <!-- Sources: loc:3488076c7c52f8642bd55600273039ff -->
+- **Nina Garver** — Name-only NPC record; role not established. <!-- Sources: loc:5899f3e343487514884f932ec5e37f9c -->
+- **Ning Wellington** — Name-only NPC record; role not established. <!-- Sources: loc:59386fcf6afbe964fb754f91e87527d6 -->
+- **Nisha Morrison** — Name-only NPC record; role not established. <!-- Sources: loc:85b660b64155c254a9021452c0718f83 -->
+- **Nixxy** — An apparent livestreamer whose audience votes on her choices, according to the biography. <!-- Sources: loc:e08c274d8ccbe7a42817c405697cae4b; speaker:Ntt_1DBCCD4D; Dlg_45594F96; Dlg_5F83A8BD; e08c274d8ccbe7a42817c405697cae4b -->
+- **Noa Garbo** — Name-only NPC record; role not established. <!-- Sources: loc:e3cead2dffe8fa541baa3748e1b92dc3 -->
+- **Noa Zeegers** — Name-only NPC record; role not established. <!-- Sources: loc:5f49b171860c1f443a17391be94647db -->
+- **Noemi Cardoso** — Name-only NPC record; role not established. <!-- Sources: loc:9c92473b90b2f7b4ea75f207e8b5042c -->
+- **Noemi Stan** — Name-only NPC record; role not established. <!-- Sources: loc:83990a37067dbca44b1a391f81b3015e -->
+- **Nola Berg** (also Nola) — A sales representative for Digital Declutterers, which sells AIs that manage online profiles. <!-- Sources: loc:68392cdab08054a4ebc800f6651b019f; speaker:Ntt_4AEB60D1; Dlg_17035E5D; Dlg_2A230316; 68392cdab08054a4ebc800f6651b019f; Dlg_5EBBDAEA -->
+- **Nolan Brasher** — Name-only NPC record; role not established. <!-- Sources: loc:7acdea9560d655b48844b5e90e61c44e -->
+- **Nolan Ramirez** — Name-only NPC record; role not established. <!-- Sources: loc:929b3beef7c2e864c973351bb6d1e2fa -->
+- **Nonso Major** — Name-only NPC record; role not established. <!-- Sources: loc:e10a1731cc4e7f24ea7c0be7be90c308 -->
+- **Noora Van Hofwegen** — Name-only NPC record; role not established. <!-- Sources: loc:064668c027b7fe345a25b6a679b278bb -->
+- **Nora Christiaens** — Name-only NPC record; role not established. <!-- Sources: loc:4210024bab467ed458913a5d0627756b -->
+- **Nora Gully** — Name-only NPC record; role not established. <!-- Sources: loc:b214b62414a5f574ea5def696ce26518 -->
+- **Nova Seven** — Name-only NPC record; role not established. <!-- Sources: loc:1ac47cb4c69936c4c9b1c1cbc3f9d013 -->
+- **Nova Sterling** — Name-only NPC record; role not established. <!-- Sources: loc:fa3d1477a0762ff4f89ac6e2c775be41 -->
+- **Nsia Franke** — Name-only NPC record; role not established. <!-- Sources: loc:cc4bc6d3c0132384386e1c186112922b -->
+- **Nuno Readdie** — Name-only NPC record; role not established. <!-- Sources: loc:73da6b3141a97cb4895f04eea15dce73 -->
+- **Octavia Boer** — Name-only NPC record; role not established. <!-- Sources: loc:88733d444c05ae7419f5e60d57ab0772 -->
+- **Octavio Iwai** — Name-only NPC record; role not established. <!-- Sources: loc:d339931047bb9764a8e265ad0ace75d3 -->
+- **Octavio Perez** — Name-only NPC record; role not established. <!-- Sources: loc:691b3ff5cbad43a448104a50f799b47e -->
+- **Oddr Garnet** — Name-only NPC record; role not established. <!-- Sources: loc:f7e45227ac8113e48a4e456e1d03301f -->
+- **Odila Järvinen** — Name-only NPC record; role not established. <!-- Sources: loc:9105ff26b2b55da4da4153674b41822b -->
+- **Odrija Gump** — Name-only NPC record; role not established. <!-- Sources: loc:42ab8964de24f124e93348995135df19 -->
+- **Old Stormy** — A sailor in Caleb’s song; status as an in-world individual is uncertain. <!-- Sources: Dlg_DC12246B; DFr_52E5D2AF -->
+- **Old Thera-Pay Bot** — An early Thera-Pay Bot model that may still be able to access the Old Network. <!-- Sources: loc:cdab5c4db40de574da3f6d825ff69f34; speaker:Ntt_69B519F3 -->
+- **Olgica Morgan** — Name-only NPC record; role not established. <!-- Sources: loc:27744f62f63a9384497af3ffa7465f43 -->
+- **Olive Nek** (also Olive) — A self-described counterculture revolutionary organizer and artisanal soap maker. <!-- Sources: loc:c192aa6fbcc11cd4da16f5e2e7d6621a; speaker:Ntt_85F94ABB; Dlg_376C3FCD; Dlg_613E5E8A; c192aa6fbcc11cd4da16f5e2e7d6621a; FFr_DA51AC4A -->
+- **Olivia Rolland** — Name-only NPC record; role not established. <!-- Sources: loc:01bca1c4624026f4f8c55f3d6f61daca -->
+- **Olivier Joubert** — Name-only NPC record; role not established. <!-- Sources: loc:e24f1a4882f7b1440b447a4ed81e526e -->
+- **Olympia Harper** — Name-only NPC record; role not established. <!-- Sources: loc:339b352c2dcf5b648837d1146614eb5b -->
+- **Olyvia Fonda** — Name-only NPC record; role not established. <!-- Sources: loc:9d9ecd3bd60aa6b4d9ffc86a4910b12f -->
+- **Oni Bakema** — Name-only NPC record; role not established. <!-- Sources: loc:a3fe53ac655d08948be9d2e2292c9d67 -->
+- **Only-Eyes McGuire** (also Ivan Isaac McGuire, Only Eyes, Only-Eyes, McGuire, Ivan McGuire, Ivan Iker McGuire) — Ivan Isaac McGuire is a radio announcer known for reading the Shipping Forecasts. Sources disagree on his middle name: Isaac in the biography, Iker in dialogue. <!-- Sources: loc:39dec5dc0c8201240ab5a23caa861ee7; speaker:Ntt_368440D2; Dlg_147F6725; Dlg_36825E1E; 39dec5dc0c8201240ab5a23caa861ee7; Dlg_444B4CE6; Dlg_C46F4867; DFr_307E6240 -->
+- **Onyx Rand** — Name-only NPC record; role not established. <!-- Sources: loc:e55715859881d064b9033e21619e596c -->
+- **Oriana Santana** — Name-only NPC record; role not established. <!-- Sources: loc:3ee43c7630624cd428442c19e6e61dcd -->
+- **Orna Toller** — Name-only NPC record; role not established. <!-- Sources: loc:bab646077c17c9e469e12c62d99f3a76 -->
+- **Oscar Farland** — Name-only NPC record; role not established. <!-- Sources: loc:c4c5dab12f2891b4b91365b3f20df873 -->
+- **Oscar Keo** — Name-only NPC record; role not established. <!-- Sources: loc:8ce566dda1836df4fb61b45fd3120bb7 -->
+- **Osmond Klein** — Name-only NPC record; role not established. <!-- Sources: loc:6ab17be9cede2b748a6e4f027db5a9d3 -->
+- **Othmar Kipling** — Name-only NPC record; role not established. <!-- Sources: loc:0341724aa8e5b50479b95ae8ed44bda5 -->
+- **Ove Welch** — Name-only NPC record; role not established. <!-- Sources: loc:cf2f6d5f85e007446961baf6fa71beaa -->
+- **Ovidia Alan** — Name-only NPC record; role not established. <!-- Sources: loc:c5cb6434114e4564e9ea4f53a40e6b92 -->
+- **Pablo Alting** — Name-only NPC record; role not established. <!-- Sources: loc:14b844be6a17a494fa3be23eceb01887 -->
+- **Padma Baldini** — Name-only NPC record; role not established. <!-- Sources: loc:67468dfbef462f54787cef2275013ef3 -->
+- **Palmer** (also Palmer Vesh) — A woman absent from accessible records who appears to use a social obfuscation program. <!-- Sources: loc:5dc4d65e3a224c940b5284ebfc4913ad; speaker:Ntt_9ADA434E; Dlg_169D72ED; Dlg_3A27935F; 5dc4d65e3a224c940b5284ebfc4913ad; Dlg_E27E3459; DFr_3A0E8B2B -->
+- **Pandora Macaulay** — Name-only NPC record; role not established. <!-- Sources: loc:daa6b5e8c0679604bbde430c19e2999e -->
+- **Pascal Rey** — Name-only NPC record; role not established. <!-- Sources: loc:5fcba9c23830dfb46b16edde63cff4f8 -->
+- **Pasquale Morgenstern** — Name-only NPC record; role not established. <!-- Sources: loc:e6a97f11ecd280e478866ff76e56563b -->
+- **Patrick Mann** — Name-only NPC record; role not established. <!-- Sources: loc:dc90d4225140c0849a7e21595e0c27d7 -->
+- **Patrik Hubert** — Name-only NPC record; role not established. <!-- Sources: loc:671ca6b2047341b41b887bf843ec894f -->
+- **Patton Madigan** — Name-only NPC record; role not established. <!-- Sources: loc:d28483c00d1c84d45a77c9fbfb7e602f -->
+- **Patty Den** — Name-only NPC record; role not established. <!-- Sources: loc:c33592f4801b82b449ba4d2366ea47d2 -->
+- **Paula Alexander** — Name-only NPC record; role not established. <!-- Sources: loc:0b964ee45b876b847996fc5d6dca5d2c -->
+- **Paula Baines** — Name-only NPC record; role not established. <!-- Sources: loc:33758e296d1a232408b08c003d1a8eff -->
+- **Paula Herbert** — Name-only NPC record; role not established. <!-- Sources: loc:174b87052520fc24f9c97bbed8f876cb -->
+- **Paula Karimi** — Name-only NPC record; role not established. <!-- Sources: loc:0629bcfddf06c66409fdb3b564767d16 -->
+- **Pauli Ruff** — Name-only NPC record; role not established. <!-- Sources: loc:09177755f7762894db5fdf5026d51434 -->
+- **Paulos Wyndham** — Name-only NPC record; role not established. <!-- Sources: loc:9ec34ebf695b4d246b16a02e6896d6ee -->
+- **Peach Bohr** — Name-only NPC record; role not established. <!-- Sources: loc:6adc7377619ffad46ba79e8ef8cce054 -->
+- **Peach Willis** — Name-only NPC record; role not established. <!-- Sources: loc:d94d352be311532478b926c6ac1a29fa -->
+- **Pearse Simard** — Name-only NPC record; role not established. <!-- Sources: loc:8d09ba6ca9b0d67419d5887a963c89b9 -->
+- **Peder Kuhn** — Name-only NPC record; role not established. <!-- Sources: loc:c8cefa148cd34d94ca117a64a5f858b9 -->
+- **Peer Ritchie** — Name-only NPC record; role not established. <!-- Sources: loc:fb3e405162efa1b468e52819b539f9c1 -->
+- **Peers Holme** — Name-only NPC record; role not established. <!-- Sources: loc:faa9c01f7c06164468d344a40fc27f9e -->
+- **Pelias Anker** — Name-only NPC record; role not established. <!-- Sources: loc:6028a76c37dcf1e43bbc25735086e47c -->
+- **Perun Markov** — Name-only NPC record; role not established. <!-- Sources: loc:5382204c69b298340bdf7d3125143f41 -->
+- **Petar** — A friend of Gunger who sells hats. Not enough evidence to equate him with Petar Barnet. <!-- Sources: Dlg_8AA13379; DFr_2F40FD32 -->
+- **Petar Barnet** — Name-only NPC record; role not established. <!-- Sources: loc:c82475d4eb73be640afbe1814abedcfa -->
+- **Peter De Vries** — Name-only NPC record; role not established. <!-- Sources: loc:dce9dfe5ddc87c74d8172a85e8f5cb1a -->
+- **Petko Johansson** — Name-only NPC record; role not established. <!-- Sources: loc:c3a0364a594c9ed47a27388dc5c1bf97 -->
+- **Petunia Favreau** — Name-only NPC record; role not established. <!-- Sources: loc:d6b758de1f536bd4cb429648fb1ef700 -->
+- **Phase Fiber** — Name-only NPC record; role not established. <!-- Sources: loc:639adb51444999f449e7e01f9aaabfd0 -->
+- **Phil Hogan** — Name-only NPC record; role not established. <!-- Sources: loc:c186d5bf031c77f409be643650215f52 -->
+- **Phil Rompa** — Name-only NPC record; role not established. <!-- Sources: loc:b4c96127dd149834fa8aa69cf26d3bff -->
+- **Phoibe Thorley** — Name-only NPC record; role not established. <!-- Sources: loc:c7f0253851abef74781eed9e08c01197 -->
+- **Pia Merrill** — Name-only NPC record; role not established. <!-- Sources: loc:b2f02fcbdbf3c334aa83e3acabbab98d -->
+- **Pier Wilkins** — Name-only NPC record; role not established. <!-- Sources: loc:0ec75f26551500e46a5ebaa44e27e3b1 -->
+- **Pilk Dane** (also Pilk) — An aspiring comedy writer and landlord whose claimed production credits could not be verified by the narrator. <!-- Sources: loc:ab37f48c63f131f4d888e7d5dbf2a0d3; speaker:Ntt_804BFB66; Dlg_024BBA36; Dlg_1590712E; ab37f48c63f131f4d888e7d5dbf2a0d3; FFr_FCE32BB0 -->
+- **Pilvi Bello** — Name-only NPC record; role not established. <!-- Sources: loc:50de5915173dd8a4aa8776a8c76a74b1 -->
+- **Piotr Turner** — Name-only NPC record; role not established. <!-- Sources: loc:833e07a34cec826458f1ba82931bceed -->
+- **Piri Fabron** — Name-only NPC record; role not established. <!-- Sources: loc:73526b56505d26f4fbc88848ae550293 -->
+- **Pontius Starr** — Name-only NPC record; role not established. <!-- Sources: loc:a3dfdff02a9e90847ac7907d8a0f49a3 -->
+- **PorridgeDog** — A person mentioned in Eldridge’s account of a party. <!-- Sources: Dlg_405E78AB; DFr_7797FF32 -->
+- **Pranee Croft** — Name-only NPC record; role not established. <!-- Sources: loc:3a773d1e106acda4a8c89ae5869c2e01 -->
+- **Prem Aaron** — Name-only NPC record; role not established. <!-- Sources: loc:7faa67cb575a9884bbd02d64101c21b1 -->
+- **Pris Morton** — Name-only NPC record; role not established. <!-- Sources: loc:962aa396f13273341aef11562c094da0 -->
+- **Priscila Eachairn** — Name-only NPC record; role not established. <!-- Sources: loc:e219949ceafddd74fa9f9a84cea24178 -->
+- **Professor Kasey Remo** — A history professor at Central Canyon Tech. <!-- Sources: loc:819d3cef5311f1c45a01907f736ec245; speaker:Ntt_137D526B; 819d3cef5311f1c45a01907f736ec245; Dlg_39790398; Dlg_74761D51 -->
+- **Professor Koboday** — An android who invigilates Razlo’s exam. <!-- Sources: Dlg_B5EF6E04; DFr_53D3D461 -->
+- **Ptolemy** — A former advertising worker living off-grid as a Tech-Scep and writing the handwritten Ana-Blog newsletter. <!-- Sources: loc:81c8f46c24331834db59e62df87286e5; speaker:Ntt_26BC379F; Dlg_4AD468EF; Dlg_BFECED86; 81c8f46c24331834db59e62df87286e5 -->
+- **Puja Abbascia** — Name-only NPC record; role not established. <!-- Sources: loc:90ccc97a849362b448a15fbcb8e58169 -->
+- **Quido Bevan** — Name-only NPC record; role not established. <!-- Sources: loc:7e193f9f47712b84b92d719090ac4371 -->
+- **Quince Crogan** (also Gut-Broker, Quince, gut broker, Crogan) — The Gut-Broker supplies androids with human-like modifications that allow them to consume food. <!-- Sources: loc:984f784e15ed59d43bfb91c88aa9ba32; speaker:Ntt_FB560024; Dlg_09453FCC; Dlg_45D91035; 984f784e15ed59d43bfb91c88aa9ba32; Dlg_2F3596CA; Dlg_5A151EDA -->
+- **Quincey Wechsler** — Name-only NPC record; role not established. <!-- Sources: loc:e97854aec7324d1438e1d63c600e67fb -->
+- **Quinto Protos** — Name-only NPC record; role not established. <!-- Sources: loc:284939ab21899d0428f741aa3915822b -->
+- **R M Alken** (also RM Alken) — A woman described as saving people from injuries while making jokes at their expense. <!-- Sources: loc:7ce78ef26c1b4cc43a9a20bbefc881b5; speaker:Ntt_4318BDFB; Dlg_1D6A0C74; Dlg_200872A3; 7ce78ef26c1b4cc43a9a20bbefc881b5; Dlg_9BC3D37A -->
+- **Raanan Brook** — Name-only NPC record; role not established. <!-- Sources: loc:62ec62aa1fbb64e418feffbe7db28837 -->
+- **Rachel Faron** — Name-only NPC record; role not established. <!-- Sources: loc:a69aefdc7dd62434b95979e75db3f4e4 -->
+- **Radian Marworth** — Name-only NPC record; role not established. <!-- Sources: loc:ad2f6d979f6e5d544aa1ba3767b31773 -->
+- **Radian Pulan** — Name-only NPC record; role not established. <!-- Sources: loc:4bb5c48284dada94f8ca2a86f7ab1419 -->
+- **Ragna Riordan** — Name-only NPC record; role not established. <!-- Sources: loc:732459c74961e924f877b26e539a84bd -->
+- **Ragnar Masters** — Name-only NPC record; role not established. <!-- Sources: loc:fb685ed0927a9e34497c6724679cce54 -->
+- **Raimondo Parkins** — Name-only NPC record; role not established. <!-- Sources: loc:582a5cd151aa4e3439ca069358e6c1e4 -->
+- **Rain Haywood** — Name-only NPC record; role not established. <!-- Sources: loc:c7c27ec8ab0b6b949a290e36e64f15a5 -->
+- **Rain Krellis** — Name-only NPC record; role not established. <!-- Sources: loc:e857044017cd78a408c9a2fca86f7e6d -->
+- **Rajmund Mathieson** — Name-only NPC record; role not established. <!-- Sources: loc:4318ba1ad6dff4b4fa2cff8ad10f675f -->
+- **Ralf Aleppo** — Name-only NPC record; role not established. <!-- Sources: loc:049fde1e1a01dae40b89b7b28118cedd -->
+- **Raluca** — An economic orphan who moved from the Spire to the lower sectors under her father’s debt. <!-- Sources: loc:8346c80a48a30ee4eae9a85d4feda1d5; speaker:Ntt_0776976D; Dlg_1B1B81FF; Dlg_2F03B082; 8346c80a48a30ee4eae9a85d4feda1d5 -->
+- **Rama Amano** — Name-only NPC record; role not established. <!-- Sources: loc:017cd307cf2760f499d84c5dad75e060 -->
+- **Raman Merle** — Name-only NPC record; role not established. <!-- Sources: loc:d40b2d7c95d70694e84d3dab6dd2c0a3 -->
+- **Ramona Devereux** — Name-only NPC record; role not established. <!-- Sources: loc:70c091e2193c6474882929e1ec13229d -->
+- **Ramses Marin** — Name-only NPC record; role not established. <!-- Sources: loc:a9b5adf8793a7114dbfd727255e5f92f -->
+- **Rana Collins** — Name-only NPC record; role not established. <!-- Sources: loc:249275325fdedc147b292460b367b8e6 -->
+- **Raquel Best** — Name-only NPC record; role not established. <!-- Sources: loc:ca64c45adf04cf2438b109ac56316847 -->
+- **Rauno Verboom** — Name-only NPC record; role not established. <!-- Sources: loc:0f5bbed5c6e87f7468e1a224ea467c48 -->
+- **Rayne Bonheur** — Name-only NPC record; role not established. <!-- Sources: loc:6d4b24f85cee0a045816a85799df94ec -->
+- **Raze Kendrick** — Name-only NPC record; role not established. <!-- Sources: loc:25c0bb4594ef53744a1a667aae05ac52 -->
+- **Raziel Meyers** — Name-only NPC record; role not established. <!-- Sources: loc:29a867c0cfeb6da489f5acf6be3c3ac1 -->
+- **Razlo** — A 22-year-old man. <!-- Sources: loc:5821f8582c1a0764b824ad5ff96421d1; speaker:Ntt_914F2AC5; Dlg_19EBFC64; Dlg_2FFDC350; 5821f8582c1a0764b824ad5ff96421d1; Dlg_FA7BECDA -->
+- **Rebekka Ferraro** — Name-only NPC record; role not established. <!-- Sources: loc:5ea1eddb4b8a23d4aa43baeaf6a5b1f1 -->
+- **Reed Douglas** — Name-only NPC record; role not established. <!-- Sources: loc:fb9687a00d948d8428608a3aeb3ccba6 -->
+- **Reehan Scott** (also Reehan v45.1, Reehan) — An android charter boat captain who enjoys numbers and conversation. <!-- Sources: loc:133007b4ff9c33a44a69a7146ecd34fe; speaker:Ntt_16AEC8A3; Dlg_B876BAE1; Dlg_D74C1D6E; 133007b4ff9c33a44a69a7146ecd34fe; Dlg_460B6932 -->
+- **Reena ‘The Radiance’ Coda** (also Reena Coda, Reena) — A prominent visual artist whose work spans graffiti, tattoos, nightclubs and shimmer paintings. <!-- Sources: loc:056071bfb9a3bf144b048e8585b1593b; speaker:Ntt_3DAD828A; Dlg_006EBC97; Dlg_432AE4A6; 056071bfb9a3bf144b048e8585b1593b -->
+- **Reese** — A former colleague of Deeala. <!-- Sources: Dlg_51F698D0; DFr_0776273D -->
+- **Remus Schenk** — Name-only NPC record; role not established. <!-- Sources: loc:3e716a8fe6b04ab46ab3ffa4fa743823 -->
+- **Renan Duval** — Name-only NPC record; role not established. <!-- Sources: loc:2ad85a8d7e43e2a4b9ecbb8dc569c7c1 -->
+- **Reuben Wang** — Name-only NPC record; role not established. <!-- Sources: loc:869610bf3f4db1c4b94ca2e10ad11f91 -->
+- **Rhea Vance** — Name-only NPC record; role not established. <!-- Sources: loc:448ee11923c09784fa7eaf7adbcb130d -->
+- **Rheno** (also Aseptic, The Aseptic) — An award-winning aftermath technician specializing in crime-scene cleaning. <!-- Sources: loc:8d984abec224b344eb674860803d4ee4; speaker:Rheno; Dlg_0C2BA29C; Dlg_5B6E2CEB; FFr_E94DF156; Dlg_D4AE45F1; DFr_B9293CCB; DFr_E9682FED -->
+- **Rice Walket** — A radio enthusiast who listens to broadcasts, including private transmissions. <!-- Sources: loc:afdd20f489c3b3c4faaf6592366fb202; speaker:Ntt_8BAB06E1; Dlg_97BF0B75; afdd20f489c3b3c4faaf6592366fb202 -->
+- **Richard Caro** — Name-only NPC record; role not established. <!-- Sources: loc:943b091d702930e4b896fdf8920b9161 -->
+- **Richard Holmström** — Name-only NPC record; role not established. <!-- Sources: loc:71b4bd86225f184418463f56edff2386 -->
+- **Rick Bezier** — Name-only NPC record; role not established. <!-- Sources: loc:e103c22127b44f34094db0aceaa87b87 -->
+- **Rick Monteiro** — Name-only NPC record; role not established. <!-- Sources: loc:dae370576a7f4ed41a9696bdf1b44a4e -->
+- **Rika Giroux** — Name-only NPC record; role not established. <!-- Sources: loc:ef38745e51a940444816d2e740b01900 -->
+- **Rizvan Calvo** — Name-only NPC record; role not established. <!-- Sources: loc:feed5e6cb4dccb44f983215009c24c22 -->
+- **Roar Oleastro** — Name-only NPC record; role not established. <!-- Sources: loc:ca6e2fe1ee1156149a58e2a63901d3b0 -->
+- **Robby Curie** — Name-only NPC record; role not established. <!-- Sources: loc:db891b45627f3bf4ea324b2a58961582 -->
+- **Robby Monad** — Name-only NPC record; role not established. <!-- Sources: loc:fdfb7076179af4c48a64fe18553252b1 -->
+- **Robert Falkner** — Name-only NPC record; role not established. <!-- Sources: loc:04a43ebc77d668f4cb972b8bbad2c69f -->
+- **Robert Fletcher** — Name-only NPC record; role not established. <!-- Sources: loc:5258af1bea1c21d49aa670e8e178a6bf -->
+- **Roberta Fringle** — A waiter living in the Sewers. <!-- Sources: loc:7201d277b428cad4bb919b135872b2b1; speaker:RobertaFringle; Dlg_1D51E445; Dlg_626DB002 -->
+- **Robi Holm** — Name-only NPC record; role not established. <!-- Sources: loc:433fe9e5565abd94fbdc478a00a9b94f -->
+- **Robin Alden** — Name-only NPC record; role not established. <!-- Sources: loc:0f57abf45cb01ef48a665ad4978db08b -->
+- **Robson Vaughn** — Name-only NPC record; role not established. <!-- Sources: loc:b1d6b2748b398f440b3880df31bb5375 -->
+- **Rochus Catalano** — Name-only NPC record; role not established. <!-- Sources: loc:1b369d283468cf143af1c74cfad0f564 -->
+- **Roel Carlevaro** — Name-only NPC record; role not established. <!-- Sources: loc:9bfeb3021842e4f46a350676738ad07a -->
+- **Roger Faulkner** — Name-only NPC record; role not established. <!-- Sources: loc:42a0cde5e238af6439cd43064a2d7b31 -->
+- **Roger Salmon** — Name-only NPC record; role not established. <!-- Sources: loc:20937d1b5d96a924f96220d2d1e6ffd2 -->
+- **Roland Arnold** — Name-only NPC record; role not established. <!-- Sources: loc:03c6f666a47fac74c9956d421998f0b0 -->
+- **Roland Dean** — Name-only NPC record; role not established. <!-- Sources: loc:b3f24397a3bc35a4bb07ccbe11f0e2da -->
+- **Rollant Rakes** — Name-only NPC record; role not established. <!-- Sources: loc:61464252024c6de4b83c69143b8aab2a -->
+- **Rollo** — A DECIM android employed by Calhoun to intimidate debtors, with an apparent rivalry with Sanderson. <!-- Sources: loc:1a1e38a8ca0e4764ea7068177aeaa1e6; speaker:Ntt_9A01C4FA; Dlg_4605FD48; Dlg_5E139109; 1a1e38a8ca0e4764ea7068177aeaa1e6 -->
+- **Roman Giorgadze** — Name-only NPC record; role not established. <!-- Sources: loc:9b959f8b7f6947e47b6da763824c6ac8 -->
+- **Romuald Bourreau** — Name-only NPC record; role not established. <!-- Sources: loc:0d70953d9bbfe4e4caad37c6fbac34d4 -->
+- **Ronny Campbell** — Name-only NPC record; role not established. <!-- Sources: loc:799dfb37d08d2384eb3a278ab6c3056f -->
+- **Rosalie Van Hassel** — Name-only NPC record; role not established. <!-- Sources: loc:ce6a1dbf40d46e7478f0ee0560f88dd4 -->
+- **Rosco Foreman** (also Rosco) — A person who surveys areas with mapping equipment. <!-- Sources: loc:b76d798b14c35314897c9dbe7b622d35; speaker:Ntt_0FA5B8A8; Dlg_1D1CC955; Dlg_2689F7AA; b76d798b14c35314897c9dbe7b622d35; FFr_B13D1CFB -->
+- **Rosella Daniels** — Name-only NPC record; role not established. <!-- Sources: loc:cc541671225088543b208d4fe3703043 -->
+- **Rosemarie Traverso** — Name-only NPC record; role not established. <!-- Sources: loc:bd5ffc408df17ef43862e89445e3ff56 -->
+- **Rosetta** — A custom LifeCorp android who has tended the Lowtown Holocropolis for 69 years. <!-- Sources: loc:295e7bd5d734f2142a8eda1b4dd0476f; speaker:Ntt_287C6C75; Dlg_2BB49E73; Dlg_8104B4BB; 295e7bd5d734f2142a8eda1b4dd0476f; FFr_A7AB2CE5 -->
+- **Rosmunda Ellison** — Name-only NPC record; role not established. <!-- Sources: loc:063f83b2c65a7d54fbef8cbdc21a90e2 -->
+- **Roxi Fynx** (also #, Roxi) — A semi-professional hover derby jammer signed to the Kettle Chaos Club. <!-- Sources: loc:c694401986a790d4da64a890b6d3489b; speaker:Ntt_149A06A8; Dlg_289A5B1B; Dlg_34D0601B; c694401986a790d4da64a890b6d3489b; FFr_BD355111; Dlg_628144A7 -->
+- **Rozina Gibbs** — Name-only NPC record; role not established. <!-- Sources: loc:28aee610419806d4c86159a9f5a9a3c5 -->
+- **Ruben Bardsley** — Name-only NPC record; role not established. <!-- Sources: loc:90ca18744bde78147a297793c5a666ad -->
+- **Ruben Becket** — Name-only NPC record; role not established. <!-- Sources: loc:7517404c1dd6e50468f2ad9001827c2f -->
+- **Ruby Duplass** (also Rollin’ Ruby Duplass) — Founder of the Glitch Swings club, according to Andrea. <!-- Sources: Dlg_66FC309F; DFr_07F9E274 -->
+- **Russ Timmons** — Name-only NPC record; role not established. <!-- Sources: loc:e038ce91e76ff4b4aa054ea2ed0b164d -->
+- **Saban Greggs** — A cheerful person whose biography suggests he carries a deep sadness. <!-- Sources: loc:a2867c0797325224eb7a6a736e6beb17; speaker:Ntt_FF9CE953; Dlg_22651814; Dlg_8A4A0629; a2867c0797325224eb7a6a736e6beb17 -->
+- **Safia Megane** — A waiter living in Hive Mall. <!-- Sources: loc:e46a5f6da77939441aa60a378d3f6b3f; speaker:SafiaMegane; Dlg_195AA90D; Dlg_269BC52D -->
+- **Safiya Thorn** — Name-only NPC record; role not established. <!-- Sources: loc:76505b57ba20d9e45a011027f61d12e3 -->
+- **Sage Hullen** (also Sage) — A streetwise hacker who spends time around Metro Hub. <!-- Sources: loc:f5872637d44688e49a107ff3452083ab; speaker:Ntt_803F46BF; Dlg_3F0E9980; Dlg_51F89177; f5872637d44688e49a107ff3452083ab; Dlg_0D5CCD01 -->
+- **Sal Magundi II** (also Sal Magundi, Sal) — An android cook of the Magundi II model, rumored to have a history of illegal substance smuggling. <!-- Sources: loc:74f82f1ae2c64d447b588c4613c30d4f; speaker:Ntt_771390DE; Dlg_0AF77975; Dlg_0C4943E5; 74f82f1ae2c64d447b588c4613c30d4f; Dlg_6CD22869 -->
+- **Salena Jernigan** — Name-only NPC record; role not established. <!-- Sources: loc:7868ebd6861274a4ba4786ad353a3399 -->
+- **Salicia Winter** — Name-only NPC record; role not established. <!-- Sources: loc:f31fe0c2a58a5ea49a902be9ff6ded61 -->
+- **Salla Ungaro** — Name-only NPC record; role not established. <!-- Sources: loc:4c209596938a1094b94582d8e4d73ee5 -->
+- **Salma Smith** — An administrative assistant in the Bureau of Health and Sanitation’s Pipes Division: Ducts. <!-- Sources: loc:aa0c4f714626b6f41a7b2a8ee13e744f; speaker:Ntt_A7B3062F; Dlg_0D803BAE; Dlg_156034EB; aa0c4f714626b6f41a7b2a8ee13e744f -->
+- **Salman Ross** — Name-only NPC record; role not established. <!-- Sources: loc:ff53293cb04a59749b8152a218ba06e6 -->
+- **Salomo Nelson** — Name-only NPC record; role not established. <!-- Sources: loc:65667d57a04a51a47aa554db05662879 -->
+- **Salt Pete** — A robotic sailor operating a makeshift ferry across the bay. <!-- Sources: loc:79fdfa8c4f2340b42ba0d2dedc476c8b; speaker:Ntt_87542622; Dlg_34C87FCA; Dlg_5749337A; 79fdfa8c4f2340b42ba0d2dedc476c8b; Dlg_1CF129F7 -->
+- **Sam Jekyll** — Name-only NPC record; role not established. <!-- Sources: loc:7c9622e3eed5ef6478bf54f94f5c009b -->
+- **Sam Velasco** — Name-only NPC record; role not established. <!-- Sources: loc:b93dfc6b91d43f04bbd26b4baec05448 -->
+- **Samara Morley** — Name-only NPC record; role not established. <!-- Sources: loc:cd3ec3f8106076f42a6c4f50115aa903 -->
+- **Samer Lewerenz** — Name-only NPC record; role not established. <!-- Sources: loc:4fc3aa1db5ed8064fb0c6b5ec95a92fc -->
+- **Samina Perrault** — Name-only NPC record; role not established. <!-- Sources: loc:8d76b929bcbacb94491ec0c2b8c918ba -->
+- **Samo Huber** — Name-only NPC record; role not established. <!-- Sources: loc:12fda589b8f6e664da5d3073b26ba16d -->
+- **Samuel Botha** — Name-only NPC record; role not established. <!-- Sources: loc:d9b9eed430f9a8e4eace6b8477987605 -->
+- **Samuel Jaynes** (also Samuel Janes) — A self-proclaimed Bicameral Monk who says he hears the voices of the true gods. <!-- Sources: loc:07fe05e130608b64ba4ff0f7c2ca642e; speaker:Ntt_43395A00; Dlg_226DED0E; Dlg_6BE76014; 07fe05e130608b64ba4ff0f7c2ca642e -->
+- **Samuël Bátori** — Name-only NPC record; role not established. <!-- Sources: loc:af7196f2442d8f34eb33708a1581d607 -->
+- **Sana Tenley** — Name-only NPC record; role not established. <!-- Sources: loc:f9a4bd085e9acf54897d4d30423c11e8 -->
+- **Sanderson** — A DECIM android employed by Calhoun to intimidate debtors, with an apparent rivalry with Rollo. <!-- Sources: loc:e39ca59bf0650594082a40ca7a9745a3; speaker:Ntt_F750E7F8; Dlg_981B943E; Dlg_F8E8D115; e39ca59bf0650594082a40ca7a9745a3 -->
+- **Sandra Gaillard** — Name-only NPC record; role not established. <!-- Sources: loc:3ff836c2a5e939849a1b967a95411da5 -->
+- **Sandra Keeley** — Name-only NPC record; role not established. <!-- Sources: loc:01530d4e73747da46a000d834b2ec57b -->
+- **Sandra Waters** — Name-only NPC record; role not established. <!-- Sources: loc:6259a38db90b6894fb93dd0f73a4e1e7 -->
+- **Sangita Wallis** — Name-only NPC record; role not established. <!-- Sources: loc:3900ae34aa0891542a454c88fc7462de -->
+- **Sanna Sinamon** (also Sanna) — A cave explorer whose spinal injury prevents her from pursuing her favorite pastimes. <!-- Sources: loc:96a4b1634e33c9e489b543eb0aeac41a; speaker:Ntt_F70051FC; Dlg_047BC5EC; Dlg_407EFBAC; 96a4b1634e33c9e489b543eb0aeac41a -->
+- **Sanya Predex** (also Sanya) — A freelance photographer who works for corporations and offers free services to Central Canyon Tech. <!-- Sources: loc:530dadf6bf6405b4fb89a5e804cc5e4b; speaker:Ntt_86034FD6; Dlg_0FC2445A; Dlg_583CA045; 530dadf6bf6405b4fb89a5e804cc5e4b -->
+- **Sara Delgado** — Name-only NPC record; role not established. <!-- Sources: loc:bf041eaf38a0bcd46a1ef1d8c9fa1783 -->
+- **Sara Tar** — Name-only NPC record; role not established. <!-- Sources: loc:1ca975327a4a52b489488e14f66f0745 -->
+- **Sarah Savage** — Name-only NPC record; role not established. <!-- Sources: loc:f50db2b4e686fae449cee51ea965af15 -->
+- **Sarah Winters** — Name-only NPC record; role not established. <!-- Sources: loc:797d283d8d734154e9df0293c73861a8 -->
+- **Sarina Caden** — Name-only NPC record; role not established. <!-- Sources: loc:cd80fe57a6227464f8143df85902d431 -->
+- **Sarina Ledford** — Name-only NPC record; role not established. <!-- Sources: loc:a3bea7050204cbf46a614013c31d0d82 -->
+- **Sarita Croft** — Name-only NPC record; role not established. <!-- Sources: loc:cc4a12765891ca24baa4db0e5ea62cd9 -->
+- **Sarita Schwarz** — Name-only NPC record; role not established. <!-- Sources: loc:dafcc1e4a90bd854e9a04b7113cf81ee -->
+- **Savanah Aoki** — Name-only NPC record; role not established. <!-- Sources: loc:be260608831d3b04288c376b998809cd -->
+- **Savannah Romijn** — Name-only NPC record; role not established. <!-- Sources: loc:0c5a6fc64048a52468180f4dd53c4848 -->
+- **Scottie Glynn** — Name-only NPC record; role not established. <!-- Sources: loc:02a494215a37bb24fabf54a59653ca45 -->
+- **Seffora Brandon** — Name-only NPC record; role not established. <!-- Sources: loc:d69ca9ed36562ea45b36904af057de30 -->
+- **Sela Olander** — Name-only NPC record; role not established. <!-- Sources: loc:da8edf8baf4aad146810e9e6373010ce -->
+- **Selena Melvin** — Name-only NPC record; role not established. <!-- Sources: loc:1ed7b4e845c54b446afd24d6a6b0f5b0 -->
+- **Selma Papoutsi** — Name-only NPC record; role not established. <!-- Sources: loc:892d634cabff05d4c9280009cc19cc9d -->
+- **Semion Barre** — Name-only NPC record; role not established. <!-- Sources: loc:fa6f6f08b7742af459c2758f3066c3de -->
+- **Senn Escarrà** — Name-only NPC record; role not established. <!-- Sources: loc:4e26415b519261440862187c75da305d -->
+- **Serdar Trevis** — Name-only NPC record; role not established. <!-- Sources: loc:809370583d96dfa49bd50cb4b02f504f -->
+- **Sergios Spada** — Name-only NPC record; role not established. <!-- Sources: loc:6808c452bd228384eb5412906d4180bb -->
+- **Seth Barber** — Name-only NPC record; role not established. <!-- Sources: loc:74cf8f60557eb13479db705e179d33af -->
+- **Seth Bolton** — Name-only NPC record; role not established. <!-- Sources: loc:1dc0d47460351c744984093e2d6eb0bb -->
+- **Severianus Peck** — Name-only NPC record; role not established. <!-- Sources: loc:aefb820c0510b7b4e979daa0167b99a4 -->
+- **Severin Jans** — Name-only NPC record; role not established. <!-- Sources: loc:236b5a79903f05147ae0fdd215014d11 -->
+- **Severina Wesley** — Name-only NPC record; role not established. <!-- Sources: loc:7e59775cedd34984a9abb49c6fcbeaed -->
+- **Shailaja Gilmore** — Name-only NPC record; role not established. <!-- Sources: loc:901400d615a9c2b438ea24b6f201a16e -->
+- **Sharron Mertens** — Name-only NPC record; role not established. <!-- Sources: loc:27ad826ff2832154c96d23ac34a2d6d8 -->
+- **Shawn Hayes** — Name-only NPC record; role not established. <!-- Sources: loc:0eef765c918dffb4aaf9feb70ecf9d7d -->
+- **Shay Sloan** — Name-only NPC record; role not established. <!-- Sources: loc:0ef9e43a62e93794aa114f1da9d020bb -->
+- **Sheila Dimova** — Name-only NPC record; role not established. <!-- Sources: loc:14476cda4f576174284408c6e01b225e -->
+- **Shirley Zeelen** — Name-only NPC record; role not established. <!-- Sources: loc:cc915829b096e304792d1ab2d14ab6cf -->
+- **Siegfried Butcher** — Name-only NPC record; role not established. <!-- Sources: loc:d408c1d4bb163c14a92d89624991ad0c -->
+- **Signe Alves** — Name-only NPC record; role not established. <!-- Sources: loc:8b72dcdefd601c24e97df6e77581d489 -->
+- **Silas Rhodes** — A corporate wireless relay installer and fan of the reality show Hack-a-Thon. <!-- Sources: loc:b40c13a8aa118b74f9aea881f3dfa88f; speaker:Ntt_36C118F8; Dlg_1129BF56; Dlg_2E831D85; b40c13a8aa118b74f9aea881f3dfa88f -->
+- **Silas Sheedy** — Name-only NPC record; role not established. <!-- Sources: loc:bb5d612d583c213408aa60d41a4d58b0 -->
+- **Silo Mills** (also Silo) — A man whose biography speculates, without confirming, that he may have killed his parents. <!-- Sources: loc:66a12ae4c25b276409b95d2be61b3618; speaker:Ntt_85E19020; Dlg_216777F3; Dlg_688D50C0; 66a12ae4c25b276409b95d2be61b3618; Dlg_0C8F42C7 -->
+- **Sima Metz** — Name-only NPC record; role not established. <!-- Sources: loc:f537ce68c312e0541a5cdcce352a3515 -->
+- **Simon Rapp** — Name-only NPC record; role not established. <!-- Sources: loc:4f9d273c10671b44f929f83cd49e9b46 -->
+- **Simon Saito** — Name-only NPC record; role not established. <!-- Sources: loc:dc72a9dbfc335ba46bc7d57418ee2aaa -->
+- **Simona Leavitt** — Name-only NPC record; role not established. <!-- Sources: loc:0f65a65132f193c4ebcfcb38dcd8f603 -->
+- **Simone Duval** — Name-only NPC record; role not established. <!-- Sources: loc:eceaa5eef310bb34e8c79ab4bfd728e4 -->
+- **Simone Sciarra** — Name-only NPC record; role not established. <!-- Sources: loc:2bed1cefea1c7a742b7b184b2efcae25 -->
+- **Sinta Martin** — Name-only NPC record; role not established. <!-- Sources: loc:712db76a18ecb004f8b448105ceb9337 -->
+- **Sintija Dahlman** — Name-only NPC record; role not established. <!-- Sources: loc:f6e43896f18c1174e8c4b7165603cf43 -->
+- **Sira Trucco** — Name-only NPC record; role not established. <!-- Sources: loc:8dc13c23c829cc74ba71b880372ea019 -->
+- **Sixtine Callahan** — Name-only NPC record; role not established. <!-- Sources: loc:12abb06fac32aa546858e00e4977f8b1 -->
+- **Sky Altra** (also Sky) — A worker at the Wireless Connection bar whose sister died. <!-- Sources: loc:c36741a98a2192d4186e22e8aebe52a9; speaker:Ntt_428E39CE; Dlg_76CE70CE; Dlg_9B8E39E4; c36741a98a2192d4186e22e8aebe52a9 -->
+- **Sofi Preston** — Name-only NPC record; role not established. <!-- Sources: loc:0124411d7075bd94b977e7a250028c25 -->
+- **Sofia Morales** — Name-only NPC record; role not established. <!-- Sources: loc:ec6af88ad12547d48a80588b51368e9f -->
+- **Sofija Magro** — Name-only NPC record; role not established. <!-- Sources: loc:db1847ec3a754ac469bc069d21aaab23 -->
+- **Sonal Nissen** — Name-only NPC record; role not established. <!-- Sources: loc:668342504fe17d940a222fea2b26922d -->
+- **Sonia Kinsley** — Name-only NPC record; role not established. <!-- Sources: loc:1e49e092aec5fe44896f45aa03879995 -->
+- **Sophie Peyoun** — Name-only NPC record; role not established. <!-- Sources: loc:ab1e367adaa70c548a7d6b6c1540e3b0 -->
+- **Sophos Grenville** — Name-only NPC record; role not established. <!-- Sources: loc:d75b6d657feddad4ea025f162f0a056e -->
+- **Spartacus Doom** (also Spartacus) — A famous bare-metal boxer whose biography suggests a concealed passion for patisserie. <!-- Sources: loc:517cea7cc1ade934cb2105d6c1acf4cc; speaker:Ntt_D86FC648; Dlg_0051AA77; Dlg_60D05D8F; 517cea7cc1ade934cb2105d6c1acf4cc; FFr_895D3DED -->
+- **Speranza Duane** — Name-only NPC record; role not established. <!-- Sources: loc:d22f6a6115402334897217e435f6d618 -->
+- **Stanley Parry** — Name-only NPC record; role not established. <!-- Sources: loc:e9b0a3e707759ce4b831f218d0e8b6b0 -->
+- **Stefan Michel** — Name-only NPC record; role not established. <!-- Sources: loc:0afe72cc2d5108e47ad2485ec2e4d6af -->
+- **Stefania Beckett** — Name-only NPC record; role not established. <!-- Sources: loc:81515b44d990e4b4dbf73c8546c4a46f -->
+- **Steinar Göbel** — Name-only NPC record; role not established. <!-- Sources: loc:78595563aa5976e49ae73457ace22fd6 -->
+- **Stella Cremonesi** — Name-only NPC record; role not established. <!-- Sources: loc:d4d7d6cbc94d5ad4bbda725f6f0ffbba -->
+- **Stella Gilmore** — Name-only NPC record; role not established. <!-- Sources: loc:58c5248509d41264383ad8a07db9c04d -->
+- **Stella Kanzaki** — Name-only NPC record; role not established. <!-- Sources: loc:0133c260d0a60f84fa604c8abbc233d0 -->
+- **Stephanie West** — Name-only NPC record; role not established. <!-- Sources: loc:2fb87a09edd87e94ca40ca82cdc8e691 -->
+- **Steve Albert** — Name-only NPC record; role not established. <!-- Sources: loc:78c44168f7afdc940b64244e7649d0f4 -->
+- **Steve Cullen** — Name-only NPC record; role not established. <!-- Sources: loc:a8eb0e109712732499f21fda0fe4e3b9 -->
+- **Steve Mackintosh** — Name-only NPC record; role not established. <!-- Sources: loc:d567522fba1fb06428d5fd9142fae9cc -->
+- **Steven McFellow** (also McFellow) — A train spotter knowledgeable about the Nivalis rail system. <!-- Sources: loc:265783d5c4a711847a676c320a5c612f; speaker:Ntt_B22AA3D6; Dlg_1E95AE68; Dlg_1F188B42; 265783d5c4a711847a676c320a5c612f; Dlg_6170A2A6 -->
+- **Sujatha Marco** — Name-only NPC record; role not established. <!-- Sources: loc:1826efa357507d3448ab1892f8c08415 -->
+- **Suk Bos** — Name-only NPC record; role not established. <!-- Sources: loc:7c8f7112e79df7c45b141e50e852e194 -->
+- **Susann Carlevaro** — Name-only NPC record; role not established. <!-- Sources: loc:b61a4d28d1810414882ede5586cbe183 -->
+- **Susanna Rosenfeld** — Name-only NPC record; role not established. <!-- Sources: loc:405dc7563abd14c42b96d829592864ef -->
+- **Sutton Comstock** — Name-only NPC record; role not established. <!-- Sources: loc:9a6ab3ee517485d409d3ca32139000e4 -->
+- **Suzy Farley** — Name-only NPC record; role not established. <!-- Sources: loc:9a23645e290307e4a8b1a6a9524a6763 -->
+- **Svea Willemsen** — Name-only NPC record; role not established. <!-- Sources: loc:53a0738eed1311c48b03aac5e88fd263 -->
+- **Swarna Neroni** — Name-only NPC record; role not established. <!-- Sources: loc:214ac4a54ce42aa4cb9ec76efdbf76b1 -->
+- **Syd Albano** — Name-only NPC record; role not established. <!-- Sources: loc:0ba5c17743890bc4d90047c5dcf9aab9 -->
+- **Sylva Hier** — Name-only NPC record; role not established. <!-- Sources: loc:4cfada8de934c1c44a7316fec5ba8ea4 -->
+- **Sylvia Blake** — Name-only NPC record; role not established. <!-- Sources: loc:3bbfa296bf3bde64b9543a08509868a9 -->
+- **Sylvia Bonner** — Name-only NPC record; role not established. <!-- Sources: loc:7b6485b3a841af7458d3a00a4db69e81 -->
+- **Synne Altena** — Name-only NPC record; role not established. <!-- Sources: loc:14df95a1936975a46b8c93b574fe4884 -->
+- **Synthia** — Rheno’s daughter, who died after becoming sick. <!-- Sources: Dlg_5B6E2CEB; DFr_E9682FED; DFr_A3975A48 -->
+- **Taffi Jones** — Name-only NPC record; role not established. <!-- Sources: loc:3ca0f636559dbb149995fba6d7747ea7 -->
+- **Talia Herman** — Name-only NPC record; role not established. <!-- Sources: loc:03065dce8d9a80e4380e361c317f9e37 -->
+- **Talisha Jackson** — Name-only NPC record; role not established. <!-- Sources: loc:df5810bfdec5a78458d076798c7c8157 -->
+- **Tamara Mack** — Name-only NPC record; role not established. <!-- Sources: loc:34f09061252192d46bfcc64245b904aa -->
+- **Tanja Moore** — Name-only NPC record; role not established. <!-- Sources: loc:64059cdd1ec62214e99ef9e258f4474d -->
+- **Tanja Ricchetti** — Name-only NPC record; role not established. <!-- Sources: loc:88301160cec0bbd4a8b7cccb0c994797 -->
+- **Tanja Varela** — Name-only NPC record; role not established. <!-- Sources: loc:d343d80ce0f0c2d459e103a335bc06f7 -->
+- **Tao Rivest** — Name-only NPC record; role not established. <!-- Sources: loc:eb5f985321700634c8b288a83be8153a -->
+- **Tara Gensch** — Name-only NPC record; role not established. <!-- Sources: loc:c2803ec912557734d9a5ffefbb16ccc1 -->
+- **Tarun Cantù** — Name-only NPC record; role not established. <!-- Sources: loc:dfa79fd0ab7e452488d99a59faa84f25 -->
+- **Tasia Cardozo** — Name-only NPC record; role not established. <!-- Sources: loc:1dc02c0fe99916f4ea9783df1eb602e8 -->
+- **Tatiana Tse** — Name-only NPC record; role not established. <!-- Sources: loc:e546d24b264f8e647aefbde4e166ecb4 -->
+- **Tatjana Hamilton** — Name-only NPC record; role not established. <!-- Sources: loc:24d1f6c713007bc4398dd8bda788fc63 -->
+- **Taylor Barr** — Name-only NPC record; role not established. <!-- Sources: loc:4d1eb6f31c2587f4aaae5c9704d35634 -->
+- **Taylor Hernz** — An older man whose life is closely tied to the sea. <!-- Sources: loc:88457a331092eec4f8854d7c3a7425f1; speaker:Ntt_9C42C4AC; Dlg_27018AFA; Dlg_4A1FD7E3; 88457a331092eec4f8854d7c3a7425f1 -->
+- **Ted Briley** — Name-only NPC record; role not established. <!-- Sources: loc:00bd50f4e4a6c4c49b8c120674a838f5 -->
+- **Tefo Idowu** — Name-only NPC record; role not established. <!-- Sources: loc:ebdca0bd0a6b9f74197505415138d149 -->
+- **Tefo Morris** — Name-only NPC record; role not established. <!-- Sources: loc:a7b564b35952e3246a06b3ff7f758cab -->
+- **Tehani** — Sky Altra's younger sister. <!-- Sources: Dlg_76CE70CE -->
+- **Tekla López** — Name-only NPC record; role not established. <!-- Sources: loc:5ce64ca68c8c9df4fa13ba1a2b0637db -->
+- **Telmo Stasiuk** — Name-only NPC record; role not established. <!-- Sources: loc:b011e9f3a96a48f488d89f926157af81 -->
+- **Tendai Kistner** — Name-only NPC record; role not established. <!-- Sources: loc:3ac3eaed79719734ebfdd23ef22a2819 -->
+- **Tenzin Harper** — Name-only NPC record; role not established. <!-- Sources: loc:5765dfe5be771fc47a2e958a074540f9 -->
+- **Teresa Douglas** — Name-only NPC record; role not established. <!-- Sources: loc:3d87fb00c553c63479c064927c58e396 -->
+- **Tesni Foster** — Name-only NPC record; role not established. <!-- Sources: loc:284949a0089bf054e9d32c833bd4c022 -->
+- **Tess Barker** (also Ticklin’ Tess Barker) — A keyboard player and hacker mentioned by Andrea. <!-- Sources: Dlg_4AF36288; DFr_2B5C4C44 -->
+- **Tetsuo Shinkawa** — Name-only NPC record; role not established. <!-- Sources: loc:7f2f83902a1b1e14a96ba589054f8c33 -->
+- **Tevin Kendrick** — Name-only NPC record; role not established. <!-- Sources: loc:19043efc93a877e4dbd741b364d496e8 -->
+- **Thabo Hanigan** — Name-only NPC record; role not established. <!-- Sources: loc:86836fef90a94544587ed71317797106 -->
+- **Thaddeus Carminus** (also Thaddeus) — His biography states that information about him was lost in a fourth-dimensional corruption event. <!-- Sources: loc:8c653652579bd964ba2d0a8a8208085f; speaker:Ntt_C9C0A9E5; Dlg_05793FB7; Dlg_1A42FCC7; 8c653652579bd964ba2d0a8a8208085f; Noodle_Bar -->
+- **Thanos Moroz** — Name-only NPC record; role not established. <!-- Sources: loc:86c48657e85690e40ba3ddde464acb4f -->
+- **The Ghost** — A figure said in local legend to haunt the sewers and speak an uninterpreted ancient language. <!-- Sources: loc:2101bc6aa86cc244491993140cc0b4ba; speaker:TheGhost; Dlg_9450A58F; Dlg_B5E217C4 -->
+- **Theodoar Clausen** — Name-only NPC record; role not established. <!-- Sources: loc:d4cdab81c3ce42d479f2411747300e18 -->
+- **Theodor Lacroix** — Name-only NPC record; role not established. <!-- Sources: loc:5543399656490314dabcb94c4086e054 -->
+- **Theodor Miller** — Name-only NPC record; role not established. <!-- Sources: loc:416229b591fcadf4c8145fde91bd623e -->
+- **Therapon Richard** — Name-only NPC record; role not established. <!-- Sources: loc:9093453e76596b54dbffdbbc496a3dd0 -->
+- **Thomas Dries** — Name-only NPC record; role not established. <!-- Sources: loc:6e5ae5ec01a87584fb619bc596a8730e -->
+- **Thomas Webb** — Name-only NPC record; role not established. <!-- Sources: loc:6d8e84766aa93354486164fb265cc11c -->
+- **Thor Söderberg** — Name-only NPC record; role not established. <!-- Sources: loc:64ec8af961093ee4f8f291da095bf7e0 -->
+- **Tibby Oja** — Name-only NPC record; role not established. <!-- Sources: loc:a610f53ccec1c934998e330dc7be3d80 -->
+- **Tiitus Lindqvist** — Name-only NPC record; role not established. <!-- Sources: loc:98216a7ae0b89184d9b4da904957d5b0 -->
+- **Tilda Barbu** — Name-only NPC record; role not established. <!-- Sources: loc:ed326bac7f125954b8887211324fafd6 -->
+- **Tilen Glass** — Name-only NPC record; role not established. <!-- Sources: loc:e4990d5c24405f6469e1c0463b46c2c8 -->
+- **Till Reenberg** — Name-only NPC record; role not established. <!-- Sources: loc:cd8e4ce076b19f841a4fcea485bcf962 -->
+- **Timo Vale** — Name-only NPC record; role not established. <!-- Sources: loc:1b68f5b58d2aa7c4dbcc4909ac9948ce -->
+- **Timon Holm** — Name-only NPC record; role not established. <!-- Sources: loc:a3e6ddcde6217e846b0b5dc09c0edd1b -->
+- **Timon Tamaro** — Name-only NPC record; role not established. <!-- Sources: loc:a8af8dc894f303643bb3619a05af5f71 -->
+- **Timon Westbrook** — Name-only NPC record; role not established. <!-- Sources: loc:d67cbf552ee6be54ab8b8356fac076d3 -->
+- **Timothy Cook** — Name-only NPC record; role not established. <!-- Sources: loc:3321bc45813e65c4fa55417172d74c4d -->
+- **Tina Pacheco** — Name-only NPC record; role not established. <!-- Sources: loc:7af2e99e7e563d6419c66b692141d50d -->
+- **Tindra Hume** — Name-only NPC record; role not established. <!-- Sources: loc:476c91130b4c1f649ab9ae327acff76e -->
+- **Tirzah Kjeldsen** — Name-only NPC record; role not established. <!-- Sources: loc:ded3716c7fd5a61478b74dbd141f7e77 -->
+- **Titus Easom** — Name-only NPC record; role not established. <!-- Sources: loc:2d0dc533f3386084a9acc206ac3fa60e -->
+- **Titus Holme** — Name-only NPC record; role not established. <!-- Sources: loc:e021d3361ce40ec40b0b0625076dbd86 -->
+- **Tolly Sandford** — Name-only NPC record; role not established. <!-- Sources: loc:6016490f5fd6e99458e4d7866dbb6d70 -->
+- **Tom Gregory** — Name-only NPC record; role not established. <!-- Sources: loc:d2d4c758a7a2b914f9803221196c6c34 -->
+- **Toni Piper** — Name-only NPC record; role not established. <!-- Sources: loc:a7ee6d52ce2aeb1419101c3c110ec5d7 -->
+- **Tonio Berg** — Name-only NPC record; role not established. <!-- Sources: loc:a227db0f9bf2e3f49b6b7411157c3cfc -->
+- **Torin Fry** — Name-only NPC record; role not established. <!-- Sources: loc:1855ba587bc235242b10c0df5856cc8c -->
+- **Tovi Paul** — Name-only NPC record; role not established. <!-- Sources: loc:3a47b64bcf3fa9148aa2ba7c698d95ef -->
+- **Travis Tarantino** — Name-only NPC record; role not established. <!-- Sources: loc:768a135d6eeaa604b95c4c95bb2cca1a -->
+- **Tria Hunnicutt** — Name-only NPC record; role not established. <!-- Sources: loc:6b0a5b6cfd905fa45871d7c15927bea1 -->
+- **Triston Woodham** — Name-only NPC record; role not established. <!-- Sources: loc:75c97a1806af56842bf0a3322a1eddac -->
+- **Trystan Hawke** — Name-only NPC record; role not established. <!-- Sources: loc:2e895a4bf2cc54d418e805e519308dce -->
+- **Tsila Greco** — Name-only NPC record; role not established. <!-- Sources: loc:7edc4b4fe46210b4c803b539e7d0c35f -->
+- **Tsiuri North** — Name-only NPC record; role not established. <!-- Sources: loc:101cb6058aebdbc4692b6c939be1ed40 -->
+- **Tucker Weld** — Name-only NPC record; role not established. <!-- Sources: loc:9ca7a92a7236b154496fb666b261713f -->
+- **Tudur Kazem** — Name-only NPC record; role not established. <!-- Sources: loc:03b4c723f3f2eb54bb9ec5dd14c76c52 -->
+- **Tullus Durant** — Name-only NPC record; role not established. <!-- Sources: loc:b2d773e8a62db6443a80dd9cd90d3377 -->
+- **Tychon Tar** — Name-only NPC record; role not established. <!-- Sources: loc:bb8e2a0e1b9d3484db049843405800bf -->
+- **Tylor Macy** — Name-only NPC record; role not established. <!-- Sources: loc:795a334158a527a448052ccb4671240b -->
+- **Tyrrell Vann** — Name-only NPC record; role not established. <!-- Sources: loc:8b49330a66a57cb4da9201a1aeabc3b4 -->
+- **Téo Trask** — Name-only NPC record; role not established. <!-- Sources: loc:ef3a6f711281a584690d000103a957f7 -->
+- **Uche Asjes** — Name-only NPC record; role not established. <!-- Sources: loc:ab8a17af97e920c48ad06c1ef5e8c8cf -->
+- **Ulla Bosco** — Name-only NPC record; role not established. <!-- Sources: loc:878289a6a7c159b4aa70d21d34cae697 -->
+- **Ulla Vasile** — Name-only NPC record; role not established. <!-- Sources: loc:7f37badd88439ec4dbda39e05ee9fb79 -->
+- **Uma Fiber** — Name-only NPC record; role not established. <!-- Sources: loc:6770cdc6ae1171744a94fe200fb169bb -->
+- **Umar Marin** — Name-only NPC record; role not established. <!-- Sources: loc:2c8514886e6797247b519463daaa61cd -->
+- **Una Blair** — Name-only NPC record; role not established. <!-- Sources: loc:99080a938556c7841aae0d8cbfc3af24 -->
+- **Urban Myles** — Name-only NPC record; role not established. <!-- Sources: loc:9aa83c658c337334c92a66f10567e30d -->
+- **Uther Adair** — Name-only NPC record; role not established. <!-- Sources: loc:856c29f3d1d32584a9b4984f34850e2f -->
+- **Valentina Steffen** — Name-only NPC record; role not established. <!-- Sources: loc:98f2c5418c6d4434999793db19e4a5fc -->
+- **Valeria Simon** — Name-only NPC record; role not established. <!-- Sources: loc:96f9bcef2bfc16c4cbd9a1c94e135017 -->
+- **Valeriana Jager** — Name-only NPC record; role not established. <!-- Sources: loc:f47391d2bb4964c48b3383a202042fcb -->
+- **Valerie Chang** — Name-only NPC record; role not established. <!-- Sources: loc:354d9a88e5aaf6342949e3bc003abdb0 -->
+- **Valerie Nomad** — Name-only NPC record; role not established. <!-- Sources: loc:ce2ec27fe6fca02469d7946a1b132637 -->
+- **Valerio Vanags** — Name-only NPC record; role not established. <!-- Sources: loc:ee0b587f6974c3448b6142cb9cfd1bd6 -->
+- **Valko Viteri** — Name-only NPC record; role not established. <!-- Sources: loc:b8ab293b967359648b8c4467898dce01 -->
+- **Vana Andela** — Name-only NPC record; role not established. <!-- Sources: loc:a4a2126a9b17d644fb575d1f2634f615 -->
+- **Vanda Aukes** — Name-only NPC record; role not established. <!-- Sources: loc:a5b2b422c759aa74294c4886fe394057 -->
+- **Vanda Summerfield** — Name-only NPC record; role not established. <!-- Sources: loc:bba42bf05a65f91459963af65c942c00 -->
+- **Vano Kopp** — Name-only NPC record; role not established. <!-- Sources: loc:c05aa8bce4af25245805bd3ef753f0d8 -->
+- **Vano Saab** — Name-only NPC record; role not established. <!-- Sources: loc:2eac889ef58442e4e85982b9730b4bd5 -->
+- **Veera Abrahams** — Name-only NPC record; role not established. <!-- Sources: loc:8be7c20f4a011394391859c7c9402cb5 -->
+- **Vencel Caputo** — Name-only NPC record; role not established. <!-- Sources: loc:1a7dd83b661de9641b4772e5d584b97e -->
+- **Vendula Petre** — Name-only NPC record; role not established. <!-- Sources: loc:b9c4573b5a3f1db43a71e5be1ef338e6 -->
+- **Venera Beech** — Name-only NPC record; role not established. <!-- Sources: loc:64f7cb38efcb75c469b6ba0e20006f8f -->
+- **Venera Granger** — Name-only NPC record; role not established. <!-- Sources: loc:d4216907f9c7dc24baaa03434187a365 -->
+- **Venke Belova** — Name-only NPC record; role not established. <!-- Sources: loc:280a8eec1c77d164ea211f8be7499cab -->
+- **Ventura Allaway** — Name-only NPC record; role not established. <!-- Sources: loc:0c9503defc5e2fb499bbf7279592ee6a -->
+- **Venus Delacroix** — Name-only NPC record; role not established. <!-- Sources: loc:af8c246edbf818a4da2dd3caf355c738 -->
+- **Vera Isayeva** — Name-only NPC record; role not established. <!-- Sources: loc:32d8e704c2cffec4c95b5c151d889e28 -->
+- **Vera Reilly** — Name-only NPC record; role not established. <!-- Sources: loc:8e94886632a012d48b4e8909db7a61a2 -->
+- **Verena Castellano** — Name-only NPC record; role not established. <!-- Sources: loc:2b9fa36c8e654fc46bbf44b6cad45c8a -->
+- **Vern Shirazi** — Name-only NPC record; role not established. <!-- Sources: loc:ba38bf7f12cf66f43b08f4e6d6ca7b72 -->
+- **Veronica Mitchell** — Name-only NPC record; role not established. <!-- Sources: loc:cb84a07e8b4e3d846b71241f08a268ee -->
+- **Veronika Quaranta** — Name-only NPC record; role not established. <!-- Sources: loc:bd083c3a59087fc4192681dc4916932f -->
+- **Vesela Ghasemi** — Name-only NPC record; role not established. <!-- Sources: loc:b25971bd309595c40badd29935692d15 -->
+- **Vesela Zilberstein** — Name-only NPC record; role not established. <!-- Sources: loc:f5b17ce988d00424195ea341c9605147 -->
+- **Vesper Ebner** — Name-only NPC record; role not established. <!-- Sources: loc:da14f2bb5784eab49bf11e0da822d1b8 -->
+- **Vesta Desrosiers** — Name-only NPC record; role not established. <!-- Sources: loc:5c82746a44ddae344b9fbaf86767957b -->
+- **Vibeke Aquino** — Name-only NPC record; role not established. <!-- Sources: loc:ce39a3a0d34408347b6982a5ffe3828b -->
+- **Vicente De Graaf** — Name-only NPC record; role not established. <!-- Sources: loc:bf8bd434890af4840afdb5fb7f873bdb -->
+- **Vicki Kuroda** — Name-only NPC record; role not established. <!-- Sources: loc:48beec77dc168814d80a545c15280a29 -->
+- **Victoria John** — Name-only NPC record; role not established. <!-- Sources: loc:53b5fa7efa31e954193e323097ede0a9 -->
+- **Victoria Quijano** — Name-only NPC record; role not established. <!-- Sources: loc:32ec86e73419ea645902cb3de1263cb1 -->
+- **Vidar Agema** — Name-only NPC record; role not established. <!-- Sources: loc:cd5193c00924c7e4e9d013f8ecb8ffe4 -->
+- **Vijaya Knepp** — Name-only NPC record; role not established. <!-- Sources: loc:4e59ab32f6952d34089d22bcf2d7af80 -->
+- **Vik Ryan** — A seller with knowledge of where to buy and find things. <!-- Sources: loc:6bb0b1aaff14bac418575ca50072e9a2; speaker:Ntt_DDABFDE2; Dlg_4C2C6154; Dlg_4C31C4AC; 6bb0b1aaff14bac418575ca50072e9a2; Dlg_AE088DB5 -->
+- **Viktor Isakov** — Name-only NPC record; role not established. <!-- Sources: loc:8470de464e5572d4fbde1c4206143e6a -->
+- **Viktor Mikula** — Name-only NPC record; role not established. <!-- Sources: loc:25f40804536b9cc49827fc33af88d4ea -->
+- **Viktor Villa** — Name-only NPC record; role not established. <!-- Sources: loc:780c0c37f01ce41468e107fd1ad3c41f -->
+- **Vin Banister** — Name-only NPC record; role not established. <!-- Sources: loc:bb4c6f91159e8974392da309272b3690 -->
+- **Vina Wauters** — Name-only NPC record; role not established. <!-- Sources: loc:a9e262e942e9c0e4bb46917b4c9fd0e4 -->
+- **Vincent Mayer** — Name-only NPC record; role not established. <!-- Sources: loc:be26ebc25f95f664d8a84dcb9c395885 -->
+- **Vinicio Hale** — Name-only NPC record; role not established. <!-- Sources: loc:e19117c60c6d6bd41bd5d061a200320d -->
+- **Vinny Bernard** — Name-only NPC record; role not established. <!-- Sources: loc:bb0acc56d4408474b883853e73a3990c -->
+- **Vinod Hoover** — Name-only NPC record; role not established. <!-- Sources: loc:e5927fa8e59b36940b641010ba9bb744 -->
+- **Viola Melo** — Name-only NPC record; role not established. <!-- Sources: loc:74c86a48d3b7c1e41bc09de361e3ada3 -->
+- **Viorica Hall** — Name-only NPC record; role not established. <!-- Sources: loc:c796b2b1bca4d1944b35d8d069efd566 -->
+- **Viveca Oliver** — Name-only NPC record; role not established. <!-- Sources: loc:e9ea57106bba29f4eb43e65b1f7c1586 -->
+- **Vivek Zini** — Name-only NPC record; role not established. <!-- Sources: loc:7f0f021a861746542a7bf900ce7d0c72 -->
+- **Vivian Reyes** — Name-only NPC record; role not established. <!-- Sources: loc:53d5db8daf52e014eacbf9afa686a57a -->
+- **Vivianne Roca** — Name-only NPC record; role not established. <!-- Sources: loc:55fa7d607c4dd7044863bf366f2a1202 -->
+- **Wade Gilbert** — Name-only NPC record; role not established. <!-- Sources: loc:207a0ce4b9e7bfb43a0d58a1b5480138 -->
+- **Waiter A5** — Name-only NPC record; role not established. <!-- Sources: loc:06d695031ed153542bc3d29912aec783 -->
+- **Waiter B5** — Name-only NPC record; role not established. <!-- Sources: loc:e34c8b9e69c1aa04f83058214aa38041 -->
+- **Waiter B9** — Name-only NPC record; role not established. <!-- Sources: loc:ff57f148b302ec346a01a62b7c81b490 -->
+- **Waiter X10** — Name-only NPC record; role not established. <!-- Sources: loc:fde954aaf6d1cb0499aa79006e3f4def -->
+- **Waiter X5** — Name-only NPC record; role not established. <!-- Sources: loc:14a4842bd65af7848a17e0cc120c6371 -->
+- **Walter Murray** — Name-only NPC record; role not established. <!-- Sources: loc:31db812959cded34c825a970ae817b60 -->
+- **Wanda Larsen** — Name-only NPC record; role not established. <!-- Sources: loc:cb1a6ce87b81ea44998c908b6dff09bf -->
+- **Wanda Michalska** — Name-only NPC record; role not established. <!-- Sources: loc:95fd27a4a5bf76341bba414724230805 -->
+- **Warner Holt** — Name-only NPC record; role not established. <!-- Sources: loc:8354fa974048b06468a55136a4422cef -->
+- **Wells Irvine** — Name-only NPC record; role not established. <!-- Sources: loc:9b0ab82fcefe1574db3bed62d0075862 -->
+- **Wendel Rees** — Name-only NPC record; role not established. <!-- Sources: loc:18e2ed2e2515f764dbe9a1d944f79030 -->
+- **Wieland Howard** — Name-only NPC record; role not established. <!-- Sources: loc:aff581c80ad987c43b8fdc923b8bb3c9 -->
+- **Willie Lagomarsino** — Name-only NPC record; role not established. <!-- Sources: loc:98dbbe59a10d30843a820cb64ad99b44 -->
+- **Wilmer Hunter** — Name-only NPC record; role not established. <!-- Sources: loc:4f2ba934ee7df1149b0d5f2d585c0b87 -->
+- **Wilmer Pace** — Name-only NPC record; role not established. <!-- Sources: loc:16d14945ea6cdfe4caf3f8409edb2e44 -->
+- **Winston Jiang** — Name-only NPC record; role not established. <!-- Sources: loc:b1f27e63ecafc81429322278cf32fffa -->
+- **Wire Curie** — Name-only NPC record; role not established. <!-- Sources: loc:3e34bdbdf6510e648a910d02e6c3ec0b -->
+- **Wire Morton** — Name-only NPC record; role not established. <!-- Sources: loc:360b11074ed0d3242acaba47e0b256fd -->
+- **Wolter Ralston** — Name-only NPC record; role not established. <!-- Sources: loc:f53ce083e3d33b44e89b04a7e8f99ed8 -->
+- **Wylder Svenson** — Name-only NPC record; role not established. <!-- Sources: loc:714e49d6097fe67438c4e043af041a53 -->
+- **Xavier Adami** — Name-only NPC record; role not established. <!-- Sources: loc:f2b1284b58b25214da1ab64966eed0e6 -->
+- **Xenia Ingram** — Name-only NPC record; role not established. <!-- Sources: loc:04a19596028f72a4880254305812c481 -->
+- **Xerxes Hall** — Name-only NPC record; role not established. <!-- Sources: loc:6eda50381fd1b01458fe4341cb6abedc -->
+- **Yamuna Cloet** — Name-only NPC record; role not established. <!-- Sources: loc:e22809203050a134ab1b88a9ee9897f4 -->
+- **Yanick Wallace** — Name-only NPC record; role not established. <!-- Sources: loc:7b9912500b2c673449acb55aff2a5281 -->
+- **Yash Aarden** — Name-only NPC record; role not established. <!-- Sources: loc:f22d6d454a367e44585f4421f221d83b -->
+- **Yasina Cecil** — Name-only NPC record; role not established. <!-- Sources: loc:decf973e2c521e1459e45e41b31b2131 -->
+- **Yasmin Brown** — Name-only NPC record; role not established. <!-- Sources: loc:3d61674ad5e2df74191d6b95808983f9 -->
+- **Yasmin Hamilton** — Name-only NPC record; role not established. <!-- Sources: loc:b54fcc1acbe04a3468bf0634fe9aeff6 -->
+- **Yasmin Kanda** — Name-only NPC record; role not established. <!-- Sources: loc:db4986955bb0a3540a1352e5e8434ad5 -->
+- **Yasmina Mendelsohn** — Name-only NPC record; role not established. <!-- Sources: loc:1c70025a04f273f4b8fea306ad039395 -->
+- **Yenny Rosario** — Name-only NPC record; role not established. <!-- Sources: loc:fa830206d56b9ff4aa9f48334bf9b27a -->
+- **Yima Harman** — Name-only NPC record; role not established. <!-- Sources: loc:24fb413c92e41ef40b0b66d54334615b -->
+- **Yoel Hyde** — Name-only NPC record; role not established. <!-- Sources: loc:641bda82b6dea8c46ad72353d1be257e -->
+- **Yohanes Antonelli** — Name-only NPC record; role not established. <!-- Sources: loc:2929e43a259f46044b3c094d45efb2b6 -->
+- **Yohannes Lowe** — Name-only NPC record; role not established. <!-- Sources: loc:1568ff6491a630441bc183d40b13043f -->
+- **Yua McAlister** — Name-only NPC record; role not established. <!-- Sources: loc:b5a618fc9a578a1498843f0325c09e31 -->
+- **Yuina McCracken** — Name-only NPC record; role not established. <!-- Sources: loc:7acc4f9e728b42648922590b8ae6589b -->
+- **Yulia Tan** — A woman remembered as Saint Yulia. <!-- Sources: Cnd_501C10A6; Dlg_2AA8664F -->
+- **Yulian Magro** — Name-only NPC record; role not established. <!-- Sources: loc:c0521f186786b37479a0ad3036d03682 -->
+- **Yun-seo Kools** — Name-only NPC record; role not established. <!-- Sources: loc:0255d3e3cc716664ca7712bb627291a4 -->
+- **Yusra Engberg** — Name-only NPC record; role not established. <!-- Sources: loc:bbadf59e85d6b5b42a5e5e3adfe3decb -->
+- **Yveline Caruso** — Name-only NPC record; role not established. <!-- Sources: loc:bcdbe4af3f020974c98029a5feac6882 -->
+- **Zack** — Sanna says her partner cheated on her with Zack. <!-- Sources: Dlg_40889FBC; DFr_D338A3CC -->
+- **Zaffer** — A street artist wanted by CorpSec for hacking and vandalizing corporate signs. <!-- Sources: loc:51660f2184b9473419c055bc4697bdec; speaker:Ntt_4605BC33; Dlg_14B2C08F; Dlg_1F54C6D3; 51660f2184b9473419c055bc4697bdec; FFr_D19E9599 -->
+- **Zaharina Miller** — Name-only NPC record; role not established. <!-- Sources: loc:237612adf1791bf41b97ec1a784f4610 -->
+- **Zahra McGuinness** — Name-only NPC record; role not established. <!-- Sources: loc:a1260f59dc9abcc419dafe42d786f9f4 -->
+- **Zaida Ellington** — Name-only NPC record; role not established. <!-- Sources: loc:47e2c33072d36aa499cb95655b63c4a3 -->
+- **Zain Como** — Name-only NPC record; role not established. <!-- Sources: loc:9d2fbd2b64e847040a99837cd8a8abf3 -->
+- **Zaina Tanaka** — Name-only NPC record; role not established. <!-- Sources: loc:5667bcf5458dea443b5e15f0652d7e1a -->
+- **Zak Read** — Name-only NPC record; role not established. <!-- Sources: loc:ee22b0c63932ae24e8e89b07cbf3be39 -->
+- **Zane Ridley** — Name-only NPC record; role not established. <!-- Sources: loc:fcefc85b51830b149a3c5257d673a159 -->
+- **Zaneta Mullins** — Name-only NPC record; role not established. <!-- Sources: loc:5c9dc482b8cf6da4f851ff76df42b45c -->
+- **Zeb Corwin** — Name-only NPC record; role not established. <!-- Sources: loc:730824276d7706d4485b8538d73a3ca6 -->
+- **Zee Burke** — The narrator says little information is available about her. <!-- Sources: loc:954cec11124b0f144b0bf21d4d4348f7; speaker:Ntt_AF7427FD; Dlg_09E8B2AB; Dlg_9DA175B5; 954cec11124b0f144b0bf21d4d4348f7 -->
+- **Zeno Broz** — Name-only NPC record; role not established. <!-- Sources: loc:e764095676c27e24b9c2f1e934ebedd6 -->
+- **Zeno Dressler** — Name-only NPC record; role not established. <!-- Sources: loc:674b73880cb312b4a99d22c32e19748a -->
+- **Zenta Hendry** — Name-only NPC record; role not established. <!-- Sources: loc:5422cf2d96d72fe40a5cd419e1579238 -->
+- **Zephyr Kane** — Name-only NPC record; role not established. <!-- Sources: loc:142c6fd8efd043145a128a2ba705c84f -->
+- **Ziggy RaSand** (also Ziggy) — A skilled bartender who can draw crowds but whose behavior can cause drama. <!-- Sources: loc:a224b1af0847ba843ad841afcc26efd1; speaker:Ntt_FD87EE97; Dlg_98FF80E0; a224b1af0847ba843ad841afcc26efd1 -->
+- **Zinaida Møller** — Name-only NPC record; role not established. <!-- Sources: loc:0ae3ca6e3260dfd459bc403780dd78ab -->
+- **Zora McNeal** — Name-only NPC record; role not established. <!-- Sources: loc:b187882eb765874468099a00e6f45063 -->
+- **Zowie Thomas** — Name-only NPC record; role not established. <!-- Sources: loc:d3abb0d71c404e8409931c943b527b53 -->
+- **Zoya Jelen** — Name-only NPC record; role not established. <!-- Sources: loc:1e36156ea35222f4ab3daa7ee6bc4893 -->
+- **Zulema Parsons** — Name-only NPC record; role not established. <!-- Sources: loc:4bb277539459c1d449658cdc296838df -->
+- **Åsne Berggren** — Name-only NPC record; role not established. <!-- Sources: loc:644d36247dcd6ab4d83ad1dee3a451d8 -->
+- **Émilie Werner** — Name-only NPC record; role not established. <!-- Sources: loc:3b0d00d243d501349a6ef60123ca0a5d -->

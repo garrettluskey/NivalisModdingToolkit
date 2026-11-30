@@ -1,0 +1,31 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net6.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <IsTestProject>true</IsTestProject>
+    <IsPackable>false</IsPackable>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Include="../Modules/SceneObjectEditor/EditHistory.cs" LinkBase="SceneEditor" />
+    <Compile Include="../Modules/NoClip/NoClipSession.cs" LinkBase="NoClip" />
+    <Compile Include="../Base/Runtime/FeatureSettings.cs;../Base/Runtime/FeatureCatalog.cs" LinkBase="Base" />
+    <Compile Include="../Base/Host/IModuleSettings.cs;../Modules/ClickToHello/GreetingSettings.cs" LinkBase="Settings" />
+    <PackageReference Include="Microsoft.NET.Test.Sdk" Version="17.11.1" />
+    <PackageReference Include="xunit" Version="2.9.3" />
+    <PackageReference Include="xunit.runner.visualstudio" Version="2.8.2" PrivateAssets="all" />
+    <Using Include="Xunit" />
+    <Compile Remove="Fixture/**/*.cs;Integration/**/*.cs" />
+    <!-- Exercise the production CLR-only code without loading Unity or BepInEx. -->
+    <Compile Include="../Base/Host/IReloadableModule.cs;../Base/Host/IFeatureModule.cs;../Base/Host/ReloadController.cs;../Base/Runtime/ModuleCleanup.cs" LinkBase="Base" />
+    <Compile Include="../API/Transport/*.cs;../API/Debug/DebugCommand.cs;../API/Automation/UiCommand.cs;../API/Automation/ScreenshotFile.cs;../API/Dialogue/DialogueQuery.cs" LinkBase="API" />
+    <Compile Include="../API/Npcs/CrowdEligibility.cs;../API/Quests/QuestSpec.cs;../API/Quests/QuestSpecValidator.cs;../API/Quests/QuestNpcResolver.cs;../API/Quests/QuestSession.cs;../API/Quests/QuestDialogue.cs;../API/Quests/QuestGuide.cs;../API/Quests/QuestRuntimeChannel.cs" LinkBase="API" />
+  </ItemGroup>
+  <!-- Fixtures reference this built contract assembly, never a second copy of its interface. -->
+  <Target Name="BuildReloadFixtures" AfterTargets="Build">
+    <MSBuild Projects="Fixture/Fixture.csproj" Targets="Restore;Build"
+      Properties="Configuration=$(Configuration);TestAssemblyPath=$(TargetPath);FixtureVersion=1;BaseIntermediateOutputPath=obj/v1/;OutputPath=$(TargetDir)Fixtures/v1/" />
+    <MSBuild Projects="Fixture/Fixture.csproj" Targets="Restore;Build"
+      Properties="Configuration=$(Configuration);TestAssemblyPath=$(TargetPath);FixtureVersion=2;BaseIntermediateOutputPath=obj/v2/;OutputPath=$(TargetDir)Fixtures/v2/" />
+  </Target>
+</Project>

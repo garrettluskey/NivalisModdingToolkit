@@ -1,0 +1,29 @@
+{
+  // Template only: placeholders deliberately fail validation. Copy to Quests/<slug>/A4-spec.json and fill it in.
+  // Phase 1: mod-owned, linear, crowd NPCs only. See Quests/README.md and Quests/PHASE0.md.
+  "schema": 1,
+  "id": "<slug>",
+  "title": "<Title, at most 60 characters>",
+  "phase": 1,
+  // Steps play in the game's dialogue menu: the NPC's lines one page at a time, then the player's replies.
+  "capabilities": ["dialogue-menu", "session-progress"],
+  "npcs": {
+    "giver": {
+      "role": "<role and place, e.g. office worker on the Lowtown square>",
+      // Person identity: Identity.PersonGuid from GET /quest-candidates.
+      "identity": { "kind": "person", "personGuid": "<guid>" }
+    },
+    "target": {
+      "role": "<role and place, e.g. street cook by the noodle stall>",
+      // Selector identity for NPCs without a Person: PrefabKey, Scene and Position from GET /quest-candidates.
+      "identity": { "kind": "selector", "prefab": "<PrefabKey>", "scene": "<Scene>", "near": { "x": 0, "y": 0, "z": 0 }, "radius": 6 }
+    }
+  },
+  "steps": [
+    // replies (optional): 1-3 player answers under the last line, at most 60 characters each; every reply continues.
+    // Omit replies to show a single "Continue".
+    { "id": "start", "npc": "giver", "lines": ["<line, at most 140 characters>"], "replies": ["<reply>"], "next": "visit" },
+    { "id": "visit", "npc": "target", "lines": ["<line>"], "next": "finish" },
+    { "id": "finish", "npc": "giver", "lines": ["<line>"], "completes": true }
+  ]
+}

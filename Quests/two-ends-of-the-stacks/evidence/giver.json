@@ -1,0 +1,22 @@
+{
+ "PrefabKey": "Random Male 05_2",
+ "Scene": "13_Stacks",
+ "Position": {
+  "X": 36.530266,
+  "Y": -3.9746928,
+  "Z": -97.50536
+ },
+ "Identity": {
+  "Kind": "person",
+  "PersonGuid": "72ff6c16-0976-4a1c-ae13-6249abab2c98",
+  "Prefab": null,
+  "Scene": null
+ },
+ "PersonAsset": "Rollant Rakes",
+ "HasStory": false,
+ "Vendor": false,
+ "Eligible": true,
+ "InConversation": false,
+ "CapturedAt": "2026-11-14T19:18:55.3574254-06:00",
+ "Source": "GET /quest-candidates row (trimmed; session instance id omitted). Earlier capture @ 19:18:14 in evidence/research-candidates-13_Stacks.json."
+}

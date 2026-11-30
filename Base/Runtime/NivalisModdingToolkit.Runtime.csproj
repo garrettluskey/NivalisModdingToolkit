@@ -1,0 +1,8 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <Import Project="../GameReferences.props" />
+  <PropertyGroup><DefineConstants Condition="'$(VerifyMenu)' == 'true'">$(DefineConstants);VERIFY_MENU</DefineConstants></PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="../Host/NivalisModdingToolkit.csproj" />
+    <Compile Include="../../Tests/Integration/MenuIntegrationCheck.cs" Condition="'$(VerifyMenu)' == 'true'" />
+  </ItemGroup>
+</Project>
