@@ -24,6 +24,8 @@ Launch the game with the plugin installed and load a save.
 
 ## Settings → Modules
 
+![The Modules tab in the game's Settings menu](docs/images/module-settings.png)
+
 The native Settings menu has a **Modules** tab with separate switches for:
 
 - **NPC Inspector**: enables the F8/F9/F10 inspector controls and overlay.

@@ -2,6 +2,8 @@
 
 A BepInEx plugin of in-game tools for people making mods and content for *Nivalis Nights* on Windows. Inspect NPCs, fly through walls, test prop edits, hot-reload modules without restarting, and drive the game from scripts or AI agents.
 
+![The Modules tab in the game's Settings menu, with one switch per tool](https://raw.githubusercontent.com/garrettluskey/NivalisModdingToolkit/main/docs/images/module-settings.png)
+
 ## Features
 
 - **NPC Inspector (on by default):** Browse loaded NPCs nearest-first in game and export them to `BepInEx/NivalisModdingToolkit/npcs.json`.
@@ -19,7 +21,7 @@ Tested with *Nivalis Nights* Steam build **26799517** on Windows.
 
 Using **r2modman**, **Gale**, or **Thunderstore Mod Manager**:
 
-1. Install **NivalisModdingToolkit**. The manager installs its dependency, **BepInExPack IL2CPP 6.0.788**, automatically.
+1. Install **Nivalis Modding Toolkit**. The manager installs its dependency, **BepInExPack IL2CPP 6.0.788**, automatically.
 2. Launch the game through your mod manager.
 3. Open **Settings → Modules** to switch tools on or off, then press **Apply**.
 
@@ -89,7 +91,7 @@ Full endpoint reference: [Local HTTP API](https://github.com/garrettluskey/Nival
 - **Settings:** `BepInEx/config/NivalisModdingToolkit/`
 - **Reports and screenshots:** `BepInEx/NivalisModdingToolkit/` (including `npcs.json`)
 - **Saves:** The toolkit never writes your saves itself, and No-clip blocks saving and autosaves while flying. Local API dialogue actions do exactly what the game would do, including quest and save consequences, so use a test save.
-- **Uninstall:** Remove **NivalisModdingToolkit** in your mod manager. For a manual install, delete `BepInEx/plugins/NivalisModdingToolkit`, and optionally `BepInEx/NivalisModdingToolkit` and `BepInEx/config/NivalisModdingToolkit`.
+- **Uninstall:** Remove **Nivalis Modding Toolkit** in your mod manager. For a manual install, delete `BepInEx/plugins/NivalisModdingToolkit`, and optionally `BepInEx/NivalisModdingToolkit` and `BepInEx/config/NivalisModdingToolkit`.
 
 ## Contribute
 

@@ -17,6 +17,8 @@ declare -rA PROJECTS=(
 # Shipped in the release zip; ClickToHello (quest playback) stays a development feature.
 readonly RELEASE_KEYS=(NpcInspector LocalApi SceneObjectEditor NoClip Runtime)
 # Thunderstore package metadata (manifest.json); the namespace is the uploading team, not part of the manifest.
+# Names allow only letters, digits and "_"; Thunderstore shows "_" as a space ("Nivalis Modding Toolkit").
+readonly TS_NAME=Nivalis_Modding_Toolkit
 readonly TS_DESCRIPTION='In-game tools for Nivalis Nights modders: NPC inspector, local HTTP API for automation and debug actions, session-only scene object editor and no-clip flight. Toggle each in Settings > Modules.'
 readonly TS_WEBSITE=https://github.com/garrettluskey/NivalisModdingToolkit
 readonly TS_DEPENDENCY=BepInEx-BepInExPack_IL2CPP-6.0.788
@@ -139,7 +141,7 @@ stage_plugin() {
 write_thunderstore_manifest() {
     cat > "$1" <<EOF
 {
-  "name": "$NAME",
+  "name": "$TS_NAME",
   "version_number": "$version",
   "website_url": "$TS_WEBSITE",
   "description": "$TS_DESCRIPTION",
@@ -149,7 +151,7 @@ EOF
 }
 
 # Builds the Thunderstore package: manifest, icon and README at the root, files under plugins/ (mod managers install
-# that into BepInEx/plugins/<Team>-NivalisModdingToolkit/, keeping modules/ beside the host).
+# that into BepInEx/plugins/<Team>-Nivalis_Modding_Toolkit/, keeping modules/ beside the host).
 package_thunderstore() {
     local stage="$ROOT/artifacts/stage-thunderstore"
     rm -rf "$stage"
