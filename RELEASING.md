@@ -43,11 +43,26 @@ and add this repo under **Manage Actions access** with the **Read** role. Keep v
 
 To try the package locally first: `./build.sh --package --version 1.2.3` writes `artifacts/NivalisModdingToolkit-1.2.3.zip`.
 
-## Where the zip appears
+## Where the zips appear
 
-`NivalisModdingToolkit-X.Y.Z.zip` is attached to the release at
-<https://github.com/garrettluskey/NivalisModdingToolkit/releases>. It is also kept for 7 days as the
-`release-zip` artifact of the workflow run under **Actions → Release**.
+Each release at <https://github.com/garrettluskey/NivalisModdingToolkit/releases> carries:
+
+- `NivalisModdingToolkit-X.Y.Z.zip`: manual install (extract into the game folder); also for Nexus.
+- `NivalisModdingToolkit-X.Y.Z-thunderstore.zip`: the ready Thunderstore package (`manifest.json`, `icon.png`,
+  `README.md` at the root, mod files under `plugins/`; depends on `BepInEx-BepInExPack_IL2CPP-6.0.788`).
+  Pre-release tags (`vX.Y.Z-suffix`) skip it, because Thunderstore versions are strictly `X.Y.Z`.
+
+Both are also kept for 7 days as the `release-zip` artifact of the workflow run under **Actions → Release**.
+
+## Publish to Thunderstore
+
+1. Before the first public upload, import the `-thunderstore` zip into r2modman or Gale (import local mod) and launch
+   the game once, to check the mod-manager install and BepInExPack IL2CPP 6.0.788.
+2. On <https://thunderstore.io/c/nivalis-nights/create/>, sign in, choose your team (its name is the package
+   namespace; create one under Settings → Teams if needed), upload the `-thunderstore` zip, and pick the
+   categories **Tools** and **AI Generated**.
+3. Later versions: upload the new `-thunderstore` zip under the same team. Versions are immutable, so a fix needs a
+   new tag.
 
 If a run fails, fix the problem on `main`, delete the tag (`git push origin :refs/tags/v1.2.3 && git tag -d v1.2.3`)
 and any partial release, then tag again.

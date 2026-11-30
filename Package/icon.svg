@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <title>Nivalis Modding Toolkit</title>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0a0f2c"/>
+      <stop offset="1" stop-color="#1c1240"/>
+    </linearGradient>
+    <filter id="glow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur in="SourceGraphic" stdDeviation="5" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <!-- Cut-outs for the wrench: open-end jaw slot (right) and ring hole (left), in wrench-local coords. -->
+    <mask id="wrenchCut" maskUnits="userSpaceOnUse" x="-80" y="-40" width="160" height="80">
+      <rect x="-80" y="-40" width="160" height="80" fill="#fff"/>
+      <rect x="36" y="-9" width="30" height="18" fill="#000"/>
+      <circle cx="36" cy="0" r="9" fill="#000"/>
+      <circle cx="-40" cy="0" r="8" fill="#000"/>
+    </mask>
+  </defs>
+
+  <!-- Night-sky tile -->
+  <rect width="256" height="256" rx="48" fill="url(#bg)"/>
+
+  <!-- Drifting snow -->
+  <g fill="#cfe9ff" opacity="0.45">
+    <circle cx="40" cy="46" r="3"/>
+    <circle cx="214" cy="38" r="2.5"/>
+    <circle cx="222" cy="206" r="3"/>
+    <circle cx="34" cy="214" r="2.5"/>
+  </g>
+
+  <!-- Neon hex nut -->
+  <polygon points="214,128 171,53.5 85,53.5 42,128 85,202.5 171,202.5"
+           fill="none" stroke="#22e4ff" stroke-width="14" stroke-linejoin="round" filter="url(#glow)"/>
+
+  <!-- Neon wrench inside the nut, lower-left to upper-right -->
+  <g filter="url(#glow)">
+    <g transform="translate(128 128) rotate(-45)" fill="#ff3fb4" mask="url(#wrenchCut)">
+      <rect x="-36" y="-10" width="72" height="20" rx="4"/>
+      <circle cx="36" cy="0" r="24"/>
+      <circle cx="-40" cy="0" r="19"/>
+    </g>
+  </g>
+</svg>
