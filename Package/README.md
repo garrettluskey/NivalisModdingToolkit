@@ -1,27 +1,30 @@
 # Nivalis Modding Toolkit
 
-A BepInEx plugin of in-game tools for people making mods and content for *Nivalis Nights* on Windows. Inspect NPCs, fly through walls, test prop edits, hot-reload modules without restarting, and drive the game from scripts or AI agents.
-
-![The Modules tab in the game's Settings menu, with one switch per tool](https://raw.githubusercontent.com/garrettluskey/NivalisModdingToolkit/main/docs/images/module-settings.png)
+Tools for people making mods and content for *Nivalis Nights*. Inspect NPCs, edit props, hot-reload modules without restarting, and drive the game from scripts or AI agents.
 
 ## Features
 
-- **NPC Inspector (on by default):** Browse loaded NPCs nearest-first in game and export them to `BepInEx/NivalisModdingToolkit/npcs.json`.
-- **Agent-ready Local API (on by default):** Localhost HTTP JSON API at `http://127.0.0.1:18940` for scripts and AI agents to read game state, capture screenshots, and run UI or debug actions.
-- **Scene Object Editor (off by default):** Session-only prop editor to select, move, copy, hide, and undo changes; edits revert on disable, reload, or scene change, and nothing is saved.
-- **No-clip (off by default):** Free flight through walls; blocks saving and autosaves while flying, and ends automatically if you start a dialogue or board a boat.
 - **Hot reload:** Reloads individual tool modules within about a second when their files change on disk, without restarting the game.
+
+- **NPC Inspector:** Browse loaded NPCs nearest-first in game and export them to `BepInEx/NivalisModdingToolkit/npcs.json`.
+
+- **Agent-ready Local API:** Localhost HTTP JSON API at `http://127.0.0.1:18940` for scripts and AI agents to read game state, capture screenshots, and run UI or debug actions.
+
+- **Scene Object Editor:** Session-only prop editor to select, move, copy, hide, and undo changes; edits revert on disable, reload, or scene change, and nothing is saved.
+
+- **No-clip:** Free flight through walls; blocks saving and autosaves while flying, and ends automatically if you start a dialogue or board a boat.
+
 - **In-game module switches:** Toggle each installed tool on or off in **Settings → Modules** (one row per tool, then press **Apply**).
 
-## Quick start
+![The Modules tab in the game's Settings menu, with one switch per tool](https://raw.githubusercontent.com/garrettluskey/NivalisModdingToolkit/main/docs/images/module-settings.png)
 
-Tested with *Nivalis Nights* Steam build **26799517** on Windows.
+## Quick start
 
 ### Mod manager
 
 Using **r2modman**, **Gale**, or **Thunderstore Mod Manager**:
 
-1. Install **Nivalis Modding Toolkit**. The manager installs its dependency, **BepInExPack IL2CPP 6.0.788**, automatically.
+1. Install **NivalisModdingToolkit**. The manager installs its dependency automatically.
 2. Launch the game through your mod manager.
 3. Open **Settings → Modules** to switch tools on or off, then press **Apply**.
 
@@ -91,7 +94,7 @@ Full endpoint reference: [Local HTTP API](https://github.com/garrettluskey/Nival
 - **Settings:** `BepInEx/config/NivalisModdingToolkit/`
 - **Reports and screenshots:** `BepInEx/NivalisModdingToolkit/` (including `npcs.json`)
 - **Saves:** The toolkit never writes your saves itself, and No-clip blocks saving and autosaves while flying. Local API dialogue actions do exactly what the game would do, including quest and save consequences, so use a test save.
-- **Uninstall:** Remove **Nivalis Modding Toolkit** in your mod manager. For a manual install, delete `BepInEx/plugins/NivalisModdingToolkit`, and optionally `BepInEx/NivalisModdingToolkit` and `BepInEx/config/NivalisModdingToolkit`.
+- **Uninstall:** Remove **NivalisModdingToolkit** in your mod manager. For a manual install, delete `BepInEx/plugins/NivalisModdingToolkit`, and optionally `BepInEx/NivalisModdingToolkit` and `BepInEx/config/NivalisModdingToolkit`.
 
 ## Contribute
 
