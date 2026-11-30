@@ -16,6 +16,10 @@ declare -rA PROJECTS=(
 )
 # Shipped in the release zip; ClickToHello (quest playback) stays a development feature.
 readonly RELEASE_KEYS=(NpcInspector LocalApi SceneObjectEditor NoClip Runtime)
+# Thunderstore package metadata (manifest.json); the namespace is the uploading team, not part of the manifest.
+readonly TS_DESCRIPTION='In-game tools for Nivalis Nights modders: NPC inspector, local HTTP API for automation and debug actions, session-only scene object editor and no-clip flight. Toggle each in Settings > Modules.'
+readonly TS_WEBSITE=https://github.com/garrettluskey/NivalisModdingToolkit
+readonly TS_DEPENDENCY=BepInEx-BepInExPack_IL2CPP-6.0.788
 # Every project references the host, so any build also produces it.
 readonly HOST_BUILD="$ROOT/Base/Host/bin/Release/net6.0/$NAME.dll"
 
@@ -34,7 +38,8 @@ Usage: ./build.sh [options]
   --verify-menu             Compile the opt-in in-game Modules menu check into the runtime.
   --verify-editor           Compile the opt-in in-game Scene Object Editor check into that feature.
   --quest SLUG              Validate quest specs (QuestSpec tests); with --deploy publish Quests/SLUG/A4-spec.json. Repeatable.
-  --package --version X.Y.Z Build the release features stamped X.Y.Z into artifacts/NivalisModdingToolkit-X.Y.Z.zip.
+  --package --version X.Y.Z Build the release features stamped X.Y.Z into artifacts/NivalisModdingToolkit-X.Y.Z.zip
+                            (manual install) and, for X.Y.Z without a suffix, ...-X.Y.Z-thunderstore.zip.
   --game-dir DIR            Game folder, or any folder with BepInEx/core and BepInEx/interop (default: Steam library).
 EOF
 }
@@ -111,13 +116,49 @@ install_host() {
     publish_file "$HOST_BUILD" "$target"
 }
 
-# Writes the zip from a staged folder with '/' entries: zip where available (CI), else Windows' bsdtar.
+# Zips every top-level entry of a staged folder (so files sit at the zip root) with '/' separators:
+# zip where available (CI), else Windows' bsdtar.
 make_zip() {
-    local stage="$1" zip="$2" tar_exe=/c/Windows/System32/tar.exe
+    local stage="$1" zip="$2" tar_exe=/c/Windows/System32/tar.exe entries
     rm -f "$zip"
-    if command -v zip >/dev/null; then (cd "$stage" && zip -qrX "$zip" BepInEx); return; fi
+    mapfile -t entries < <(cd "$stage" && ls -A)
+    if command -v zip >/dev/null; then (cd "$stage" && zip -qrX "$zip" "${entries[@]}"); return; fi
     [[ -x "$tar_exe" ]] || die 'packaging needs zip (Linux) or Windows tar.exe'
-    "$tar_exe" -a -c -f "$(cygpath -w "$zip")" -C "$(cygpath -w "$stage")" BepInEx
+    "$tar_exe" -a -c -f "$(cygpath -w "$zip")" -C "$(cygpath -w "$stage")" "${entries[@]}"
+}
+
+# Copies the built host and release modules into a plugin folder: <dir>/NivalisModdingToolkit.dll and <dir>/modules/.
+stage_plugin() {
+    local dir="$1" key
+    mkdir -p "$dir/modules"
+    cp "$HOST_BUILD" "$dir/$NAME.dll"
+    for key in "${RELEASE_KEYS[@]}"; do cp "$(module_source "$key")" "$dir/modules/$(module_name "$key")"; done
+}
+
+# Writes the Thunderstore manifest.json for the given version.
+write_thunderstore_manifest() {
+    cat > "$1" <<EOF
+{
+  "name": "$NAME",
+  "version_number": "$version",
+  "website_url": "$TS_WEBSITE",
+  "description": "$TS_DESCRIPTION",
+  "dependencies": ["$TS_DEPENDENCY"]
+}
+EOF
+}
+
+# Builds the Thunderstore package: manifest, icon and README at the root, files under plugins/ (mod managers install
+# that into BepInEx/plugins/<Team>-NivalisModdingToolkit/, keeping modules/ beside the host).
+package_thunderstore() {
+    local stage="$ROOT/artifacts/stage-thunderstore"
+    rm -rf "$stage"
+    stage_plugin "$stage/plugins"
+    write_thunderstore_manifest "$stage/manifest.json"
+    cp "$ROOT/Package/icon.png" "$ROOT/Package/README.md" "$stage/"
+    make_zip "$stage" "$ROOT/artifacts/$NAME-$version-thunderstore.zip"
+    rm -rf "$stage"
+    echo "Packaged $ROOT/artifacts/$NAME-$version-thunderstore.zip"
 }
 
 # Quest mode: validate every spec, then publish only the named ones with --deploy.
@@ -142,21 +183,19 @@ run_package() {
         || die '--package builds a clean release; do not combine it with --deploy or --verify-*'
     # Strict semver: BepInEx parses the plugin version, so suffixes like "-01" or "-a..b" are refused.
     [[ "$version" =~ ^[0-9]+\.[0-9]+\.[0-9]+(-(0|[1-9][0-9]*|[0-9]*[A-Za-z-][0-9A-Za-z-]*)(\.(0|[1-9][0-9]*|[0-9]*[A-Za-z-][0-9A-Za-z-]*))*)?$ ]] || die "--package needs a semver --version X.Y.Z[-suffix] (got '$version')"
-    local stage="$ROOT/artifacts/stage" key
-    local root="$stage/BepInEx/plugins/$NAME"
-    rm -rf "$stage"
-    mkdir -p "$root/modules"
-    for key in "${RELEASE_KEYS[@]}"; do
-        build_project "$key" "-p:Version=$version" "-p:InformationalVersion=$version"
-        cp "$(module_source "$key")" "$root/modules/$(module_name "$key")"
-    done
-    cp "$HOST_BUILD" "$root/$NAME.dll"
-    cp "$ROOT/Package/README.md" "$root/README.md"
+    local key
+    for key in "${RELEASE_KEYS[@]}"; do build_project "$key" "-p:Version=$version" "-p:InformationalVersion=$version"; done
     mkdir -p "$ROOT/artifacts"
-    local zip="$ROOT/artifacts/$NAME-$version.zip"
-    make_zip "$stage" "$zip"
+    local stage="$ROOT/artifacts/stage"
     rm -rf "$stage"
-    echo "Packaged $zip"
+    stage_plugin "$stage/BepInEx/plugins/$NAME"
+    cp "$ROOT/Package/README.md" "$stage/BepInEx/plugins/$NAME/README.md"
+    make_zip "$stage" "$ROOT/artifacts/$NAME-$version.zip"
+    rm -rf "$stage"
+    echo "Packaged $ROOT/artifacts/$NAME-$version.zip"
+    # Thunderstore versions are strictly X.Y.Z, so pre-release versions get only the manual-install zip.
+    if [[ "$version" == *-* ]]; then echo "Skipped the Thunderstore package: '$version' is a pre-release."; return; fi
+    package_thunderstore
 }
 
 # Build mode: build the selected projects; with --deploy, publish the host (if allowed) and then the modules.
