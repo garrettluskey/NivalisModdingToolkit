@@ -88,7 +88,7 @@ curl -s http://127.0.0.1:18940/health
 curl -s -X POST -d '' -H 'X-Nivalis-Toolkit: 1' "http://127.0.0.1:18940/debug/action?action=teleport&snapshot=<SnapshotId from GET /debug>&x=0&y=0&z=0"
 ```
 
-Full endpoint reference: [Local HTTP API](https://github.com/garrettluskey/NivalisModdingToolkit#local-http-api)
+Full endpoint reference: [Local HTTP API](https://github.com/garrettluskey/NivalisModdingToolkit/blob/main/docs/API.md)
 
 ## Files, saves, and uninstall
 
