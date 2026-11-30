@@ -2,7 +2,7 @@
   "name": "Nivalis_Modding_Toolkit",
   "version_number": "0.0.0",
   "website_url": "https://github.com/garrettluskey/NivalisModdingToolkit",
-  "description": "In-game tools for Nivalis Nights modders: Module Hot Loading, local HTTP API for automation and debug actions, no-clip, and more. Toggle each in Settings > Modules.",
+  "description": "In-game tools for Nivalis Nights modders: Module Hot Loading, local HTTP API for automation and debug actions, no-clip, and more",
   "dependencies": [
     "BepInEx-BepInExPack_IL2CPP-6.0.788"
   ]
