@@ -56,6 +56,10 @@ Both are also kept for 7 days as the `release-zip` artifact of the workflow run 
 
 ## Publish to Thunderstore
 
+The package metadata lives in `Package/` and is edited there: `manifest.json` (name, the description shown under the
+title, website, BepInEx dependency), `icon.png` and `README.md` (the package page). `version_number` is stamped from the
+tag at build time. The name and description are fixed per uploaded version; the README can also be edited on the site.
+
 1. Before the first public upload, import the `-thunderstore` zip into r2modman or Gale (import local mod) and launch
    the game once, to check the mod-manager install and BepInExPack IL2CPP 6.0.788.
 2. On <https://thunderstore.io/c/nivalis-nights/create/>, sign in, choose your team (its name is the package

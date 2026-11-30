@@ -332,7 +332,7 @@ Deployed mod quests play through Click-to-Hello in the game's own dialogue menu.
 
 ## Release package
 
-`./build.sh --package --version X.Y.Z` builds the release features (runtime, NPC Inspector, Local API, Scene Object Editor, No-clip; not Click-to-Hello) stamped with that version and writes `artifacts/NivalisModdingToolkit-X.Y.Z.zip` (manual install) and, for versions without a pre-release suffix, `artifacts/NivalisModdingToolkit-X.Y.Z-thunderstore.zip` (Thunderstore package with `manifest.json`, `Package/icon.png` and `Package/README.md`). The zip extracts into the game folder: `BepInEx/plugins/NivalisModdingToolkit/` with the host, `modules/*.module` and the player [README](Package/README.md). BepInEx itself is a linked requirement, not bundled. Pushing a `vX.Y.Z` tag on main builds and publishes it as a GitHub Release; see [RELEASING.md](RELEASING.md).
+`./build.sh --package --version X.Y.Z` builds the release features (runtime, NPC Inspector, Local API, Scene Object Editor, No-clip; not Click-to-Hello) stamped with that version and writes `artifacts/NivalisModdingToolkit-X.Y.Z.zip` (manual install) and, for versions without a pre-release suffix, `artifacts/NivalisModdingToolkit-X.Y.Z-thunderstore.zip` (Thunderstore package built from `Package/manifest.json`, `Package/icon.png` and `Package/README.md`; the manifest's `version_number` is stamped from `--version`). The zip extracts into the game folder: `BepInEx/plugins/NivalisModdingToolkit/` with the host, `modules/*.module` and the player [README](Package/README.md). BepInEx itself is a linked requirement, not bundled. Pushing a `vX.Y.Z` tag on main builds and publishes it as a GitHub Release; see [RELEASING.md](RELEASING.md).
 
 ## Tests
 
