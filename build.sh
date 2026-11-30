@@ -16,12 +16,6 @@ declare -rA PROJECTS=(
 )
 # Shipped in the release zip; ClickToHello (quest playback) stays a development feature.
 readonly RELEASE_KEYS=(NpcInspector LocalApi SceneObjectEditor NoClip Runtime)
-# Thunderstore package metadata (manifest.json); the namespace is the uploading team, not part of the manifest.
-# Names allow only letters, digits and "_"; Thunderstore shows "_" as a space ("Nivalis Modding Toolkit").
-readonly TS_NAME=Nivalis_Modding_Toolkit
-readonly TS_DESCRIPTION='In-game tools for Nivalis Nights modders: NPC inspector, local HTTP API for automation and debug actions, session-only scene object editor and no-clip flight. Toggle each in Settings > Modules.'
-readonly TS_WEBSITE=https://github.com/garrettluskey/NivalisModdingToolkit
-readonly TS_DEPENDENCY=BepInEx-BepInExPack_IL2CPP-6.0.788
 # Every project references the host, so any build also produces it.
 readonly HOST_BUILD="$ROOT/Base/Host/bin/Release/net6.0/$NAME.dll"
 
@@ -137,17 +131,11 @@ stage_plugin() {
     for key in "${RELEASE_KEYS[@]}"; do cp "$(module_source "$key")" "$dir/modules/$(module_name "$key")"; done
 }
 
-# Writes the Thunderstore manifest.json for the given version.
-write_thunderstore_manifest() {
-    cat > "$1" <<EOF
-{
-  "name": "$TS_NAME",
-  "version_number": "$version",
-  "website_url": "$TS_WEBSITE",
-  "description": "$TS_DESCRIPTION",
-  "dependencies": ["$TS_DEPENDENCY"]
-}
-EOF
+# Copies Package/manifest.json (name, description, website, dependencies) with version_number set to --version.
+stamp_manifest() {
+    local target="$1"
+    sed -E 's/("version_number"[[:space:]]*:[[:space:]]*")[^"]*"/\1'"$version"'"/' "$ROOT/Package/manifest.json" > "$target"
+    grep -q "\"version_number\"[[:space:]]*:[[:space:]]*\"$version\"" "$target" || die 'Package/manifest.json needs a "version_number" field'
 }
 
 # Builds the Thunderstore package: manifest, icon and README at the root, files under plugins/ (mod managers install
@@ -156,7 +144,7 @@ package_thunderstore() {
     local stage="$ROOT/artifacts/stage-thunderstore"
     rm -rf "$stage"
     stage_plugin "$stage/plugins"
-    write_thunderstore_manifest "$stage/manifest.json"
+    stamp_manifest "$stage/manifest.json"
     cp "$ROOT/Package/icon.png" "$ROOT/Package/README.md" "$stage/"
     make_zip "$stage" "$ROOT/artifacts/$NAME-$version-thunderstore.zip"
     rm -rf "$stage"
