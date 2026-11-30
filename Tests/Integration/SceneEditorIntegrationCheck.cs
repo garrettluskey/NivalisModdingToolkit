@@ -23,7 +23,7 @@ public sealed partial class SceneObjectEditorModule
     // Opt in with build.sh --verify-editor. Only temporary test objects are changed, never scene props or saves.
     private void CheckWhenReady()
     {
-        if (checkPhase == 4 || services.InspectorOpen) return;
+        if (checkPhase == 4 || services.OverlayOpen) return;
         try
         {
             if (checkPhase == 0)

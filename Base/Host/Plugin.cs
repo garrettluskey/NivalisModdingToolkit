@@ -25,7 +25,7 @@ public sealed class Plugin : BasePlugin
 public sealed class ToolkitHost : MonoBehaviour
 {
     private readonly ReloadController loader = new(message => Plugin.Logger.LogInfo(message));
-    private static readonly string ModulePath = Path.Combine(ToolkitPaths.Modules, "NivalisModdingToolkit.Runtime.module");
+    private static readonly string ModulePath = Path.Combine(ToolkitPaths.Modules, ToolkitPaths.RuntimeFileName);
     private float nextCheck;
     private string? lastReadError;
 

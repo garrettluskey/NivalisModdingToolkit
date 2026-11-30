@@ -34,9 +34,9 @@ internal sealed class ClickGreeting : IDisposable
     public string CaptureState() => quests.Session.Serialize();
 
     // One frame. The host stops calling a module that throws without disposing it, so a failing frame closes the menu first.
-    public void Update(bool inspectorOpen)
+    public void Update(bool overlayOpen)
     {
-        try { Tick(inspectorOpen); }
+        try { Tick(overlayOpen); }
         catch
         {
             try { Abort("module failure"); }
@@ -50,7 +50,7 @@ internal sealed class ClickGreeting : IDisposable
     }
 
     // Lifecycle checks, the open conversation, API commands, then player clicks when nothing suppresses them.
-    private void Tick(bool inspectorOpen)
+    private void Tick(bool overlayOpen)
     {
         int scene = UnityEngine.SceneManagement.SceneManager.GetActiveScene().handle;
         bubble.Update();
@@ -60,7 +60,7 @@ internal sealed class ClickGreeting : IDisposable
         if (quests.Session.Epoch != epoch) { Abort("new gameplay load"); guide.Clear(); }
         var active = conversation.Active;
         if (conversation.Update() is { } outcome) Record(outcome, active);
-        string? suppressed = conversation.Open ? "quest-dialogue" : NpcPicker.Suppression(inspectorOpen);
+        string? suppressed = conversation.Open ? "quest-dialogue" : NpcPicker.Suppression(overlayOpen);
         if (QuestRuntimeChannel.Take() is { } line) Execute(QuestCommand.FromLine(line));
         if (suppressed == null && Mouse.current?.leftButton.wasPressedThisFrame == true && NpcPicker.Pick(settings().Range) is { } npc)
             Talk(npc, greetIfNoQuest: true);

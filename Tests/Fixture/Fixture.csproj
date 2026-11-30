@@ -5,6 +5,7 @@
     <Nullable>enable</Nullable>
     <EnableDefaultCompileItems>false</EnableDefaultCompileItems>
     <DefineConstants Condition="'$(FixtureVersion)' == '2'">$(DefineConstants);V2</DefineConstants>
+    <DefineConstants Condition="'$(FixtureVersion)' == '3'">$(DefineConstants);V3</DefineConstants>
   </PropertyGroup>
   <ItemGroup>
     <Compile Include="Inspector.cs" />

@@ -12,15 +12,15 @@ using Object = UnityEngine.Object;
 
 namespace NivalisModdingToolkit;
 
-// The native Settings "Modules" tab: one switch (and Settings button) per installed feature, applied together.
+// The native Settings "Modules" tab: one switch (and Settings button) per discovered module, applied together.
 internal sealed partial class ModulesMenu : IDisposable
 {
-    private readonly FeatureDescriptor[] features;
-    private readonly Func<FeatureSettings> read;
-    private readonly Action<FeatureSettings> apply;
+    private readonly ModuleInfo[] features;
+    private readonly Func<ModuleSwitches> read;
+    private readonly Action<ModuleSwitches> apply;
     private readonly Action<string> log;
     private readonly Func<string, IModuleSettings?> settingsFor;
-    private FeatureSettings draft = new();
+    private ModuleSwitches draft = new();
     private WindowToggleController? controller;
     private Il2CppReferenceArray<Toggle>? originalToggles;
     private Il2CppReferenceArray<UISubPanel>? originalPanels;
@@ -37,8 +37,8 @@ internal sealed partial class ModulesMenu : IDisposable
     private float nextAttempt;
     private bool failed;
 
-    // Prepares the tab for the given installed features; installation waits for the native Settings panel.
-    public ModulesMenu(FeatureDescriptor[] features, Func<FeatureSettings> read, Action<FeatureSettings> apply, Action<string> log, Func<string, IModuleSettings?> settingsFor)
+    // Prepares the tab for the given modules; installation waits for the native Settings panel.
+    public ModulesMenu(ModuleInfo[] features, Func<ModuleSwitches> read, Action<ModuleSwitches> apply, Action<string> log, Func<string, IModuleSettings?> settingsFor)
     { this.features = features; this.read = read; this.apply = apply; this.log = log; this.settingsFor = settingsFor; }
 
     // Per-frame upkeep: maintains the settings popup and retries installing the tab once per second until it succeeds.
@@ -60,7 +60,7 @@ internal sealed partial class ModulesMenu : IDisposable
         }
     }
 
-    // Clones a native tab and panel for the installed features and splices them into the Settings tab controller.
+    // Clones a native tab and panel for the modules and splices them into the Settings tab controller.
     private void Install(SettingsPanel settings)
     {
         controller = settings.togglesGroup;
@@ -125,7 +125,7 @@ internal sealed partial class ModulesMenu : IDisposable
         panel.startVisible = false;
     }
 
-    // Lays out one switch row per installed feature and returns the container to rebuild once installed.
+    // Lays out one switch row per module and returns the container to rebuild once installed.
     private RectTransform CreateFeatureRows(GameplaySettingsUI gameplay)
     {
         var content = new GameObject("Module toggles", new[] { Il2CppType.Of<RectTransform>() });
@@ -148,7 +148,7 @@ internal sealed partial class ModulesMenu : IDisposable
         return contentRect;
     }
 
-    // Clones the native Apply/Reset/Restore Default bar and rebinds it to the feature draft.
+    // Clones the native Apply/Reset/Restore Default bar and rebinds it to the module switch draft.
     private void CreateButtons(GameplaySettingsUI gameplay)
     {
         var buttonRoot = Object.Instantiate(gameplay.applyButton.transform.parent.gameObject, staging!.transform);
@@ -167,7 +167,7 @@ internal sealed partial class ModulesMenu : IDisposable
             else if (button.name == gameplay.resetButton.name)
                 resetButton = CreateButton(button, "Reset", () => { draft = read(); RefreshValues(); });
             else if (button.name == gameplay.restoreDefaultsButton.name)
-                CreateButton(button, "Restore Default", () => { draft = new(); RefreshValues(); });
+                CreateButton(button, "Restore Default", RestoreDefaults);
             else throw new InvalidOperationException($"Unexpected settings button: {button.name}");
         }
         if (applyButton == null || resetButton == null) throw new InvalidOperationException("Settings button template changed.");
@@ -205,7 +205,14 @@ internal sealed partial class ModulesMenu : IDisposable
         return control;
     }
 
-    // Applies the pending feature switches, logging instead of throwing when they cannot be applied.
+    // Resets the installed modules' switches in the draft to their declared defaults, keeping other modules' entries.
+    private void RestoreDefaults()
+    {
+        draft = draft.WithDefaults(features.Select(feature => feature.Id));
+        RefreshValues();
+    }
+
+    // Applies the pending module switches, logging instead of throwing when they cannot be applied.
     private void ApplyDraft()
     {
         try { apply(draft); RefreshValues(); }
@@ -256,7 +263,7 @@ internal sealed partial class ModulesMenu : IDisposable
     private static void Bind(Button button, Action action) =>
         button.onClick.AddListener(DelegateSupport.ConvertDelegate<UnityAction>(action));
 
-    // Shows the draft on every feature switch without raising change events.
+    // Shows the draft on every module switch without raising change events.
     private void RefreshValues()
     {
         foreach (var feature in features) featureToggles[feature.Id].SetIsOnWithoutNotify(feature.IsOn(draft));
@@ -266,7 +273,7 @@ internal sealed partial class ModulesMenu : IDisposable
     // Enables Apply and Reset only while the draft differs from the applied settings.
     private void RefreshButtons()
     {
-        bool dirty = draft != read();
+        bool dirty = ModuleInfo.AnyChanged(features, draft, read());
         if (applyButton != null) applyButton.interactable = dirty;
         if (resetButton != null) resetButton.interactable = dirty;
     }

@@ -1,5 +1,9 @@
 using UnityEngine;
 using UnityEngine.InputSystem;
+using NivalisModdingToolkit;
+
+// The id is the saved-settings key in modules.json; do not rename it.
+[assembly: ToolkitModule("noclip", "No-clip (F5)", ToolkitContract.Version)]
 
 namespace NivalisModdingToolkit;
 

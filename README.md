@@ -2,7 +2,7 @@
 
 BepInEx plugin for Nivalis Nights mod authors: an NPC inspector, a local API for game data/screenshots/menu navigation/debug actions, a scene object editor and no-clip. The repository also holds the development-only Click-to-Hello feature (crowd greetings and mod-quest playback) and the quest authoring pipeline, which are not part of the release.
 
-Players: see [Package/README.md](Package/README.md), which ships in the release zip. Maintainers: see [RELEASING.md](RELEASING.md).
+Players: see [Package/README.md](Package/README.md), which ships in the release zip. Maintainers: see [RELEASING.md](RELEASING.md). Module authors (other mods can add their own hot-reloading modules): see [docs/MODULES.md](docs/MODULES.md) and [examples/HelloModule](examples/HelloModule).
 
 ## Click greeting prototype
 
@@ -34,7 +34,7 @@ The native Settings menu has a **Modules** tab with separate switches for:
 - **Scene Object Editor (F6)**: enables the separate scene editing module. Off by default; F6 explicitly opens editing mode after enabling it.
 - **No-clip (F5)**: enables the free-flight toggle described below. Off by default.
 
-**Apply** saves and activates the choices. **Reset** discards pending edits. **Restore Default** enables Inspector, Local API, and Click-to-Hello, and disables Scene Object Editor and No-clip; press Apply to activate the defaults. Switching away from the tab and returning discards unapplied module edits. Each feature has a separate hotloaded DLL.
+**Apply** saves and activates the choices. **Reset** discards pending edits. **Restore Default** returns each installed module to the default it declares. Saved switches of modules that are not installed are kept. Press Apply to activate the defaults. Switching away from the tab and returning discards unapplied module edits. Each feature has a separate hotloaded DLL.
 
 ## No-clip
 
@@ -262,11 +262,11 @@ Tests/
   *.cs                   xUnit unit and assembly-loading tests
 ```
 
-`Base/Host/NivalisModdingToolkit.csproj` produces the permanent `NivalisModdingToolkit.dll` (plugin GUID `garrettluskey.nivalis-modding-toolkit`; its version is the release version from `--version`, `0.0.0` for local builds), including `ToolkitPaths`, the single source of the modules, data and config locations. `Base/Runtime/NivalisModdingToolkit.Runtime.csproj` produces the coordinator, installed as `NivalisModdingToolkit.Runtime.module`; it owns the settings menu and one reload controller per installed feature (`FeatureCatalog` lists them). Each feature project references the host contract, not the coordinator or another feature. `Base/GameReferences.props` centralizes the existing game assembly references.
+`Base/Host/NivalisModdingToolkit.csproj` produces the permanent `NivalisModdingToolkit.dll` (plugin GUID `garrettluskey.nivalis-modding-toolkit`; its version is the release version from `--version`, `0.0.0` for local builds), including `ToolkitPaths`, the single source of the modules, data and config locations. `Base/Runtime/NivalisModdingToolkit.Runtime.csproj` produces the coordinator, installed as `NivalisModdingToolkit.Runtime.module`; it owns the settings menu and one reload controller per discovered module (`ModuleDiscovery` finds them, `ModuleCatalog` accepts them and orders them by their declared `Order`, then id). Each feature project references the host contract, not the coordinator or another feature. `Base/GameReferences.props` centralizes the existing game assembly references.
 
-Feature outputs are `NpcInspector.Feature.dll`, `ClickToHello.Feature.dll`, `LocalApi.Feature.dll`, `SceneObjectEditor.Feature.dll`, and `NoClip.Feature.dll`, installed as `<name>.module`. Only features whose module file is installed when the runtime starts get a slot and a Modules-tab row, so the release (which omits Click-to-Hello) shows four rows; a feature file added later appears after F7 (or the next runtime deploy). Exactly one concrete `IReloadableModule` entry point must exist per loaded DLL; feature entries implement `IFeatureModule` and receive plain managed `ModuleServices` before initialization. Constructors and initialization prepare state; Update creates live resources after the old instance is disposed.
+Feature outputs are `NpcInspector.Feature.dll`, `ClickToHello.Feature.dll`, `LocalApi.Feature.dll`, `SceneObjectEditor.Feature.dll`, and `NoClip.Feature.dll`, installed as `<name>.module`, each accepted one getting a slot and a Modules-tab row; [docs/MODULES.md](docs/MODULES.md) covers how modules declare themselves, where they are found, the order they run in and why a file is refused (logged and listed in `/health` `SkippedModules`). The release (which omits Click-to-Hello) shows four rows; a module file added later appears after F7 (or the next runtime deploy). Switches are saved per module id in `BepInEx/config/NivalisModdingToolkit/modules.json`. Exactly one concrete `IReloadableModule` entry point must exist per loaded DLL; feature entries implement `IFeatureModule` and receive plain managed `ModuleServices` before initialization. Constructors and initialization prepare state; Update creates live resources after the old instance is disposed.
 
-Each enabled feature is checked once per second. A changed feature reloads independently, preserving its own captured state; other features retain their instances and listeners. Scene editor edits are explicitly rolled back on reload. Failed candidates retain the previous instance, and callback failures suspend only the affected loader. Disabling a feature disposes/unloads it; enabling starts it fresh. Disabled features load the latest DLL when re-enabled. `/health` includes `Version` (the release version, `dev` for local builds), and `Modules` and `ModuleBuilds` keyed by installed feature id (`inspector`, `api`, `editor`, `greeting`, `noclip`); a build ID is null while that feature is unloaded.
+Each enabled feature is checked once per second. A changed feature reloads independently, preserving its own captured state, once its rebuilt file is re-checked. The rebuilt file must pass the same checks as discovery and still declare the same id. Otherwise the current instance stays and the reason is logged once. Other features retain their instances and listeners. Scene editor edits are explicitly rolled back on reload. Failed candidates retain the previous instance, and callback failures suspend only the affected loader. Disabling a feature disposes/unloads it; enabling starts it fresh. Disabled features load the latest DLL when re-enabled. `/health` includes `Version` (the release version, `dev` for local builds), and `Modules` and `ModuleBuilds` keyed by module id (built-ins: `inspector`, `api`, `sceneeditor`, `greeting`, `noclip`), plus `ContractVersion`, `SkippedModules` and `ModuleProblems` (why a module's rebuilt file was not reloaded, keyed by id); a build ID is null while that module is unloaded.
 
 After the initial full install, build and deploy just one feature:
 
@@ -348,7 +348,7 @@ The solution groups the host, runtime, five features, and tests. `dotnet build -
 dotnet test Tests/NivalisNightsMod.Tests.csproj -c Release
 ```
 
-The test build automatically compiles both fixture DLLs. Tests exercise actual assembly replacement, state transfer, unloadability, rejected candidates, callback failure/recovery, HTTP guards, dialogue filters, UI command parsing, PNG readiness/cancellation, and resource cleanup. The tests link the production CLR-only sources, so they do not load Unity or BepInEx. The net6.0 target and xUnit v2 runner keep these checks on the game's BepInEx runtime.
+The test build automatically compiles the three fixture DLLs. Tests exercise actual assembly replacement, state transfer, unloadability, rejected candidates, callback failure/recovery, HTTP guards, dialogue filters, UI command parsing, PNG readiness/cancellation, and resource cleanup. The tests link the production CLR-only sources, so they do not load Unity or BepInEx. The net6.0 target and xUnit v2 runner keep these checks on the game's BepInEx runtime.
 
 `Tests/Integration/` contains opt-in Python API checks that require a running game and the Local API feature. They are separate from `dotnet test`; run them from the repo root as documented above. The native menu check must run inside Unity and is compiled into the module only when requested.
 

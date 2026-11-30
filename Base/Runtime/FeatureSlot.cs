@@ -1,26 +1,37 @@
-using UnityEngine;
-using UnityEngine.InputSystem;
 namespace NivalisModdingToolkit;
 
-// Loads one feature module file and hotloads it again whenever its content changes (or on F7).
+// Loads one feature module file and offers it for hotloading once per second (or when a reload is requested) while the
+// module is enabled.
 internal sealed class FeatureSlot : IDisposable
 {
     private readonly ReloadController loader;
+    private readonly ModuleReloadGate gate;
     private readonly string path;
-    private readonly Action<string> log;
+    private readonly Func<float> now;
+    private readonly Func<bool> reloadRequested;
     private float nextCheck;
-    private string? lastReadError;
-    public string FileName { get; }
     public string? BuildId => loader.BuildId;
-    public IModuleSettings? Settings => loader.Settings;
+    public IModuleSettings? Settings => loader.Capability<IModuleSettings>();
 
-    // Prepares the loader; nothing is read until the first enabled Tick.
-    public FeatureSlot(string fileName, ModuleServices services, Action<string> log)
+    // Whether the loaded module shows an overlay panel that is open (false when it has none, nothing is loaded, or it is
+    // suspended). An OverlayOpen that throws suspends the module, like a failing callback.
+    public bool OverlayOpen => loader.Query<IModuleOverlay, bool>(overlay => overlay.OverlayOpen, false);
+
+    // Why the module file's latest bytes are not running (unreadable, refused, rejected or suspended), or null when fine.
+    public string? Problem => gate.Problem ?? loader.Fault;
+
+    // Prepares the loader for a module file path; reloadRefusal says why changed bytes must not load (null when they may),
+    // now is the clock in seconds and reloadRequested is the force-reload key (F7). Nothing is read until the first enabled Tick.
+    public FeatureSlot(string path, ModuleServices services, Func<byte[], string?> reloadRefusal, Action<string> log,
+        Func<float> now, Func<bool> reloadRequested)
     {
-        FileName = fileName;
-        path = Path.Combine(ToolkitPaths.Modules, fileName);
-        this.log = message => log($"[{fileName}] {message}");
-        loader = new ReloadController(this.log, module => ((IFeatureModule)module).Configure(services));
+        string fileName = Path.GetFileName(path);
+        Action<string> prefixed = message => log($"[{fileName}] {message}");
+        this.path = path;
+        this.now = now;
+        this.reloadRequested = reloadRequested;
+        loader = new ReloadController(prefixed, module => ((IFeatureModule)module).Configure(services));
+        gate = new ModuleReloadGate(loader.Reload, reloadRefusal, prefixed);
     }
 
     // Checks the file once per second while enabled, then forwards Update to the loaded module.
@@ -31,25 +42,26 @@ internal sealed class FeatureSlot : IDisposable
         loader.Update();
     }
 
-    // Rereads the module file once per second (immediately on F7) and lets the loader swap it if it changed.
+    // Offers the module file to the reload gate once per second, or immediately (forcing a reload) when requested.
     private void PollFile()
     {
-        bool force = Keyboard.current?.f7Key.wasPressedThisFrame == true;
-        if (!force && Time.realtimeSinceStartup < nextCheck) return;
-        nextCheck = Time.realtimeSinceStartup + 1;
-        try { loader.Reload(File.ReadAllBytes(path), force); lastReadError = null; }
-        catch (Exception error)
-        {
-            if (lastReadError != error.Message) log($"Cannot read feature; retaining current module: {error.Message}");
-            lastReadError = error.Message;
-        }
+        bool force = reloadRequested();
+        float time = now();
+        if (!force && time < nextCheck) return;
+        nextCheck = time + 1;
+        gate.Offer(() => File.ReadAllBytes(path), force);
     }
 
     // Forwards IMGUI drawing to the loaded module.
     public void OnGUI() => loader.OnGUI();
 
-    // Unloads the module; enabling it again reloads the latest file.
-    public void Disable() { loader.Dispose(); nextCheck = 0; }
+    // Unloads the module and forgets its reload problem; enabling it again reloads the latest file.
+    public void Disable()
+    {
+        loader.Dispose();
+        gate.Reset();
+        nextCheck = 0;
+    }
 
     // Same as Disable; lets the coordinator release slots with the other disposables.
     public void Dispose() => Disable();
