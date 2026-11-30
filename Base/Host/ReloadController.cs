@@ -5,7 +5,7 @@ using System.Security.Cryptography;
 namespace NivalisModdingToolkit;
 
 // Owns one hotloadable module: loads each new build into a collectible context and retires the previous one.
-public sealed class ReloadController : IDisposable
+internal sealed class ReloadController : IDisposable
 {
     private readonly Action<string> log;
     private readonly Action<IReloadableModule>? configure;
@@ -16,8 +16,26 @@ public sealed class ReloadController : IDisposable
     public WeakReference? RetiredContext { get; private set; }
     public string? BuildId { get; private set; }
 
-    // Exposes the loaded module's settings, or null when it has none (or nothing is loaded).
-    public IModuleSettings? Settings => module as IModuleSettings;
+    // Why the latest build was rejected or the loaded module is suspended, or null after a successful load or Dispose.
+    public string? Fault { get; private set; }
+
+    // Exposes the loaded module as an optional contract interface; null when it does not implement it, nothing is loaded,
+    // or the module is suspended after a failure (a suspended module must not keep influencing the others).
+    public T? Capability<T>() where T : class => faulted ? null : module as T;
+
+    // Reads one value through an optional contract interface, or returns fallback when the module lacks it; a read that
+    // throws suspends the module (like a failing callback) and also returns fallback.
+    public R Query<T, R>(Func<T, R> read, R fallback) where T : class
+    {
+        var capability = Capability<T>();
+        if (capability == null) return fallback;
+        try { return read(capability); }
+        catch (Exception error)
+        {
+            Suspend(error);
+            return fallback;
+        }
+    }
 
     // Stores the log sink and an optional hook that configures each candidate before it initializes.
     public ReloadController(Action<string> log, Action<IReloadableModule>? configure = null)
@@ -26,8 +44,8 @@ public sealed class ReloadController : IDisposable
         this.configure = configure;
     }
 
-    // Loads and initializes a new build before retiring the current one; a rejected build keeps the current module.
-    // Called exclusively from the host's Unity Update, never from a file watcher thread.
+    // Loads and initializes a new build (handed the current module's state unless it is suspended) before retiring the
+    // current one; a rejected build keeps the current module. Called only from Unity Update, never a file watcher thread.
     public void Reload(byte[] bytes, bool force = false)
     {
         string hash = Convert.ToHexString(SHA256.HashData(bytes));
@@ -43,12 +61,14 @@ public sealed class ReloadController : IDisposable
             var type = assembly.GetTypes().Single(type => !type.IsAbstract && typeof(IReloadableModule).IsAssignableFrom(type));
             candidate = (IReloadableModule)Activator.CreateInstance(type)!;
             configure?.Invoke(candidate);
-            candidate.Initialize(log, module?.CaptureState());
+            string? state = faulted ? null : module?.CaptureState();
+            candidate.Initialize(log, state);
             buildId = assembly.ManifestModule.ModuleVersionId.ToString()[..8];
         }
         catch (Exception error)
         {
             Release(candidate, candidateContext);
+            Fault = $"Module rejected; previous module retained: {error.Message}" + (faulted ? "; retained module is suspended" : "");
             log($"Module rejected; previous module retained: {error}");
             return;
         }
@@ -58,6 +78,7 @@ public sealed class ReloadController : IDisposable
         module = candidate;
         BuildId = buildId;
         faulted = false;
+        Fault = null;
         log($"Hotloaded module {buildId} (SHA256 {hash[..12]}).");
     }
 
@@ -76,11 +97,17 @@ public sealed class ReloadController : IDisposable
             if (gui) module.OnGUI();
             else module.Update();
         }
-        catch (Exception error)
-        {
-            faulted = true;
-            log($"Module suspended after callback failure; rebuild or press F7 to retry: {error}");
-        }
+        catch (Exception error) { Suspend(error); }
+    }
+
+    // Suspends the loaded module after a failure (in its callbacks or a Query) until the next successful load; its
+    // callbacks stop and Capability returns null.
+    private void Suspend(Exception error)
+    {
+        if (module == null || faulted) return;
+        faulted = true;
+        Fault = $"Module suspended after a failure; rebuild or press F7 to retry: {error.Message}";
+        log($"Module suspended after a failure; rebuild or press F7 to retry: {error}");
     }
 
     // Disposes the current module (if any) and unloads its context, remembering the context to observe collection.
@@ -107,6 +134,8 @@ public sealed class ReloadController : IDisposable
         context = null;
         attemptedHash = null;
         BuildId = null;
+        Fault = null;
+        faulted = false;
     }
 
     // Collectible load context for one module build that resolves shared dependencies to their existing assemblies.

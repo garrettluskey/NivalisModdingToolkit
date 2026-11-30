@@ -3,6 +3,11 @@ using Il2CppInterop.Runtime;
 using UnityEngine;
 using UnityEngine.InputSystem;
 using UnityEngine.SceneManagement;
+using NivalisModdingToolkit;
+
+// Order = -1: updates before Click-to-Hello reads the mouse (its pointer/pause request must already be in place).
+// The id is the saved-settings key in modules.json; do not rename it.
+[assembly: ToolkitModule("sceneeditor", "Scene Object Editor (F6)", ToolkitContract.Version, Order = -1)]
 
 namespace NivalisModdingToolkit;
 
@@ -47,13 +52,13 @@ public sealed partial class SceneObjectEditorModule : IFeatureModule
             CheckWhenReady();
 #endif
             edits.Draw();
-            if (input.Active && (services.InspectorOpen || input.Obscured())) { pending = null; input.Dispose(); }
+            if (input.Active && (services.OverlayOpen || input.Obscured())) { pending = null; input.Dispose(); }
             var keys = Keyboard.current;
             if (keys?.f6Key.wasPressedThisFrame == true)
             {
                 pending = null;
                 if (input.Active) input.Dispose();
-                else if (!services.InspectorOpen) input.Open();
+                else if (!services.OverlayOpen) input.Open();
                 return;
             }
             if (!input.Active) return;

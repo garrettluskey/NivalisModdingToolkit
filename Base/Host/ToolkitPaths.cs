@@ -6,9 +6,14 @@ namespace NivalisModdingToolkit;
 public static class ToolkitPaths
 {
     public const string Name = "NivalisModdingToolkit";
+    // The hotloaded coordinator, next to the feature modules; it is not a feature itself.
+    public const string RuntimeFileName = "NivalisModdingToolkit.Runtime.module";
 
     // Hotloaded modules ship next to the host as *.module, so BepInEx (which loads *.dll) never loads them itself.
     public static string Modules { get; } = Path.Combine(HostDirectory(), "modules");
+
+    // BepInEx/plugins, where other mods' packages (and their *.module files) are installed.
+    public static string Plugins => Paths.PluginPath;
 
     // Reports, screenshots and deployed quest specs.
     public static string Data => Path.Combine(Paths.BepInExRootPath, Name);
