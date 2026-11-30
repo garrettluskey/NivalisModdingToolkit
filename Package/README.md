@@ -14,6 +14,7 @@ Tools for people making mods and content for *Nivalis Nights*. Inspect NPCs, edi
 
 - **No-clip:** Free flight through walls; blocks saving and autosaves while flying, and ends automatically if you start a dialogue or board a boat.
 
+- **Extensible:** other mods can add their own hot-reloading modules; they appear in **Settings → Modules** like the built-in tools.
 - **In-game module switches:** Toggle each installed tool on or off in **Settings → Modules** (one row per tool, then press **Apply**).
 
 ![The Modules tab in the game's Settings menu, with one switch per tool](https://raw.githubusercontent.com/garrettluskey/NivalisModdingToolkit/main/docs/images/module-settings.png)

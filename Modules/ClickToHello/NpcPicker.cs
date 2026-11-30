@@ -7,11 +7,11 @@ namespace NivalisModdingToolkit;
 // Finds the eligible crowd character under the cursor (or screen centre when mouse-look is locked).
 internal static class NpcPicker
 {
-    // Why player interaction is currently suppressed (inspector, pause, menus/dialogue/editor pointer), or null.
-    public static string? Suppression(bool inspectorOpen)
+    // Why player interaction is currently suppressed (dialogue, an open module overlay, pause, menus/editor pointer), or null.
+    public static string? Suppression(bool overlayOpen)
     {
         if (DialogueOpen()) return "dialogue";
-        if (inspectorOpen) return "inspector-open";
+        if (overlayOpen) return "overlay-open";
         if (Time.timeScale == 0) return "paused";
         if (Singleton<UIManager>.InstanceExist(out var ui) && ui.IsPointerRequired) return "menu-or-dialogue";
         return null;

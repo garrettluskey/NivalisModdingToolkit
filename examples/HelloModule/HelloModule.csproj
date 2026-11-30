@@ -1,0 +1,16 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <!-- Game, Unity and BepInEx references (via $(GameDir)); outside this repository, copy what you need from it. -->
+  <Import Project="../../Base/GameReferences.props" />
+  <PropertyGroup>
+    <AssemblyName>Example.HelloModule</AssemblyName>
+    <RootNamespace>HelloModule</RootNamespace>
+  </PropertyGroup>
+  <ItemGroup Condition="'$(ToolkitDll)' == ''">
+    <!-- Inside this repository: build against the toolkit host project. -->
+    <ProjectReference Include="../../Base/Host/NivalisModdingToolkit.csproj" Private="false" />
+  </ItemGroup>
+  <ItemGroup Condition="'$(ToolkitDll)' != ''">
+    <!-- Outside it: -p:ToolkitDll=<path to an installed NivalisModdingToolkit.dll>. Never ship that DLL with your module. -->
+    <Reference Include="NivalisModdingToolkit"><HintPath>$(ToolkitDll)</HintPath><Private>false</Private></Reference>
+  </ItemGroup>
+</Project>

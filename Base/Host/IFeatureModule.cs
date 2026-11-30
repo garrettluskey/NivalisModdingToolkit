@@ -8,9 +8,21 @@ public interface IFeatureModule : IReloadableModule
     void Configure(ModuleServices services);
 }
 
-// Managed state the runtime shares with every feature module (inspector visibility, health report source).
+// Read-only state the runtime shares with every feature module (open overlays, health report source).
 public sealed class ModuleServices
 {
-    public bool InspectorOpen { get; set; }
-    public Func<string> HealthJson { get; set; } = () => "{}";
+    private readonly Func<bool> overlayOpen;
+
+    // Takes the runtime's /health document source and the query for whether any module's overlay is open.
+    public ModuleServices(Func<string> healthJson, Func<bool> overlayOpen)
+    {
+        HealthJson = healthJson;
+        this.overlayOpen = overlayOpen;
+    }
+
+    // Whether any module's overlay (an IModuleOverlay panel such as the NPC Inspector) is open; pause input while true.
+    public bool OverlayOpen => overlayOpen();
+
+    // The runtime's /health document as JSON ("{}" once the runtime is disposed).
+    public Func<string> HealthJson { get; }
 }
